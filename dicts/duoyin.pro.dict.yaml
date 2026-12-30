@@ -1,0 +1,4748 @@
+# Rime dictionary
+# encoding: utf-8
+#https://github.com/amzxyz/rime-wanxiang-data
+#兼容词库，对于多字词汇两种读音的场景，手动维护到本表以及一些其他的杂项
+---
+name: duoyin
+version: "LTS"
+sort: by_weight
+...
+自己打的	zì;pm,mp jǐ;vh,hv dǎ;ud,du de;bu,ub	80
+怎么打的	zěn;vx,xv me;ps,sp dǎ;ud,du de;bu,ub	49
+谁都不会服谁	shéi;yv,vy dōu;ve,ev bú;hx,xh huì;ry,yr fú;yy shéi;yv,vy	1
+调来调去	tiáo;yv,vy lái;hm,mh tiáo;yv,vy qù;ts,st	1122
+不会服谁	bú;hx,xh huì;ry,yr fú;yy shéi;yv,vy	29
+还给他们	hái;zb,bz gěi;sh,hs tā;ry,yr men;rm,mr	142
+很得劲	hěn;rg,gr dé;rc,cr jìn;yl,ly	121
+真得劲	zhēn;uj,ju dé;rc,cr jìn;yl,ly	322
+释迦牟尼	shì;cf,fc jiā;zj,jz mù;sn,ns ní;ub,bu	1184
+可得劲儿	kě;dk,kd dé;rc,cr jìn;yl,ly er;pg,gp	178
+乐山乐水	yào;pv,vp shān;uu yào;pv,vp shuǐ;gv,vg	12
+于思于思	yú;eg,ge sāi;tx,xt yú;eg,ge sāi;tx,xt	144
+伤着了	shāng;rl,lr zhe;ym,my le;vg,gv	130
+可能得	kě;dk,kd néng;sb,bs děi;rc,cr	67
+不落下	bú;hx,xh là;cl,lc xià;hb,bh	100
+横行	héng;mh,hm háng;rd,dr	554
+转转	zhuǎn;iv,vi zhuǎn;iv,vi	100
+转一转	zhuǎn;iv,vi yì;h zhuǎn;iv,vi	39
+倒数	dào;rd,dr shù;lw,wl	1010
+省得	xǐng;um,mu de;rc,cr	100
+不省得	bù;hx,xh xǐng;um,mu de;rc,cr	100
+赚我	zuàn;bj,jb wǒ;ug,gu	7
+赚他	zuàn;bj,jb tā;ry,yr	10
+长住	zhǎng;ph,hp zhù;rv,vr	330
+行行	háng;rd,dr háng;rd,dr	300
+行子	xíng;rd,dr zǐ;lh,hl	10
+行子	hàng;rd,dr zi;lh,hl	54
+系着	jì;ps,sp zhe;ym,my	686
+满血	mǎn;ul,lu xiě;pm,mp	386
+校时	xiào;mj,jm shí;rc,cr	76
+血肠	xiě;pm,mp cháng;yn,ny	226
+给付	jǐ;sh,hs fù;rc,cr	277
+水磨	shuǐ;gv,vg mó;mu,um	100
+长平	zhǎng;ph,hp píng;gd,dg	300
+重听	zhòng;ql,lq tīng;kj,jk	211
+于思	yú;eg,ge sāi;tx,xt	131
+一场	yì;h cháng;tn,nt	17575
+事了	shì;hu,uh liǎo;vg,gv	337
+会得	huì;ry,yr dé;rc,cr	554
+小种	xiǎo;gp,pg zhǒng;hv,vh	34
+越长越	yuè;zw,wz zhǎng;ph,hp yuè;zw,wz	211
+哦哦	ò;kw,wk ò;kw,wk	1080
+吱吱	zī;kv,vk zī;kv,vk	100
+度量	dù;gy,yg liáng;dl,ld	100
+得了	de;rc,cr liǎo;vg,gv	203
+当天	dāng;xz,zx tiān;hd,dh	539
+当月	dāng;xz,zx yuè;pv,vp	449
+同行的	tóng;xk,kx háng;rd,dr de;bu,ub	198
+中鱼	zhòng;ku,uk yú;dt,td	100
+中鱼率	zhòng;ku,uk yú;dt,td lǜ;xu,ux	392
+露骨	lòu;yl,ly gǔ;xy,yx	1048
+发卡	fà;vp,pv qiǎ;ub,bu	1036
+作料	zuó;rv,vr liào;md,dm	62
+流鼻血	liú;ui,iu bí;zc,cz xuè;pm,mp	155
+大都会	dà;hr,rh dōu;ve,ev huì;ry,yr	76
+包宿	bāo;bs,sb xiǔ;bb	113
+结了	jiē;sj,js le;vg,gv	1235
+结出	jiē;sj,js chū;iu,ui	848
+经常流鼻血	jīng;sg,gs cháng;xd,dx liú;ui,iu bí;zc,cz xuè;pm,mp	10
+抽空	chōu;uy,yu kòng;xg,gx	2528
+调到了	diào;yv,vy dào;vd,dv le;vg,gv	95
+着了	zháo;ym,my le;vg,gv	522
+那天	nèi;de,ed tiān;hd,dh	1053
+坐骑	zuò;tc,ct jì;mq,qm	796
+曾参	zēng;dr,rd shēn;sp,ps	32
+乐和	yuè;pv,vp hé;hk,kh	1782
+乐考	lè;pv,vp kǎo;lv,vl	329
+乐考	yuè;pv,vp kǎo;lv,vl	1020
+求得	qiú;hu,uh dé;rc,cr	2702
+一来	yī;h lái;hm,mh	11920
+呦呵	yō;ky,yk hē;kk	1930
+不落	bú;hx,xh là;cl,lc	1395
+并着手	bìng;dk,kd zhe;ym,my shǒu;ph,hp	98
+一战	yī;h zhàn;vg,gv	2136
+一战前	yī;h zhàn;vg,gv qián;dd	714
+一战中	yī;h zhàn;vg,gv zhōng;ku,uk	858
+一战时	yī;h zhàn;vg,gv shí;rc,cr	202
+一战后	yī;h zhàn;vg,gv hòu;ik,ki	871
+不了吧	bù;hx,xh liǎo;vg,gv ba;kb,bk	810
+不了吧	bù;hx,xh le;vg,gv ba;kb,bk	703
+干了	gān;hu,uh le;vg,gv	1106
+裁缝	cái;gy,yg feng;sf,fs	456
+轻薄	qīng;ig,gi báo;cc	9145
+强人	qiáng;gs,sg rén;pn,np	855
+天雨	tiān;hd,dh yù;hu,uh	264
+逮着	dǎi;zl,lz zhe;ym,my	31
+临了	lín;uk,ku liǎo;vg,gv	411
+临了了	lín;uk,ku liǎo;vg,gv le;vg,gv	143
+空着	kòng;xg,gx zhe;ym,my	2177
+大夫们	dà;hr,rh fū;er,re men;rm,mr	194
+校本	xiào;mj,jm běn;mh,hm	868
+特调	tè;ns,sn diào;yv,vy	500
+你行	nǐ;re,er háng;rd,dr	207
+我行	wǒ;ug,gu háng;rd,dr	350
+咱家	zá;kz,zk jiā;bu,ub	768
+咱家的	zá;kz,zk jiā;bu,ub de;bu,ub	118
+得叫	děi;rc,cr jiào;kj,jk	401
+得从	děi;rc,cr cóng;rr	518
+成角	chéng;wv,vw jué;dy,yd	29
+打的	dǎ;ud,du de;bu,ub	13883
+实在	shí;bt,tb zai;yt,ty	440
+长有	zhǎng;ph,hp yǒu;yy	898
+识记	shí;yv,vy jì;yj,jy,yy	14489
+血条	xiě;pm,mp tiáo;wm,mw	14379
+冲卡	chōng;uv,vu qiǎ;ub,bu	311
+干吗	gàn;hu,uh ma;km,mk	412
+干吗	gān;hu,uh ma;km,mk	382
+多少	duō;xx shao;xp,px	157648
+当了	dàng;xz,zx le;vg,gv	11666
+星星	xīng;ru,ur xing;ru,ur	3144
+盛放	shèng;im,mi fàng;fw,wf	1197
+愿为	yuàn;yx,xy wèi;ld,dl	1056
+东西	dōng;yx,xy xī;ke,ek	1687
+捏坏	niē;ut,tu pēi;tb,bt	120
+糁馆	sá;mc,cm guǎn;ug,gu	88
+糁面	sá;mc,cm miàn;ik,ki	83
+糁粥	sá;mc,cm zhōu;gg	94
+糁汤	sá;mc,cm tāng;un,nu	215
+吃子	chī;kq,qk zǐ;lh,hl	1712
+倾倒	qīng;rq,qr dào;rd,dr	2001
+教授	jiāo;xw,wx shòu;uu	1068
+褪去	tùn;yt,ty qù;ts,st	340
+一简	yī;h jiǎn;vj,jv	9766
+散发	sàn;cw,wc fà;vp,pv	393
+好事	hào;nz,zn shì;hu,uh	2155
+勒脚	lè;gl,lg jiǎo;yq,qy	1303
+调了	tiáo;yv,vy le;vg,gv	3948
+支着	zhī;uy,yu zhāo;ym,my	500
+一朝	yì;h cháo;vy,yv,uy,yu	95
+特勒	tè;ns,sn lēi;gl,lg	310
+大汗	dà;hr,rh hán;ug,gu	1558
+指甲	zhī;uv,vu jia;tu,ut	4670
+好色	hǎo;nz,zn sè;db,bd	1706
+一本	yī;h běn;mh,hm	5395
+一线	yí;h xiàn;sg,gs	183
+一级	yī;h jí;sj,js	6576
+一级伤残	yī;h jí;sj,js shāng;rl,lr cán;dg,gd	516
+普通话一级	pǔ;dr,rd tōng;zy,yz huà;yu,uy yī;h jí;sj,js	1
+一级字表	yī;h jí;sj,js zì;bz,zb biǎo;fy,yf	32
+降了吧	xiáng;ey,ye le;vg,gv ba;kb,bk	253
+降了没	xiáng;ey,ye le;vg,gv méi;uy,yu	194
+对不了	duì;yc,cy bu;hx,xh liǎo;vg,gv	704
+玉米糁粥	yù;wd,dw mǐ;dm,md sá;mc,cm zhōu;gg	322
+玉米糁汤	yù;wd,dw mǐ;dm,md sá;mc,cm tāng;un,nu	298
+玉米糁面	yù;wd,dw mǐ;dm,md sá;mc,cm miàn;ik,ki	97
+玉米糁饼	yù;wd,dw mǐ;dm,md sá;mc,cm bǐng;ub,bu	182
+落子无悔	lào;cl,lc zǐ;lh,hl wú;hy,yh huǐ;xm,mx	37
+落子不悔	lào;cl,lc zǐ;lh,hl bù;hx,xh huǐ;xm,mx	426
+落子布局	lào;cl,lc zǐ;lh,hl bù;yj,jy jú;uk,ku	32
+长虫子	cháng;ph,hp chóng;vd,dv zi;lh,hl	146
+也不长	yě;vu,uv bù;hx,xh zhǎng;ph,hp	547
+出血线	chū;iu,ui xuè;pm,mp xiàn;sg,gs	261
+出血	chū;iu,ui xuè;pm,mp	6149
+逻辑	luó;zl,lz jí;ie,ei	4689
+露点	lù;yl,ly diǎn;vh,hv	443
+此行	cí;vb,bv háng;rd,dr	1292
+上头	shàng;uh,hu tou;dd	101
+长虫	zhǎng;ph,hp chóng;vd,dv	377
+落子	lào;cl,lc zǐ;lh,hl	2847
+卡住	kǎ;ub,bu zhù;rv,vr	442
+本事	běn;mh,hm shi;hu,uh	2337
+还上了	huán;zb,bz shàng;uh,hu le;vg,gv	1813
+她穿着	tā;ny,yn chuān;xy,yx zhuó;ym,my	394
+他穿着	tā;ry,yr chuān;xy,yx zhuó;ym,my	416
+一定还	yí;h dìng;bz,zb huán;zb,bz	531
+将进酒	jiāng;jc,cj jìn;zj,jz jiǔ;uy,yu	169
+调了吧	tiáo;yv,vy le;vg,gv ba;kb,bk	354
+他调了	tā;ry,yr tiáo;yv,vy le;vg,gv	579
+我调了	wǒ;ug,gu tiáo;yv,vy le;vg,gv	822
+又调了	yòu;vn,nv tiáo;yv,vy le;vg,gv	606
+将棋手	jiāng;jc,cj qí;mq,qm shǒu;ph,hp	336
+将棋盘	jiāng;jc,cj qí;mq,qm pán;vm,mv	529
+将棋子	jiāng;jc,cj qí;mq,qm zǐ;lh,hl	745
+这谁了	zhè;zw,wz shéi;yv,vy le;vg,gv	108
+有为	yǒu;yy wèi;ld,dl	1385
+这一	zhè;zw,wz yí;h	115
+这一	zhè;zw,wz yì;h	145
+炸焦	zhá;hv,vh jiāo;vh,hv	696
+炸点	zhá;hv,vh diǎn;vh,hv	691
+炸好	zhá;hv,vh hǎo;nz,zn	1141
+炸成	zhá;hv,vh chéng;wv,vw	142
+炸起	zhá;hv,vh qǐ;zj,jz,zy,yz	720
+炸着	zhá;hv,vh zhe;ym,my	89
+炸起了	zhá;hv,vh qǐ;zj,jz,zy,yz le;vg,gv	295
+炸起来	zhá;hv,vh qǐ;zj,jz,zy,yz lái;hm,mh	111
+炸好的	zhá;hv,vh hǎo;nz,zn de;bu,ub	146
+炸成了	zhá;hv,vh chéng;wv,vw le;vg,gv	628
+炸过了	zhá;hv,vh guò;zc,cz le;vg,gv	359
+炸出了	zhá;hv,vh chū;iu,ui le;vg,gv	650
+炸过吧	zhá;hv,vh guò;zc,cz ba;kb,bk	218
+炸出来了	zhá;hv,vh chū;iu,ui lái;hm,mh le;vg,gv	583
+香炸	xiāng;hr,rh zhá;hv,vh	776
+还上	huán;zb,bz shàng;uh,hu	3527
+重重	zhòng;ql,lq zhòng;ql,lq	3624
+还得了	huán;zb,bz de;rc,cr liǎo;vg,gv	556
+尽量	jìn;id,di liàng;dl,ld	355
+背上	bēi;by,yb shàng;uh,hu	5496
+调至	diào;yv,vy zhì;ht,th	469
+重装	zhòng;ql,lq zhuāng;vy,yv	817
+孙子	sūn;zx,xz zǐ;lh,hl	13079
+老子	lǎo;lb,bl zǐ;lh,hl	2877
+和乐	hé;hk,kh yuè;pv,vp	214
+落在	là;cl,lc zài;yt,ty	10369
+得往	děi;rc,cr wǎng;rv,vr	482
+落在这	là;cl,lc zài;yt,ty zhè;zw,wz	307
+还不完	huán;zb,bz bù;hx,xh wán;by,yb	4
+漯河	tà;ul,lu hé;uk,ku	107
+重刻	chóng;ql,lq kè;hd,dh	970
+咳咳	ke;kh,hk ke;kh,hk	2142
+编辑	biān;sb,bs ji;ie,ei	1144
+播种	bō;uf,fu zhòng;hv,vh	151
+密钥	mì;bu,ub yuè;jy,yj	452
+糖色	táng;mt,tm shǎi;db,bd	369
+又得	yòu;vn,nv děi;rc,cr	4202
+拂过	bì;uf,fu guò;zc,cz	406
+粘着	zhān;mv,vm zhe;ym,my	1677
+当时	dàng;xz,zx shí;rc,cr	1103
+当日	dàng;xz,zx rì;kh,hk	7440
+当年	dàng;xz,zx nián;ru,ur	170745
+当头	dàng;xz,zx tóu;dd	824
+铁骑	tiě;ju,uj qí;mq,qm	1298
+垫圈	diàn;vt,tv juàn;kj,jk	285
+大黄	dài;hr,rh huáng;cb,bc	209
+调调	tiáo;yv,vy tiáo;yv,vy	779
+明朝	míng;ry,yr zhāo;vy,yv,uy,yu	754
+没入	mò;uy,yu rù;pn,np	321
+说客	shuō;yd,dy kè;bg,gb	1383
+高中	gāo;wk,kw zhòng;ku,uk	61159
+高中了	gāo;wk,kw zhōng;ku,uk le;vg,gv	862
+正中了	zhèng;hv,vh zhōng;ku,uk le;vg,gv	574
+没入了	mò;uy,yu rù;pn,np le;vg,gv	156
+卡在	qiǎ;ub,bu zài;yt,ty	6149
+卡在了	qiǎ;ub,bu zài;yt,ty le;vg,gv	161
+睡着觉	shuì;mi,im zhe;ym,my jiào;dj,jd	136
+他卡在	tā;ry,yr kǎ;ub,bu zài;yt,ty	344
+我卡在	wǒ;ug,gu kǎ;ub,bu zài;yt,ty	444
+还不还	huán;zb,bz bù;hx,xh huán;zb,bz	331
+忒过瘾	tēi;yx,xy guò;zc,cz yǐn;by,yb	80
+忒好吃	tēi;yx,xy hǎo;nz,zn chī;kq,qk	140
+忒好看	tēi;yx,xy hǎo;nz,zn kàn;um,mu	60
+忒好了	tēi;yx,xy hǎo;nz,zn le;vg,gv	130
+忒看的	tēi;yx,xy kàn;um,mu de;bu,ub	90
+忒可爱	tēi;yx,xy kě;dk,kd ài;vy,yv	110
+忒快了	tēi;yx,xy kuài;xy,yx le;vg,gv	150
+忒冷了	tēi;yx,xy lěng;ul,lu le;vg,gv	90
+忒麻烦	tēi;yx,xy má;gl,lg fán;hy,yh	100
+忒慢了	tēi;yx,xy màn;xm,mx le;vg,gv	80
+忒美了	tēi;yx,xy měi;dd le;vg,gv	90
+忒难看	tēi;yx,xy nán;yv,vy kàn;um,mu	90
+忒牛逼	tēi;yx,xy niú;pg,gp bī;zt,tz	90
+忒便宜	tēi;yx,xy pián;rg,gr yi;bq,qb	70
+忒强了	tēi;yx,xy qiáng;gs,sg le;vg,gv	90
+忒少了	tēi;yx,xy shǎo;xp,px le;vg,gv	180
+忒甜了	tēi;yx,xy tián;ug,gu le;vg,gv	40
+忒喜欢	tēi;yx,xy xǐ;uk,ku huān;yq,qy	110
+忒吓人	tēi;yx,xy xià;kx,xk rén;pn,np	100
+忒小了	tēi;yx,xy xiǎo;gp,pg le;vg,gv	150
+忒有才	tēi;yx,xy yǒu;yy cái;hg,gh	100
+忒早了	tēi;yx,xy zǎo;ru,ur le;vg,gv	70
+忒长了	tēi;yx,xy zhǎng;ph,hp le;vg,gv	60
+没落到	méi;uy,yu luò;cl,lc dào;vd,dv	220
+没落地	mò;uy,yu luò;cl,lc de;ty,yt	310
+血债血还	xuè;pm,mp zhài;rz,zr xiě;pm,mp huán;zb,bz	71
+血债血偿	xuè;pm,mp zhài;rz,zr xiě;pm,mp cháng;ri,ir	71
+难兄难弟	nán;yv,vy xiōng;ke,ek nàn;yv,vy dì;dg,gd	717
+卡在那里	qiǎ;ub,bu zài;yt,ty nà;de,ed lǐ;rt,tr	39
+卡在哪里	qiǎ;ub,bu zài;yt,ty nǎ;kn,nk lǐ;rt,tr	32
+就卡在那里了	jiù;jy,yj qiǎ;ub,bu zài;yt,ty nà;de,ed lǐ;rt,tr le;vg,gv	1
+碍着您了	ài;uc,cu zháo;ym,my nín;nx,xn le;vg,gv	4
+忒矮了吧	tēi;yx,xy ǎi;uw,wu le;vg,gv ba;kb,bk	43
+忒白了吧	tēi;yx,xy bái;pr,rp le;vg,gv ba;kb,bk	60
+忒薄了吧	tēi;yx,xy báo;cc le;vg,gv ba;kb,bk	60
+忒不方便	tēi;yx,xy bù;hx,xh fāng;dw,wd biàn;rg,gr	11
+忒不给力	tēi;yx,xy bù;hx,xh gěi;sh,hs lì;vp,pv	11
+忒不好看	tēi;yx,xy bù;hx,xh hǎo;nz,zn kàn;um,mu	3
+忒不好走	tēi;yx,xy bù;hx,xh hǎo;nz,zn zǒu;tz,zt	60
+忒不讲究	tēi;yx,xy bù;hx,xh jiǎng;yj,jy jiu;xj,jx	13
+忒不靠谱	tēi;yx,xy bú;hx,xh kào;gf,fg pǔ;yp,py	24
+忒不容易	tēi;yx,xy bù;hx,xh róng;bg,gb yì;rw,wr	11
+忒不是人	tēi;yx,xy bú;hx,xh shì;dz,zd rén;pn,np	32
+忒不听话	tēi;yx,xy bù;hx,xh tīng;kj,jk huà;yu,uy	5
+忒不喜欢	tēi;yx,xy bù;hx,xh xǐ;uk,ku huān;yq,qy	1
+忒不要脸	tēi;yx,xy bú;hx,xh yào;xn,nx liǎn;yq,qy	14
+忒丑了吧	tēi;yx,xy chǒu;vu,uv le;vg,gv ba;kb,bk	142
+忒长了吧	tēi;yx,xy cháng;ph,hp le;vg,gv ba;kb,bk	60
+忒大了吧	tēi;yx,xy dà;hr,rh le;vg,gv ba;kb,bk	23
+忒短了吧	tēi;yx,xy duǎn;ud,du le;vg,gv ba;kb,bk	115
+忒对不起	tēi;yx,xy duì;yc,cy bù;hx,xh qǐ;zj,jz,zy,yz	128
+忒多了吧	tēi;yx,xy duō;xx le;vg,gv ba;kb,bk	295
+忒高了吧	tēi;yx,xy gāo;wk,kw le;vg,gv ba;kb,bk	1
+忒贵了吧	tēi;yx,xy guì;vb,bv le;vg,gv ba;kb,bk	250
+忒好了吧	tēi;yx,xy hǎo;nz,zn le;vg,gv ba;kb,bk	60
+忒黑了吧	tēi;yx,xy hēi;uh,hu le;vg,gv ba;kb,bk	60
+忒黑了点	tēi;yx,xy hēi;uh,hu le;vg,gv diǎn;vh,hv	7
+忒红了吧	tēi;yx,xy hóng;sg,gs le;vg,gv ba;kb,bk	60
+忒厚了吧	tēi;yx,xy hòu;iz,zi le;vg,gv ba;kb,bk	115
+忒坏了吧	tēi;yx,xy huài;tb,bt le;vg,gv ba;kb,bk	43
+忒黄了吧	tēi;yx,xy huáng;cb,bc le;vg,gv ba;kb,bk	60
+忒贱了吧	tēi;yx,xy jiàn;bg,gb le;vg,gv ba;kb,bk	60
+忒近了吧	tēi;yx,xy jìn;zj,jz le;vg,gv ba;kb,bk	41
+忒旧了吧	tēi;yx,xy jiù;ur,ru le;vg,gv ba;kb,bk	60
+忒苦了吧	tēi;yx,xy kǔ;cg,gc le;vg,gv ba;kb,bk	60
+忒宽了吧	tēi;yx,xy kuān;bj,jb le;vg,gv ba;kb,bk	60
+忒懒了吧	tēi;yx,xy lǎn;xl,lx le;vg,gv ba;kb,bk	60
+忒蓝了吧	tēi;yx,xy lán;cj,jc le;vg,gv ba;kb,bk	60
+忒浪漫了	tēi;yx,xy làng;ul,lu màn;um,mu le;vg,gv	10
+忒冷了吧	tēi;yx,xy lěng;ul,lu le;vg,gv ba;kb,bk	60
+忒厉害了	tēi;yx,xy lì;iw,wi hai;bk,kb le;vg,gv	18
+忒绿了吧	tēi;yx,xy lǜ;sl,ls le;vg,gv ba;kb,bk	60
+忒没出息	tēi;yx,xy méi;uy,yu chū;iu,ui xī;zx,xz	1
+忒美了吧	tēi;yx,xy měi;dd le;vg,gv ba;kb,bk	60
+忒没意思	tēi;yx,xy méi;uy,yu yì;yx,xy sī;tx,xt	11
+忒木勒哥	tēi;yx,xy mù;ub,bu lè;gl,lg gē;kk	6
+忒便宜了	tēi;yx,xy pián;rg,gr yi;bq,qb le;vg,gv	64
+忒浅了吧	tēi;yx,xy qiǎn;ug,gu le;vg,gv ba;kb,bk	60
+忒强了吧	tēi;yx,xy qiáng;gs,sg le;vg,gv ba;kb,bk	60
+忒轻了吧	tēi;yx,xy qīng;ig,gi le;vg,gv ba;kb,bk	60
+忒软了吧	tēi;yx,xy ruǎn;iq,qi le;vg,gv ba;kb,bk	60
+忒弱了吧	tēi;yx,xy ruò;gu,ug le;vg,gv ba;kb,bk	60
+忒少了吧	tēi;yx,xy shǎo;xp,px le;vg,gv ba;kb,bk	60
+忒深了吧	tēi;yx,xy shēn;um,mu le;vg,gv ba;kb,bk	60
+忒他妈的	tēi;yx,xy tā;ry,yr mā;nm,mn de;bu,ub	5
+忒甜了吧	tēi;yx,xy tián;ug,gu le;vg,gv ba;kb,bk	60
+忒小了吧	tēi;yx,xy xiǎo;gp,pg le;vg,gv ba;kb,bk	60
+忒新了吧	tēi;yx,xy xīn;qj,jq le;vg,gv ba;kb,bk	60
+忒硬了吧	tēi;yx,xy yìng;ug,gu le;vg,gv ba;kb,bk	2
+忒有意思	tēi;yx,xy yǒu;yy yì;yx,xy sī;tx,xt	12
+忒远了吧	tēi;yx,xy yuǎn;zy,yz le;vg,gv ba;kb,bk	60
+忒脏了吧	tēi;yx,xy zāng;yv,vy le;vg,gv ba;kb,bk	60
+忒窄了吧	tēi;yx,xy zhǎi;xv,vx le;vg,gv ba;kb,bk	60
+忒长了吧	tēi;yx,xy zhǎng;ph,hp le;vg,gv ba;kb,bk	60
+忒重了吧	tēi;yx,xy zhòng;ql,lq le;vg,gv ba;kb,bk	60
+没收	méi;uy,yu shōu;jw,wj	236
+暴晒	pù;ru,ur shài;rx,xr	234
+大王	dài;hr,rh wang;ht,th	226
+教会	jiāo;xw,wx huì;ry,yr	1546
+爱教	ài;vy,yv jiāo;xw,wx	64
+不教	bù;hx,xh jiāo;xw,wx	1869
+回调	huí;kk diào;yv,vy	5725
+回调函数	huí;kk diào;yv,vy hán;lu,ul shù;lw,wl	265
+结果	jiē;sj,js guǒ;rm,mr	374
+看不了	kàn;um,mu bù;hx,xh le;vg,gv	260
+卡住	qiǎ;ub,bu zhù;rv,vr	3355
+睡着	shuì;mi,im zhe;ym,my	664
+没地	mò;uy,yu dì;ty,yt	12
+办不了	bàn;lb,bl bù;hx,xh le;vg,gv	1213
+报不了	bào;uy,yu bù;hx,xh le;vg,gv	180
+软弹	ruǎn;iq,qi tán;gd,dg	55
+露出	lù;yl,ly chū;iu,ui	883
+丁丁	zhēng;hg,gh zhēng;hg,gh	274
+没看着	méi;uy,yu kàn;um,mu zháo;ym,my	140
+下不了	xià;hb,bh bù;hx,xh liǎo;vg,gv	295
+有多重	yǒu;yy duō;xx chóng;ql,lq	250
+多重	duō;xx zhòng;ql,lq	36513
+不干	bù;hx,xh gān;hu,uh	4362
+大夫	dà;hr,rh fū;er,re	1191
+薄膜	bó;cc mó;ym,my	858
+没过了	mò;uy,yu guò;zc,cz le;vg,gv	121
+没过我	mò;uy,yu guò;zc,cz wǒ;ug,gu	41
+没过线	mò;uy,yu guò;zc,cz xiàn;sg,gs	12
+没过	mò;uy,yu guò;zc,cz	1291
+摩挲	mó;mu,um suō;uu	14040
+公差	gōng;bs,sb chā;yg,gy	853
+好高	hào;nz,zn gāo;wk,kw	497
+好强	hào;nz,zn qiáng;gs,sg	2692
+攒个	cuán;uz,zu gè;ru,ur	390
+攒个	zǎn;uz,zu gè;ru,ur	921
+背着	bēi;by,yb zhe;ym,my	1323
+外传	wài;xb,bx chuán;rv,vr	3753
+长点儿	cháng;ph,hp diǎn;vh,hv er;pg,gp	290
+长点儿	zhǎng;ph,hp diǎn;vh,hv er;pg,gp	264
+有的行	yǒu;yy de;bu,ub háng;rd,dr	230
+就得到	jiù;jy,yj děi;rc,cr dào;vd,dv	1204
+就得到	jiù;jy,yj dé;rc,cr dào;vd,dv	500
+调回来	tiáo;yv,vy huí;kk lái;hm,mh	284
+调回了	tiáo;yv,vy huí;kk le;vg,gv	385
+调回去	tiáo;yv,vy huí;kk qù;ts,st	120
+长了	cháng;ph,hp le;vg,gv	5826
+哀乐	āi;wy,yw lè;pv,vp	1445
+炸锅	zhá;hv,vh guō;jn,nj	662
+调回	tiáo;yv,vy huí;kk	381
+掉色	diào;uv,vu sè;db,bd	550
+掉色	diào;uv,vu shǎi;db,bd	550
+大方	dà;hr,rh fang;dw,wd	469
+落魄	luò;cl,lc tuò;bg,gb	3091
+落魄	luò;cl,lc bó;bg,gb	984
+沉甸甸	chén;ur,ru diān;bt,tb diān;bt,tb	1147
+沉甸甸	chén;ur,ru diàn;bt,tb diàn;bt,tb	1117
+热腾腾	rè;vh,hv téng;ym,my téng;ym,my	142
+热腾腾	rè;vh,hv tēng;ym,my tēng;ym,my	112
+大爷	dà;hr,rh yé;fe,ef	2020
+兄弟	xiōng;ke,ek di;dg,gd	41923
+姑父	gū;ng,gn fù;bi,ib	1166
+女婿	nǚ;vp,pv xù;ny,yn	1492
+得说	děi;rc,cr shuō;yd,dy	400
+朝阳	zhāo;vy,yv,uy,yu yáng;er,re	17711
+朝阳	cháo;vy,yv,uy,yu yáng;er,re	2920
+单行	dān;dz,zd xíng;rd,dr	4473
+单行	dān;dz,zd háng;rd,dr	2600
+串行	chuàn;lu,ul xíng;rd,dr	679
+串行	chuàn;lu,ul háng;rd,dr	679
+同行	tóng;xk,kx háng;rd,dr	28559
+同行	tóng;xk,kx xíng;rd,dr	2409
+多行	duō;xx xíng;rd,dr	1154
+多行	duō;xx háng;rd,dr	1490
+不了了	bù;hx,xh liǎo;vg,gv liǎo;vg,gv	1622
+不了了	bù;hx,xh liǎo;vg,gv le;vg,gv	1081
+爿字旁	chuáng;vu,uv zì;bz,zb páng;wf,fw	13
+爿字旁	pán;vu,uv zì;bz,zb páng;wf,fw	13
+钉死	dīng;jd,dj sǐ;db,bd	126
+肚子	dù;yt,ty zi;lh,hl	13420
+肚子	dǔ;yt,ty zi;lh,hl	597
+躯壳	qū;uq,qu ké;ur,ru	93
+姓种	xìng;nu,un chóng;hv,vh	3
+落了	là;cl,lc le;vg,gv	6074
+落了	luò;cl,lc le;vg,gv	4731
+迫降	pò;zb,bz xiáng;ey,ye	290
+迫降	pò;zb,bz jiàng;ey,ye	3918
+浅浅	jiān;ug,gu jiān;ug,gu	927
+浅浅	qiǎn;ug,gu qiǎn;ug,gu	447
+不了	bù;hx,xh liǎo;vg,gv	45439
+不了	bù;hx,xh le;vg,gv	45437
+着人	zhuó;ym,my rén;pn,np	149
+闲着	xián;mm zhāo;ym,my	555
+琢磨	zuó;wu,uw mo;mu,um	13214
+琢磨	zhuó;wu,uw mó;mu,um	13214
+线长	xiàn;sg,gs zhǎng;ph,hp	192
+看好	kān;um,mu hǎo;nz,zn	18643
+看着	kān;um,mu zhe;ym,my	2226
+好这口	hào;nz,zn zhè;zw,wz kǒu;uv,vu	490
+好这口	hào;nz,zn zhèi;zw,wz kǒu;uv,vu	490
+不得	bù;hx,xh dé;rc,cr	25935
+不得	bù;hx,xh děi;rc,cr	320
+调对了	tiáo;yv,vy duì;yc,cy le;vg,gv	310
+调对了	diào;yv,vy duì;yc,cy le;vg,gv	624
+转来转去	zhuàn;iv,vi lái;hm,mh zhuàn;iv,vi qù;ts,st	60
+转来转去	zhuǎn;iv,vi lái;hm,mh zhuǎn;iv,vi qù;ts,st	25
+得了	dé;rc,cr liǎo;vg,gv	610
+得了	dé;rc,cr le;vg,gv	2610
+赢得了	yíng;wf,fw,wb,bw de;rc,cr liǎo;vg,gv
+得是	de;rc,cr shì;dz,zd	707
+得是	děi;rc,cr shì;dz,zd	410
+还回	huán;zb,bz huí;kk	302
+还回	hái;zb,bz huí;kk	218
+看好他	kān;um,mu hǎo;nz,zn tā;ry,yr	400
+看好他	kàn;um,mu hǎo;nz,zn tā;ry,yr	400
+深藏不露	shēn;um,mu cáng;ci,ic bú;hx,xh lòu;yl,ly	56
+还回去吧	huán;zb,bz huí;kk qù;ts,st ba;kb,bk	26
+还回去吧	hái;zb,bz huí;kk qù;ts,st ba;kb,bk	26
+还回去吗	huán;zb,bz huí;kk qù;ts,st ma;km,mk	25
+还回去吗	hái;zb,bz huí;kk qù;ts,st ma;km,mk	25
+还回来吗	hái;zb,bz huí;kk lái;hm,mh ma;km,mk	18
+还回来吗	huán;zb,bz huí;kk lái;hm,mh ma;km,mk	2
+还回来了	huán;zb,bz huí;kk lái;hm,mh le;vg,gv	37
+还回来了	hái;zb,bz huí;kk lái;hm,mh le;vg,gv	26
+还回来啊	huán;zb,bz huí;kk lái;hm,mh a;ka,ak	8
+还回来啊	hái;zb,bz huí;kk lái;hm,mh a;ka,ak	17
+还回来吧	huán;zb,bz huí;kk lái;hm,mh ba;kb,bk	7
+还回来吧	hái;zb,bz huí;kk lái;hm,mh ba;kb,bk	9
+还回去	huán;zb,bz huí;kk qù;ts,st	102
+还回去	hái;zb,bz huí;kk qù;ts,st	1201
+还回来	huán;zb,bz huí;kk lái;hm,mh	794
+还回来	hái;zb,bz huí;kk lái;hm,mh	733
+还给那	hái;zb,bz gěi;sh,hs nà;de,ed	90
+还给你	hái;zb,bz gěi;sh,hs nǐ;re,er	250
+还给谁	hái;zb,bz gěi;sh,hs shuí;yv,vy	50
+还给他	hái;zb,bz gěi;sh,hs tā;ry,yr	250
+还给她	hái;zb,bz gěi;sh,hs tā;ny,yn	230
+还给我	hái;zb,bz gěi;sh,hs wǒ;ug,gu	290
+还给这	hái;zb,bz gěi;sh,hs zhè;zw,wz	110
+你还给	nǐ;re,er hái;zb,bz gěi;sh,hs	140
+他还给	tā;ry,yr hái;zb,bz gěi;sh,hs	130
+我还给	wǒ;ug,gu hái;zb,bz gěi;sh,hs	898
+还给你钱	hái;zb,bz gěi;sh,hs nǐ;re,er qián;jg,gj	22
+还给她过	hái;zb,bz gěi;sh,hs tā;ny,yn guò;zc,cz	7
+还给她们	hái;zb,bz gěi;sh,hs tā;ny,yn men;rm,mr	30
+什么时候还	shén;ru,ur me;ps,sp shí;rc,cr hòu;ru,ur huán;zb,bz	1
+下次一定还	xià;hb,bh cì;uq,qu yī;h dìng;bz,zb huán;zb,bz	1
+还都	huán;zb,bz dū;ve,ev	95
+弹弹	tán;gd,dg tán;gd,dg	163
+还都	hái;zb,bz dōu;ve,ev	2580
+重载	zhòng;ql,lq zài;gi,ig	472
+重载	chóng;ql,lq zài;gi,ig	808
+把子	bǎ;ub,bu zi;lh,hl	754
+罢了	bà;sq,qs le;vg,gv	2230
+总长	zǒng;dx,xd cháng;ph,hp	3710
+总长	zǒng;dx,xd zhǎng;ph,hp	450
+罢了	bà;sq,qs liǎo;vg,gv	650
+白庙	bái;pr,rp miào;gy,yg	1436
+便宜	biàn;rg,gr yí;bq,qb	4491
+不长	bǔ;hx,xh cháng;ph,hp	2032
+不为	bú;hx,xh wèi;ld,dl	2388
+不为	bù;hx,xh wéi;ld,dl	2418
+不长	bù;hx,xh zhǎng;ph,hp	1334
+长的	cháng;ph,hp de;bu,ub	14363
+咳痰	kǎ;kh,hk tán;by,yb	51
+委屈	wěi;hn,nh qu;ui,iu	136
+精神	jīng;mq,qm shen;uu	1147
+朴树	pò;mb,bm shù;md,dm	2837
+干将	gān;hu,uh jiāng;jc,cj
+长不长	cháng;ph,hp bù;hx,xh cháng;ph,hp	408
+长头发	cháng;ph,hp tóu;dd fā;vp,pv	645
+长头发	zhǎng;ph,hp tóu;dd fā;vp,pv	500
+长尾巴	cháng;ph,hp wěi;um,mu bā;vu,uv	108
+长尾巴	zhǎng;ph,hp wěi;um,mu bā;vu,uv	400
+长细纹	cháng;ph,hp xì;st,ts wén;sw,ws	20
+长细纹	zhǎng;ph,hp xì;st,ts wén;sw,ws	250
+长羽毛	cháng;ph,hp yǔ;xx máo;ph,hp	250
+长羽毛	zhǎng;ph,hp yǔ;xx máo;ph,hp	11
+区队长	qū;yy,yi,iy duì;er,re zhǎng;ph,hp	280
+会落下	huì;ry,yr là;cl,lc xià;hb,bh	470
+落下了	là;cl,lc xià;hb,bh le;vg,gv	120
+他落下	tā;ry,yr là;cl,lc xià;hb,bh	588
+我落下	wǒ;ug,gu là;cl,lc xià;hb,bh	511
+已落下	yǐ;vh,hv là;cl,lc xià;hb,bh	110
+落下的	là;cl,lc xià;hb,bh de;bu,ub	312
+落下一个	là;cl,lc xià;hb,bh yí;h gè;ru,ur	1
+落下一个人	là;cl,lc xià;hb,bh yí;h gè;ru,ur rén;pn,np	1
+不要落下	bú;hx,xh yào;xn,nx là;cl,lc xià;hb,bh	33
+不要落下	bú;hx,xh yào;xn,nx lào;cl,lc xià;hb,bh	33
+落下的功课	là;cl,lc xià;hb,bh de;bu,ub gōng;gl,lg kè;yg,gy	1
+落下的课程	là;cl,lc xià;hb,bh de;bu,ub kè;yg,gy chéng;hi,ih	1
+已经落下了	yǐ;vh,hv jīng;sg,gs là;cl,lc xià;hb,bh le;vg,gv	1
+谁认得	shéi;yv,vy rèn;yr,ry de;rc,cr	444
+干爽了	gàn;hu,uh shuǎng;dy,yd,di,id le;vg,gv	358
+一点	yī;h diǎn;vh,hv	1087
+汤汤	tāng;un,nu tāng;un,nu	164
+贴吧	tiē;bv,vb bā;kb,bk	19915
+找着	zhǎo;ug,gu zhe;ym,my	830
+再长	zài;hr,rh cháng;ph,hp	333
+行道	háng;rd,dr dào;zu,uz	1394
+重读	zhòng;ql,lq dú;ym,my	2836
+一专	yī;h zhuān;hh	180
+磨豆腐	mò;mu,um dòu;hu,uh fu;fr,rf	55
+颜色差	yán;iy,yi sè;db,bd chā;yg,gy	758
+冷战	lěng;ul,lu zhan;vg,gv	4039
+打冷战	dǎ;ud,du lěng;ul,lu zhan;vg,gv	73
+打个冷战	dǎ;ud,du gè;ru,ur lěng;ul,lu zhàn;vg,gv	358
+打了个冷战	dǎ;ud,du le;vg,gv gè;ru,ur lěng;ul,lu zhan;vg,gv	1
+重活	chóng;ql,lq huó;uu	609
+重天	chóng;ql,lq tiān;hd,dh	459
+穿着	chuān;xy,yx zhuó;ym,my	640
+穿着清凉	chuān;xy,yx zhe;ym,my qīng;uq,qu liáng;uj,ju	23
+赶场	gǎn;zg,gz cháng;tn,nt	126
+调配	diào;yv,vy pèi;yj,jy,yy	690
+更为	gèng;hi,ih wèi;ld,dl	1313
+可调	kě;dk,kd diào;yv,vy	268
+更为	gēng;hi,ih wéi;ld,dl	143
+行长	háng;rd,dr zhǎng;ph,hp	470
+见长	jiàn;xe,ex cháng;ph,hp	851
+见长	jiàn;xe,ex zhǎng;ph,hp	428
+落下	là;cl,lc xià;hb,bh	10762
+累累	léi;ts,st léi;ts,st	98
+累累	lěi;ts,st lěi;ts,st	68
+落下	luò;cl,lc xià;hb,bh	10764
+略长	lüè;tg,gt cháng;ph,hp	450
+掠夺	lüè;uj,ju duó;dc,cd	988
+掠夺	lüě;uj,ju duó;dc,cd	958
+略长	lüè;tg,gt zhǎng;ph,hp	180
+美的	měi;dd dì;bu,ub	20709
+命中	mìng;rk,kr zhōng;ku,uk	6999
+命中	mìng;rk,kr zhòng;ku,uk	5760
+年长	nián;ru,ur cháng;ph,hp	1450
+年长	nián;ru,ur zhǎng;ph,hp	2520
+便宜	pián;rg,gr yi;bq,qb	3423
+大都	dà;hr,rh dū;ve,ev	350
+数次	shù;lw,wl cì;uq,qu	6083
+数次	shuò;lw,wl cì;uq,qu	5006
+随行	suí;ey,ye háng;rd,dr	550
+随行	suí;ey,ye xíng;rd,dr	497
+所长	suǒ;hj,jh cháng;ph,hp	3222
+所长	suǒ;hj,jh zhǎng;ph,hp	2790
+调配	tiáo;yv,vy pèi;yj,jy,yy	620
+调为	tiáo;yv,vy wéi;ld,dl	5995
+都为	dōu;ve,ev wéi;ld,dl	999
+我为	wǒ;ug,gu wèi;ld,dl	2042
+我为	wǒ;ug,gu wéi;ld,dl	1612
+五行	wǔ;hw,wh háng;rd,dr	3367
+五行	wǔ;hw,wh xíng;rd,dr	3367
+相称	xiāng;mm chèn;he,eh	827
+相称	xiāng;mm chēng;he,eh	217
+血晕	xiě;pm,mp yùn;rj,jr	725
+血晕	xuè;pm,mp yùn;rj,jr	1769
+一行	yì;h háng;rd,dr	170
+一通	yí;h tòng;zy,yz	2205
+一通	yì;h tōng;zy,yz	2175
+一行	yì;h xíng;rd,dr	5558
+越长	yuè;zw,wz cháng;ph,hp	2270
+越长	yuè;zw,wz zhǎng;ph,hp	3972
+炸鱼	zhá;hv,vh yú;dt,td	2636
+炸鱼	zhà;hv,vh yú;dt,td	2606
+喜乐	xǐ;uk,ku yuè;pv,vp	111
+长的	zhǎng;ph,hp de;bu,ub	1583
+长牙	zhǎng;ph,hp yá;hv,vh	293
+长牙	cháng;ph,hp yá;hv,vh	382
+长芽	cháng;ph,hp yá;cy,yc	352
+重活	zhòng;ql,lq huó;uu	1859
+重活	chóng;ql,lq huó;uu	639
+按这	àn;ua,au zhèi;zw,wz	400
+把这	bǎ;ub,bu zhèi;zw,wz	650
+被这	bèi;yp,py zhèi;zw,wz	530
+比这	bǐ;bb zhèi;zw,wz	600
+从这	cóng;rr zhèi;zw,wz	620
+但这	dàn;rd,dr zhèi;zw,wz	770
+到这	dào;vd,dv zhèi;zw,wz	620
+对这	duì;yc,cy zhèi;zw,wz	650
+而这	ér;hp,ph zhèi;zw,wz	720
+放这	fàng;fw,wf zhèi;zw,wz	400
+干这	gàn;hu,uh zhèi;zw,wz	460
+搁这	gē;ug,gu zhèi;zw,wz	350
+跟这	gēn;zg,gz zhèi;zw,wz	480
+管这	guǎn;vg,gv zhèi;zw,wz	370
+将这	jiāng;jc,cj zhèi;zw,wz	600
+就这	jiù;jy,yj zhèi;zw,wz	640
+看这	kàn;um,mu zhèi;zw,wz	650
+靠这	kào;gf,fg zhèi;zw,wz	460
+来这	lái;hm,mh zhèi;zw,wz	670
+离这	lí;wn,nw zhèi;zw,wz	450
+没这	méi;uy,yu zhèi;zw,wz	470
+那这	nà;de,ed zhèi;zw,wz	560
+你这	nǐ;re,er zhèi;zw,wz	660
+您这	nín;nx,xn zhèi;zw,wz	510
+瞧这	qiáo;mj,jm zhèi;zw,wz	460
+让这	ràng;yu,uy zhèi;zw,wz	550
+送这	sòng;zg,gz zhèi;zw,wz	340
+他这	tā;ry,yr zhèi;zw,wz	630
+她这	tā;ny,yn zhèi;zw,wz	520
+为这	wèi;ld,dl zhèi;zw,wz	560
+问这	wèn;mk,km zhèi;zw,wz	600
+我这	wǒ;ug,gu zhèi;zw,wz	690
+用这	yòng;yu,uy zhèi;zw,wz	560
+在这	zài;yt,ty zhèi;zw,wz	800
+咱这	zán;kz,zk zhèi;zw,wz	470
+照这	zhào;vh,hv zhèi;zw,wz	390
+这爱	zhèi;zw,wz ài;vy,yv	360
+这把	zhèi;zw,wz bǎ;ub,bu	590
+这般	zhèi;zw,wz bān;vy,yv	560
+这版	zhèi;zw,wz bǎn;pf,fp	530
+这班	zhèi;zw,wz bān;ww,wu,uw	420
+这半	zhèi;zw,wz bàn;df,fd	360
+这帮	zhèi;zw,wz bāng;bj,jb	580
+这包	zhèi;zw,wz bāo;bs,sb	430
+这杯	zhèi;zw,wz bēi;mb,bm	500
+这本	zhèi;zw,wz běn;mh,hm	760
+这笔	zhèi;zw,wz bǐ;vm,mv	620
+这比	zhèi;zw,wz bǐ;bb	580
+这边	zhèi;zw,wz biān;zl,lz	730
+这便	zhèi;zw,wz biàn;rg,gr	450
+这表	zhèi;zw,wz biǎo;fy,yf	410
+这并	zhèi;zw,wz bìng;dk,kd	620
+这病	zhèi;zw,wz bìng;bb	490
+这饼	zhèi;zw,wz bǐng;ub,bu	360
+这柄	zhèi;zw,wz bǐng;mb,bm	330
+这波	zhèi;zw,wz bō;up,pu	600
+这拨	zhèi;zw,wz bō;uf,fu	350
+这部	zhèi;zw,wz bù;le,el	780
+这不	zhèi;zw,wz bù;hx,xh	670
+这步	zhèi;zw,wz bù;vp,pv	500
+这才	zhèi;zw,wz cái;hg,gh	600
+这菜	zhèi;zw,wz cài;cc	540
+这餐	zhèi;zw,wz cān;du,ud	460
+这册	zhèi;zw,wz cè;pv,vp	350
+这侧	zhèi;zw,wz cè;rz,zr	310
+这层	zhèi;zw,wz céng;uy,yu	560
+这茬	zhèi;zw,wz chá;cz,zc	420
+这茶	zhèi;zw,wz chá;cm,mc	390
+这场	zhèi;zw,wz chǎng;tn,nt	730
+这车	zhèi;zw,wz chē;hv,vh	590
+这城	zhèi;zw,wz chéng;ti,it	330
+这处	zhèi;zw,wz chù;wb,bw	530
+这出	zhèi;zw,wz chū;iu,ui	450
+这串	zhèi;zw,wz chuàn;lu,ul	440
+这船	zhèi;zw,wz chuán;vk,kv	330
+这次	zhèi;zw,wz cì;uq,qu	810
+这词	zhèi;zw,wz cí;ys,sy	510
+这从	zhèi;zw,wz cóng;rr	520
+这村	zhèi;zw,wz cūn;mc,cm	360
+这大	zhèi;zw,wz dà;hr,rh	500
+这代	zhèi;zw,wz dài;ry,yr	510
+这袋	zhèi;zw,wz dài;dy,yd	350
+这单	zhèi;zw,wz dān;dz,zd	470
+这档	zhèi;zw,wz dàng;md,dm	510
+这道	zhèi;zw,wz dào;zu,uz	630
+这倒	zhèi;zw,wz dào;rd,dr	470
+这到	zhèi;zw,wz dào;vd,dv	420
+这刀	zhèi;zw,wz dāo;vp,pv	350
+这得	zhèi;zw,wz dé;rc,cr	510
+这等	zhèi;zw,wz děng;vs,sv	540
+这灯	zhèi;zw,wz dēng;hd,dh	320
+这地	zhèi;zw,wz dì;ty,yt	460
+这点	zhèi;zw,wz diǎn;vh,hv	750
+这店	zhèi;zw,wz diàn;gv,vg	590
+这碟	zhèi;zw,wz dié;um,mu	340
+这顶	zhèi;zw,wz dǐng;dy,yd	450
+这栋	zhèi;zw,wz dòng;md,dm	540
+这都	zhèi;zw,wz dōu;ve,ev	620
+这段	zhèi;zw,wz duàn;py,yp	770
+这端	zhèi;zw,wz duān;le,el	330
+这对	zhèi;zw,wz duì;yc,cy	710
+这堆	zhèi;zw,wz duī;tv,vt	450
+这队	zhèi;zw,wz duì;er,re	390
+这顿	zhèi;zw,wz dùn;ty,yt	550
+这多	zhèi;zw,wz duō;xx	470
+这朵	zhèi;zw,wz duǒ;jm,mj	440
+这儿	zhèi;zw,wz er;pg,gp	650
+这番	zhèi;zw,wz fān;ct,tc	540
+这饭	zhèi;zw,wz fàn;uf,fu	430
+这方	zhèi;zw,wz fāng;dw,wd	440
+这房	zhèi;zw,wz fáng;hf,fh	330
+这份	zhèi;zw,wz fèn;rf,fr	730
+这粉	zhèi;zw,wz fěn;mf,fm	300
+这封	zhèi;zw,wz fēng;gc,cg,tc,ct	580
+这风	zhèi;zw,wz fēng;ji,ij	350
+这幅	zhèi;zw,wz fú;jt,tj	600
+这副	zhèi;zw,wz fù;kd,dk	510
+这该	zhèi;zw,wz gāi;yh,hy	430
+这杆	zhèi;zw,wz gān;mg,gm	330
+这个	zhèi;zw,wz ge;ru,ur	960
+这歌	zhèi;zw,wz gē;gq,qg	490
+这哥	zhèi;zw,wz gē;kk	390
+这给	zhèi;zw,wz gěi;sh,hs	560
+这跟	zhèi;zw,wz gēn;zg,gz	620
+这根	zhèi;zw,wz gēn;mg,gm	540
+这更	zhèi;zw,wz gèng;hi,ih	500
+这狗	zhèi;zw,wz gǒu;qj,jq	440
+这股	zhèi;zw,wz gǔ;yy	580
+这瓜	zhèi;zw,wz guā;pp	320
+这关	zhèi;zw,wz guān;dt,td	470
+这罐	zhèi;zw,wz guàn;fv,vf,uv,vu	330
+这光	zhèi;zw,wz guāng;xe,ex	320
+这鬼	zhèi;zw,wz guǐ;bs,sb	360
+这锅	zhèi;zw,wz guō;jn,nj	500
+这还	zhèi;zw,wz hái;zb,bz	570
+这好	zhèi;zw,wz hǎo;nz,zn	430
+这号	zhèi;zw,wz hào;kv,vk	410
+这和	zhèi;zw,wz hé;hk,kh	660
+这盒	zhèi;zw,wz hé;hm,mh	400
+这很	zhèi;zw,wz hěn;rg,gr	570
+这户	zhèi;zw,wz hù;du,ud	440
+这壶	zhèi;zw,wz hú;uy,yu	340
+这话	zhèi;zw,wz huà;yu,uy	630
+这花	zhèi;zw,wz huā;ch,hc	400
+这画	zhèi;zw,wz huà;ut,tu	370
+这会	zhèi;zw,wz huì;ry,yr	620
+这回	zhèi;zw,wz huí;kk	620
+这婚	zhèi;zw,wz hūn;nh,hn	400
+这货	zhèi;zw,wz huò;hb,bh	640
+这活	zhèi;zw,wz huó;uu	440
+这伙	zhèi;zw,wz huǒ;rh,hr	390
+这火	zhèi;zw,wz huǒ;br,rb	350
+这几	zhèi;zw,wz jǐ;pv,vp	550
+这集	zhèi;zw,wz jí;vm,mv	520
+这既	zhèi;zw,wz jì;gw,wg	500
+这季	zhèi;zw,wz jì;hz,zh	470
+这鸡	zhèi;zw,wz jī;yn,ny	380
+这记	zhèi;zw,wz jì;yj,jy,yy	370
+这家	zhèi;zw,wz jiā;bu,ub	850
+这架	zhèi;zw,wz jià;jm,mj	530
+这价	zhèi;zw,wz jià;rj,jr	470
+这件	zhèi;zw,wz jiàn;rn,nr	680
+这间	zhèi;zw,wz jiān;mr,rm	620
+这将	zhèi;zw,wz jiāng;jc,cj	750
+这叫	zhèi;zw,wz jiào;kj,jk	630
+这脚	zhèi;zw,wz jiǎo;yq,qy	340
+这届	zhèi;zw,wz jiè;uy,yu	570
+这节	zhèi;zw,wz jié;ce,ec	420
+这就	zhèi;zw,wz jiù;jy,yj	760
+这酒	zhèi;zw,wz jiǔ;uy,yu	450
+这句	zhèi;zw,wz jù;bk,kb	640
+这局	zhèi;zw,wz jú;uk,ku	480
+这剧	zhèi;zw,wz jù;jd,dj	480
+这具	zhèi;zw,wz jù;qb,bq	450
+这卷	zhèi;zw,wz juǎn;dj,jd,ds,sd	350
+这卡	zhèi;zw,wz kǎ;ub,bu	440
+这看	zhèi;zw,wz kàn;um,mu	380
+这颗	zhèi;zw,wz kē;gy,yg	640
+这可	zhèi;zw,wz kě;dk,kd	610
+这棵	zhèi;zw,wz kē;mg,gm	480
+这科	zhèi;zw,wz kē;hd,dh	420
+这课	zhèi;zw,wz kè;yg,gy	410
+这刻	zhèi;zw,wz kè;hd,dh	320
+这口	zhèi;zw,wz kǒu;uv,vu	530
+这块	zhèi;zw,wz kuài;ty,yt	670
+这款	zhèi;zw,wz kuǎn;uq,qu	810
+这来	zhèi;zw,wz lái;hm,mh	410
+这类	zhèi;zw,wz lèi;md,dm	760
+这里	zhèi;zw,wz lǐ;rt,tr	850
+这粒	zhèi;zw,wz lì;ml,lm	440
+这俩	zhèi;zw,wz liǎ;rl,lr	600
+这脸	zhèi;zw,wz liǎn;yq,qy	420
+这连	zhèi;zw,wz lián;zi,iz	350
+这两	zhèi;zw,wz liǎng;xc,cx	640
+这辆	zhèi;zw,wz liàng;il,li	610
+这列	zhèi;zw,wz liè;dd	410
+这令	zhèi;zw,wz lìng;rd,dr	530
+这楼	zhèi;zw,wz lóu;ml,lm	390
+这路	zhèi;zw,wz lù;zg,gz	430
+这轮	zhèi;zw,wz lún;il,li	570
+这码	zhèi;zw,wz mǎ;um,mu	340
+这猫	zhèi;zw,wz māo;qm,mq	400
+这么	zhèi;zw,wz me;ps,sp	830
+这枚	zhèi;zw,wz méi;mw,wm	560
+这门	zhèi;zw,wz mén;dx,xd	610
+这米	zhèi;zw,wz mǐ;dm,md	360
+这面	zhèi;zw,wz miàn;ik,ki	520
+这名	zhèi;zw,wz míng;xk,kx	680
+这幕	zhèi;zw,wz mù;mj,jm	400
+这哪	zhèi;zw,wz nǎ;kn,nk	380
+这能	zhèi;zw,wz néng;sb,bs	520
+这年	zhèi;zw,wz nián;ru,ur	610
+这鸟	zhèi;zw,wz niǎo;wd,dw	350
+这怕	zhèi;zw,wz pà;xb,bx	250
+这排	zhèi;zw,wz pái;uf,fu	360
+这盘	zhèi;zw,wz pán;vm,mv	520
+这盆	zhèi;zw,wz pén;fm,mf	420
+这批	zhèi;zw,wz pī;ub,bu	640
+这匹	zhèi;zw,wz pǐ;ye,ey	420
+这篇	zhèi;zw,wz piān;vb,bv	780
+这片	zhèi;zw,wz piàn;pu,up	610
+这票	zhèi;zw,wz piào;xu,ux	410
+这瓶	zhèi;zw,wz píng;bw,wb	510
+这起	zhèi;zw,wz qǐ;zj,jz,zy,yz	650
+这期	zhèi;zw,wz qī;qy,yq	580
+这钱	zhèi;zw,wz qián;jg,gj	550
+这枪	zhèi;zw,wz qiāng;mc,cm	390
+这桥	zhèi;zw,wz qiáo;mq,qm	320
+这球	zhèi;zw,wz qiú;wq,qw	470
+这区	zhèi;zw,wz qū;yy,yi,iy	380
+这曲	zhèi;zw,wz qū;kc,ck	350
+这全	zhèi;zw,wz quán;rw,wr	360
+这圈	zhèi;zw,wz quān;kj,jk	340
+这券	zhèi;zw,wz quàn;dd	300
+这却	zhèi;zw,wz què;qe,eq	450
+这确	zhèi;zw,wz què;uj,ju	300
+这群	zhèi;zw,wz qún;jy,yj	640
+这让	zhèi;zw,wz ràng;yu,uy	680
+这人	zhèi;zw,wz rén;pn,np	600
+这日	zhèi;zw,wz rì;kh,hk	390
+这肉	zhèi;zw,wz ròu;nr,rn	420
+这啥	zhèi;zw,wz shá;ku,uk	390
+这扇	zhèi;zw,wz shàn;hy,yh	480
+这山	zhèi;zw,wz shān;uu	380
+这身	zhèi;zw,wz shēn;zp,pz	510
+这声	zhèi;zw,wz shēng;uu	350
+这是	zhèi;zw,wz shì;dz,zd	900
+这时	zhèi;zw,wz shí;rc,cr	710
+这事	zhèi;zw,wz shì;hu,uh	680
+这使	zhèi;zw,wz shǐ;rl,lr	550
+这诗	zhèi;zw,wz shī;ys,sy	390
+这首	zhèi;zw,wz shǒu;dz,zd,dm,md	640
+这手	zhèi;zw,wz shǒu;ph,hp	420
+这书	zhèi;zw,wz shū;vv	690
+这束	zhèi;zw,wz shù;mk,km	370
+这树	zhèi;zw,wz shù;md,dm	360
+这双	zhèi;zw,wz shuāng;yy	540
+这水	zhèi;zw,wz shuǐ;gv,vg	430
+这谁	zhèi;zw,wz shuí;yv,vy	410
+这说	zhèi;zw,wz shuō;yd,dy	380
+这厮	zhèi;zw,wz sī;is,si	460
+这艘	zhèi;zw,wz sōu;vy,yv	560
+这算	zhèi;zw,wz suàn;vc,cv	560
+这所	zhèi;zw,wz suǒ;hj,jh	620
+这台	zhèi;zw,wz tái;sk,ks	640
+这太	zhèi;zw,wz tài;dd	460
+这摊	zhèi;zw,wz tān;un,nu	320
+这趟	zhèi;zw,wz tàng;zu,uz	520
+这汤	zhèi;zw,wz tāng;un,nu	450
+这堂	zhèi;zw,wz táng;xt,tx	360
+这套	zhèi;zw,wz tào;di,id	700
+这题	zhèi;zw,wz tí;uy,yu	600
+这天	zhèi;zw,wz tiān;hd,dh	620
+这条	zhèi;zw,wz tiáo;wm,mw	720
+这贴	zhèi;zw,wz tiē;bv,vb	400
+这挺	zhèi;zw,wz tǐng;ut,tu	360
+这同	zhèi;zw,wz tóng;xk,kx	390
+这通	zhèi;zw,wz tōng;zy,yz	340
+这桶	zhèi;zw,wz tǒng;my,ym	320
+这头	zhèi;zw,wz tóu;dd	540
+这图	zhèi;zw,wz tú;kd,dk	520
+这团	zhèi;zw,wz tuán;kc,ck	410
+这腿	zhèi;zw,wz tuǐ;yt,ty	380
+这娃	zhèi;zw,wz wá;ng,gn,nt,tn	390
+这碗	zhèi;zw,wz wǎn;uw,wu	530
+这晚	zhèi;zw,wz wǎn;rm,mr	370
+这位	zhèi;zw,wz wèi;rl,lr	750
+这为	zhèi;zw,wz wéi;ld,dl	580
+这味	zhèi;zw,wz wèi;kw,wk	420
+这窝	zhèi;zw,wz wō;xn,nx	250
+这屋	zhèi;zw,wz wū;uv,vu	320
+这戏	zhèi;zw,wz xì;yg,gy	400
+这下	zhèi;zw,wz xià;hb,bh	620
+这虾	zhèi;zw,wz xiā;ix,xi	330
+这线	zhèi;zw,wz xiàn;sg,gs	310
+这项	zhèi;zw,wz xiàng;gy,yg	730
+这像	zhèi;zw,wz xiàng;rx,xr	430
+这厢	zhèi;zw,wz xiāng;ix,xi	400
+这些	zhèi;zw,wz xiē;ce,ec	900
+这鞋	zhèi;zw,wz xié;gg,gt,tg	430
+这心	zhèi;zw,wz xīn;dg,gd	350
+这行	zhèi;zw,wz xíng;rd,dr	580
+这样	zhèi;zw,wz yàng;my,ym	870
+这要	zhèi;zw,wz yào;xn,nx	550
+这药	zhèi;zw,wz yào;cy,yc	440
+这也	zhèi;zw,wz yě;vu,uv	780
+这页	zhèi;zw,wz yè;ib,bi	410
+这夜	zhèi;zw,wz yè;ww	330
+这一	zhèi;zw,wz yī;h	810
+这已	zhèi;zw,wz yǐ;vh,hv	430
+这又	zhèi;zw,wz yòu;vn,nv	560
+这有	zhèi;zw,wz yǒu;yy	510
+这油	zhèi;zw,wz yóu;uy,yu	330
+这与	zhèi;zw,wz yǔ;hv,vh	680
+这鱼	zhèi;zw,wz yú;dt,td	470
+这雨	zhèi;zw,wz yǔ;hu,uh	410
+这在	zhèi;zw,wz zài;yt,ty	690
+这则	zhèi;zw,wz zé;bd,db	610
+这站	zhèi;zw,wz zhàn;lv,vl	370
+这张	zhèi;zw,wz zhāng;gi,ig	750
+这章	zhèi;zw,wz zhāng;lz,zl	410
+这仗	zhèi;zw,wz zhàng;rv,vr	360
+这招	zhèi;zw,wz zhāo;uv,vu	570
+这真	zhèi;zw,wz zhēn;uj,ju	440
+这阵	zhèi;zw,wz zhèn;ei,ie	370
+这只	zhèi;zw,wz zhǐ;kb,bk	700
+这支	zhèi;zw,wz zhī;uy,yu	620
+这纸	zhèi;zw,wz zhǐ;su,us	350
+这枝	zhèi;zw,wz zhī;mv,vm	320
+这种	zhèi;zw,wz zhǒng;hv,vh	890
+这周	zhèi;zw,wz zhōu;xk,kx	590
+这株	zhèi;zw,wz zhū;mv,vm	430
+这注	zhèi;zw,wz zhù;uv,vu	360
+这桩	zhèi;zw,wz zhuāng;mv,vm	480
+这幢	zhèi;zw,wz zhuàng;jt,tj	450
+这桌	zhèi;zw,wz zhuō;um,mu,rm,mr	510
+这字	zhèi;zw,wz zì;bz,zb	420
+这宗	zhèi;zw,wz zōng;bu,ub	460
+这组	zhèi;zw,wz zǔ;sq,qs	610
+这罪	zhèi;zw,wz zuì;sf,fs	330
+这尊	zhèi;zw,wz zūn;dc,cd	510
+这座	zhèi;zw,wz zuò;gz,zg	710
+在不了	zài;yt,ty bu;hx,xh le;vg,gv	439
+啊这是	a;ka,ak zhèi;zw,wz shì;dz,zd	520
+啊这些	a;ka,ak zhèi;zw,wz xiē;ce,ec	500
+爱这个	ài;vy,yv zhèi;zw,wz ge;ru,ur	490
+爱这些	ài;vy,yv zhèi;zw,wz xiē;ce,ec	270
+爱这样	ài;vy,yv zhèi;zw,wz yàng;my,ym	310
+按这个	àn;ua,au zhèi;zw,wz ge;ru,ur	530
+俺这个	ǎn;rd,dr zhèi;zw,wz ge;ru,ur	350
+按这里	àn;ua,au zhèi;zw,wz lǐ;rt,tr	280
+俺这里	ǎn;rd,dr zhèi;zw,wz lǐ;rt,tr	240
+按这样	àn;ua,au zhèi;zw,wz yàng;my,ym	330
+按这种	àn;ua,au zhèi;zw,wz zhǒng;hv,vh	400
+把这次	bǎ;ub,bu zhèi;zw,wz cì;uq,qu	410
+把这段	bǎ;ub,bu zhèi;zw,wz duàn;py,yp	500
+把这个	bǎ;ub,bu zhèi;zw,wz ge;ru,ur	690
+把这集	bǎ;ub,bu zhèi;zw,wz jí;vm,mv	200
+把这类	bǎ;ub,bu zhèi;zw,wz lèi;md,dm	370
+把这里	bǎ;ub,bu zhèi;zw,wz lǐ;rt,tr	480
+把这两	bǎ;ub,bu zhèi;zw,wz liǎng;xc,cx	390
+把这项	bǎ;ub,bu zhèi;zw,wz xiàng;gy,yg	420
+把这些	bǎ;ub,bu zhèi;zw,wz xiē;ce,ec	660
+把这种	bǎ;ub,bu zhèi;zw,wz zhǒng;hv,vh	570
+白这样	bái;pr,rp zhèi;zw,wz yàng;my,ym	220
+办这样	bàn;lb,bl zhèi;zw,wz yàng;my,ym	270
+被这个	bèi;yp,py zhèi;zw,wz ge;ru,ur	570
+被这些	bèi;yp,py zhèi;zw,wz xiē;ce,ec	500
+被这样	bèi;yp,py zhèi;zw,wz yàng;my,ym	480
+被这种	bèi;yp,py zhèi;zw,wz zhǒng;hv,vh	490
+比这个	bǐ;bb zhèi;zw,wz ge;ru,ur	590
+比这里	bǐ;bb zhèi;zw,wz lǐ;rt,tr	490
+表这样	biǎo;fy,yf zhèi;zw,wz yàng;my,ym	260
+别这样	bié;ld,dl zhèi;zw,wz yàng;my,ym	450
+别这种	bié;ld,dl zhèi;zw,wz zhǒng;hv,vh	100
+不这样	bú;hx,xh zhèi;zw,wz yàng;my,ym	480
+才这点	cái;hg,gh zhèi;zw,wz diǎn;vh,hv	210
+猜这个	cāi;qq zhèi;zw,wz ge;ru,ur	290
+才这样	cái;hg,gh zhèi;zw,wz yàng;my,ym	450
+唱这歌	chàng;ki,ik zhèi;zw,wz gē;gq,qg	300
+朝这边	cháo;vy,yv,uy,yu zhèi;zw,wz biān;zl,lz	280
+趁这个	chèn;zp,pz zhèi;zw,wz ge;ru,ur	450
+趁这时	chèn;zp,pz zhèi;zw,wz shí;rc,cr	170
+成这样	chéng;wv,vw zhèi;zw,wz yàng;my,ym	600
+成这种	chéng;wv,vw zhèi;zw,wz zhǒng;hv,vh	340
+吃这个	chī;kq,qk zhèi;zw,wz ge;ru,ur	620
+吃这类	chī;kq,qk zhèi;zw,wz lèi;md,dm	370
+吃这里	chī;kq,qk zhèi;zw,wz lǐ;rt,tr	410
+吃这套	chī;kq,qk zhèi;zw,wz tào;di,id	320
+持这样	chí;us,su zhèi;zw,wz yàng;my,ym	270
+持这种	chí;us,su zhèi;zw,wz zhǒng;hv,vh	420
+穿这个	chuān;xy,yx zhèi;zw,wz ge;ru,ur	410
+穿这件	chuān;xy,yx zhèi;zw,wz jiàn;rn,nr	390
+次这样	cì;uq,qu zhèi;zw,wz yàng;my,ym	340
+从这个	cóng;rr zhèi;zw,wz ge;ru,ur	680
+从这里	cóng;rr zhèi;zw,wz lǐ;rt,tr	640
+打这个	dǎ;ud,du zhèi;zw,wz ge;ru,ur	440
+打这里	dǎ;ud,du zhèi;zw,wz lǐ;rt,tr	220
+带这里	dài;sj,js,cj,jc zhèi;zw,wz lǐ;rt,tr	250
+但这次	dàn;rd,dr zhèi;zw,wz cì;uq,qu	590
+但这都	dàn;rd,dr zhèi;zw,wz dōu;ve,ev	370
+但这会	dàn;rd,dr zhèi;zw,wz huì;ry,yr	320
+但这些	dàn;rd,dr zhèi;zw,wz xiē;ce,ec	670
+但这种	dàn;rd,dr zhèi;zw,wz zhǒng;hv,vh	650
+当这个	dāng;xz,zx zhèi;zw,wz ge;ru,ur	520
+到这边	dào;vd,dv zhèi;zw,wz biān;zl,lz	520
+到这点	dào;vd,dv zhèi;zw,wz diǎn;vh,hv	400
+到这个	dào;vd,dv zhèi;zw,wz ge;ru,ur	670
+到这来	dào;vd,dv zhèi;zw,wz lái;hm,mh	460
+到这里	dào;vd,dv zhèi;zw,wz lǐ;rt,tr	710
+到这时	dào;vd,dv zhèi;zw,wz shí;rc,cr	400
+得这样	dé;rc,cr zhèi;zw,wz yàng;my,ym	390
+等这些	děng;vs,sv zhèi;zw,wz xiē;ce,ec	720
+点这个	diǎn;vh,hv zhèi;zw,wz ge;ru,ur	560
+点这里	diǎn;vh,hv zhèi;zw,wz lǐ;rt,tr	520
+点这样	diǎn;vh,hv zhèi;zw,wz yàng;my,ym	400
+定这个	dìng;bz,zb zhèi;zw,wz ge;ru,ur	340
+都这个	dōu;ve,ev zhèi;zw,wz ge;ru,ur	450
+都这样	dōu;ve,ev zhèi;zw,wz yàng;my,ym	610
+都这种	dōu;ve,ev zhèi;zw,wz zhǒng;hv,vh	310
+对这帮	duì;yc,cy zhèi;zw,wz bāng;bj,jb	250
+对这次	duì;yc,cy zhèi;zw,wz cì;uq,qu	510
+对这个	duì;yc,cy zhèi;zw,wz ge;ru,ur	720
+对这里	duì;yc,cy zhèi;zw,wz lǐ;rt,tr	510
+对这没	duì;yc,cy zhèi;zw,wz méi;uy,yu	70
+对这种	duì;yc,cy zhèi;zw,wz zhǒng;hv,vh	630
+多这里	duō;xx zhèi;zw,wz lǐ;rt,tr	360
+而这次	ér;hp,ph zhèi;zw,wz cì;uq,qu	560
+而这个	ér;hp,ph zhèi;zw,wz ge;ru,ur	670
+而这里	ér;hp,ph zhèi;zw,wz lǐ;rt,tr	500
+而这时	ér;hp,ph zhèi;zw,wz shí;rc,cr	480
+而这些	ér;hp,ph zhèi;zw,wz xiē;ce,ec	690
+而这样	ér;hp,ph zhèi;zw,wz yàng;my,ym	480
+而这种	ér;hp,ph zhèi;zw,wz zhǒng;hv,vh	640
+发这个	fā;vp,pv zhèi;zw,wz ge;ru,ur	520
+发这条	fā;vp,pv zhèi;zw,wz tiáo;wm,mw	370
+发这种	fā;vp,pv zhèi;zw,wz zhǒng;hv,vh	400
+犯这种	fàn;qj,jq,qs,sq zhèi;zw,wz zhǒng;hv,vh	400
+放这吧	fàng;fw,wf zhèi;zw,wz ba;kb,bk	190
+放这个	fàng;fw,wf zhèi;zw,wz ge;ru,ur	380
+放这里	fàng;fw,wf zhèi;zw,wz lǐ;rt,tr	380
+放这首	fàng;fw,wf zhèi;zw,wz shǒu;dz,zd,dm,md	160
+干这个	gàn;hu,uh zhèi;zw,wz ge;ru,ur	500
+干这活	gàn;hu,uh zhèi;zw,wz huó;uu	300
+敢这样	gǎn;ew,we zhèi;zw,wz yàng;my,ym	400
+搞这个	gǎo;ug,gu zhèi;zw,wz ge;ru,ur	460
+搞这些	gǎo;ug,gu zhèi;zw,wz xiē;ce,ec	430
+搞这种	gǎo;ug,gu zhèi;zw,wz zhǒng;hv,vh	420
+给这边	gěi;sh,hs zhèi;zw,wz biān;zl,lz	160
+给这类	gěi;sh,hs zhèi;zw,wz lèi;md,dm	300
+给这里	gěi;sh,hs zhèi;zw,wz lǐ;rt,tr	340
+给这些	gěi;sh,hs zhèi;zw,wz xiē;ce,ec	510
+跟这个	gēn;zg,gz zhèi;zw,wz ge;ru,ur	550
+管这个	guǎn;vg,gv zhèi;zw,wz ge;ru,ur	430
+光这样	guāng;xe,ex zhèi;zw,wz yàng;my,ym	300
+过这样	guò;zc,cz zhèi;zw,wz yàng;my,ym	520
+还这样	hái;zb,bz zhèi;zw,wz yàng;my,ym	470
+还这种	hái;zb,bz zhèi;zw,wz zhǒng;hv,vh	310
+好这里	hǎo;nz,zn zhèi;zw,wz lǐ;rt,tr	320
+和这种	hé;hk,kh zhèi;zw,wz zhǒng;hv,vh	500
+画这个	huà;ut,tu zhèi;zw,wz ge;ru,ur	340
+换这个	huàn;ud,du zhèi;zw,wz ge;ru,ur	380
+会这样	huì;ry,yr zhèi;zw,wz yàng;my,ym	570
+会这种	huì;ry,yr zhèi;zw,wz zhǒng;hv,vh	280
+将这个	jiāng;jc,cj zhèi;zw,wz ge;ru,ur	600
+讲这个	jiǎng;yj,jy zhèi;zw,wz ge;ru,ur	510
+讲这话	jiǎng;yj,jy zhèi;zw,wz huà;yu,uy	250
+将这些	jiāng;jc,cj zhèi;zw,wz xiē;ce,ec	670
+讲这些	jiǎng;yj,jy zhèi;zw,wz xiē;ce,ec	610
+讲这种	jiǎng;yj,jy zhèi;zw,wz zhǒng;hv,vh	390
+叫这个	jiào;kj,jk zhèi;zw,wz ge;ru,ur	540
+借这个	jiè;rx,xr zhèi;zw,wz ge;ru,ur	500
+进这个	jìn;zj,jz zhèi;zw,wz ge;ru,ur	440
+就这啊	jiù;jy,yj zhèi;zw,wz a;ka,ak	160
+就这吧	jiù;jy,yj zhèi;zw,wz ba;kb,bk	310
+就这般	jiù;jy,yj zhèi;zw,wz bān;vy,yv	270
+就这大	jiù;jy,yj zhèi;zw,wz dà;hr,rh	100
+就这的	jiù;jy,yj zhèi;zw,wz de;bu,ub	210
+就这点	jiù;jy,yj zhèi;zw,wz diǎn;vh,hv	500
+就这个	jiù;jy,yj zhèi;zw,wz ge;ru,ur	610
+就这话	jiù;jy,yj zhèi;zw,wz huà;yu,uy	130
+就这家	jiù;jy,yj zhèi;zw,wz jiā;bu,ub	510
+就这来	jiù;jy,yj zhèi;zw,wz lái;hm,mh	160
+就这俩	jiù;jy,yj zhèi;zw,wz liǎ;rl,lr	280
+就这仨	jiù;jy,yj zhèi;zw,wz sā;rs,sr	180
+就这些	jiù;jy,yj zhèi;zw,wz xiē;ce,ec	540
+就这样	jiù;jy,yj zhèi;zw,wz yàng;my,ym	750
+就这种	jiù;jy,yj zhèi;zw,wz zhǒng;hv,vh	490
+据这位	jù;uj,ju zhèi;zw,wz wèi;rl,lr	370
+开这个	kāi;hc,ch zhèi;zw,wz ge;ru,ur	480
+看这个	kàn;um,mu zhèi;zw,wz ge;ru,ur	640
+看这里	kàn;um,mu zhèi;zw,wz lǐ;rt,tr	570
+看这样	kàn;um,mu zhèi;zw,wz yàng;my,ym	420
+靠这个	kào;gf,fg zhèi;zw,wz ge;ru,ur	520
+考这个	kǎo;lv,vl zhèi;zw,wz ge;ru,ur	420
+考这里	kǎo;lv,vl zhèi;zw,wz lǐ;rt,tr	150
+可这次	kě;dk,kd zhèi;zw,wz cì;uq,qu	430
+可这钱	kě;dk,kd zhèi;zw,wz qián;jg,gj	190
+可这种	kě;dk,kd zhèi;zw,wz zhǒng;hv,vh	410
+快这里	kuài;xy,yx zhèi;zw,wz lǐ;rt,tr	140
+来这吧	lái;hm,mh zhèi;zw,wz ba;kb,bk	310
+来这边	lái;hm,mh zhèi;zw,wz biān;zl,lz	590
+来这点	lái;hm,mh zhèi;zw,wz diǎn;vh,hv	270
+来这个	lái;hm,mh zhèi;zw,wz ge;ru,ur	550
+来这里	lái;hm,mh zhèi;zw,wz lǐ;rt,tr	770
+来这套	lái;hm,mh zhèi;zw,wz tào;di,id	290
+老这个	lǎo;lb,bl zhèi;zw,wz ge;ru,ur	260
+老这样	lǎo;lb,bl zhèi;zw,wz yàng;my,ym	350
+老这种	lǎo;lb,bl zhèi;zw,wz zhǒng;hv,vh	160
+累这样	lèi;ts,st zhèi;zw,wz yàng;my,ym	130
+离这里	lí;wn,nw zhèi;zw,wz lǐ;rt,tr	480
+连这个	lián;zi,iz zhèi;zw,wz ge;ru,ur	500
+聊这个	liáo;em,me zhèi;zw,wz ge;ru,ur	410
+聊这事	liáo;em,me zhèi;zw,wz shì;hu,uh	200
+码这篇	mǎ;um,mu zhèi;zw,wz piān;vb,bv	170
+买这个	mǎi;vt,tv zhèi;zw,wz ge;ru,ur	600
+买这件	mǎi;vt,tv zhèi;zw,wz jiàn;rn,nr	310
+买这些	mǎi;vt,tv zhèi;zw,wz xiē;ce,ec	460
+卖这些	mài;um,mu zhèi;zw,wz xiē;ce,ec	340
+毛这种	máo;ph,hp zhèi;zw,wz zhǒng;hv,vh	210
+没这店	méi;uy,yu zhèi;zw,wz diàn;gv,vg	300
+没这个	méi;uy,yu zhèi;zw,wz ge;ru,ur	530
+美这里	měi;dd zhèi;zw,wz lǐ;rt,tr	190
+没这命	méi;uy,yu zhèi;zw,wz mìng;rk,kr	140
+没这样	méi;uy,yu zhèi;zw,wz yàng;my,ym	330
+没这种	méi;uy,yu zhèi;zw,wz zhǒng;hv,vh	400
+莫这样	mò;cd,dc zhèi;zw,wz yàng;my,ym	110
+那这不	nà;de,ed zhèi;zw,wz bù;hx,xh	150
+那这个	nà;de,ed zhèi;zw,wz ge;ru,ur	580
+拿这个	ná;hu,uh zhèi;zw,wz ge;ru,ur	520
+那这会	nà;de,ed zhèi;zw,wz huì;ry,yr	120
+那这就	nà;de,ed zhèi;zw,wz jiù;jy,yj	380
+那这些	nà;de,ed zhèi;zw,wz xiē;ce,ec	490
+拿这些	ná;hu,uh zhèi;zw,wz xiē;ce,ec	430
+闹这个	nào;mu,um zhèi;zw,wz ge;ru,ur	200
+嫩这个	nèn;nw,wn zhèi;zw,wz ge;ru,ur	240
+嫩这是	nèn;nw,wn zhèi;zw,wz shì;dz,zd	170
+能这样	néng;sb,bs zhèi;zw,wz yàng;my,ym	500
+你这般	nǐ;re,er zhèi;zw,wz bān;vy,yv	260
+你这边	nǐ;re,er zhèi;zw,wz biān;zl,lz	430
+你这不	nǐ;re,er zhèi;zw,wz bù;hx,xh	350
+你这次	nǐ;re,er zhèi;zw,wz cì;uq,qu	420
+你这的	nǐ;re,er zhèi;zw,wz de;bu,ub	250
+你这都	nǐ;re,er zhèi;zw,wz dōu;ve,ev	290
+你这份	nǐ;re,er zhèi;zw,wz fèn;rf,fr	290
+你这个	nǐ;re,er zhèi;zw,wz ge;ru,ur	650
+你这会	nǐ;re,er zhèi;zw,wz huì;ry,yr	190
+你这来	nǐ;re,er zhèi;zw,wz lái;hm,mh	210
+你这里	nǐ;re,er zhèi;zw,wz lǐ;rt,tr	470
+你这面	nǐ;re,er zhèi;zw,wz miàn;ik,ki	120
+你这年	nǐ;re,er zhèi;zw,wz nián;ru,ur	240
+你这人	nǐ;re,er zhèi;zw,wz rén;pn,np	420
+你这是	nǐ;re,er zhèi;zw,wz shì;dz,zd	570
+你这时	nǐ;re,er zhèi;zw,wz shí;rc,cr	300
+你这算	nǐ;re,er zhèi;zw,wz suàn;vc,cv	280
+你这天	nǐ;re,er zhèi;zw,wz tiān;hd,dh	160
+你这图	nǐ;re,er zhèi;zw,wz tú;kd,dk	200
+你这娃	nǐ;re,er zhèi;zw,wz wá;ng,gn,nt,tn	170
+你这下	nǐ;re,er zhèi;zw,wz xià;hb,bh	200
+你这些	nǐ;re,er zhèi;zw,wz xiē;ce,ec	410
+你这样	nǐ;re,er zhèi;zw,wz yàng;my,ym	580
+你这也	nǐ;re,er zhèi;zw,wz yě;vu,uv	330
+你这种	nǐ;re,er zhèi;zw,wz zhǒng;hv,vh	540
+您这边	nín;nx,xn zhèi;zw,wz biān;zl,lz	300
+您这个	nín;nx,xn zhèi;zw,wz ge;ru,ur	440
+您这是	nín;nx,xn zhèi;zw,wz shì;dz,zd	430
+弄这个	nòng;wc,cw zhèi;zw,wz ge;ru,ur	380
+喔这样	ō;kw,wk zhèi;zw,wz yàng;my,ym	190
+配这个	pèi;yj,jy,yy zhèi;zw,wz ge;ru,ur	390
+气这样	qì;rv,vr zhèi;zw,wz yàng;my,ym	190
+钱这是	qián;jg,gj zhèi;zw,wz shì;dz,zd	410
+去这里	qù;ts,st zhèi;zw,wz lǐ;rt,tr	590
+却这样	què;qe,eq zhèi;zw,wz yàng;my,ym	200
+让这个	ràng;yu,uy zhèi;zw,wz ge;ru,ur	610
+让这颗	ràng;yu,uy zhèi;zw,wz kē;gy,yg	260
+让这些	ràng;yu,uy zhèi;zw,wz xiē;ce,ec	570
+让这种	ràng;yu,uy zhèi;zw,wz zhǒng;hv,vh	480
+人这会	rén;pn,np zhèi;zw,wz huì;ry,yr	150
+人这样	rén;pn,np zhèi;zw,wz yàng;my,ym	470
+上这来	shàng;uh,hu zhèi;zw,wz lái;hm,mh	340
+上这类	shàng;uh,hu zhèi;zw,wz lèi;md,dm	350
+上这里	shàng;uh,hu zhèi;zw,wz lǐ;rt,tr	440
+是这吧	shì;dz,zd zhèi;zw,wz ba;kb,bk	300
+是这不	shì;dz,zd zhèi;zw,wz bù;hx,xh	260
+是这的	shì;dz,zd zhèi;zw,wz de;bu,ub	410
+是这个	shì;dz,zd zhèi;zw,wz ge;ru,ur	710
+是这话	shì;dz,zd zhèi;zw,wz huà;yu,uy	170
+是这吗	shì;dz,zd zhèi;zw,wz ma;km,mk	350
+使这些	shǐ;rl,lr zhèi;zw,wz xiē;ce,ec	480
+是这样	shì;dz,zd zhèi;zw,wz yàng;my,ym	740
+是这种	shì;dz,zd zhèi;zw,wz zhǒng;hv,vh	610
+耍这个	shuǎ;en,ne zhèi;zw,wz ge;ru,ur	160
+耍这些	shuǎ;en,ne zhèi;zw,wz xiē;ce,ec	220
+睡这里	shuì;mi,im zhèi;zw,wz lǐ;rt,tr	170
+说这多	shuō;yd,dy zhèi;zw,wz duō;xx	210
+说这个	shuō;yd,dy zhèi;zw,wz ge;ru,ur	680
+说这话	shuō;yd,dy zhèi;zw,wz huà;yu,uy	540
+说这里	shuō;yd,dy zhèi;zw,wz lǐ;rt,tr	560
+说这事	shuō;yd,dy zhèi;zw,wz shì;hu,uh	450
+说这些	shuō;yd,dy zhèi;zw,wz xiē;ce,ec	600
+说这种	shuō;yd,dy zhèi;zw,wz zhǒng;hv,vh	560
+似这般	sì;ry,yr zhèi;zw,wz bān;vy,yv	300
+他这般	tā;ry,yr zhèi;zw,wz bān;vy,yv	270
+她这般	tā;ny,yn zhèi;zw,wz bān;vy,yv	220
+他这个	tā;ry,yr zhèi;zw,wz ge;ru,ur	540
+她这会	tā;ny,yn zhèi;zw,wz huì;ry,yr	130
+他这人	tā;ry,yr zhèi;zw,wz rén;pn,np	350
+她这样	tā;ny,yn zhèi;zw,wz yàng;my,ym	490
+他这种	tā;ry,yr zhèi;zw,wz zhǒng;hv,vh	490
+特这个	tè;ns,sn zhèi;zw,wz ge;ru,ur	290
+特这是	tè;ns,sn zhèi;zw,wz shì;dz,zd	170
+特这样	tè;ns,sn zhèi;zw,wz yàng;my,ym	200
+提这个	tí;uu zhèi;zw,wz ge;ru,ur	610
+填这个	tián;tv,vt zhèi;zw,wz ge;ru,ur	310
+听这边	tīng;kj,jk zhèi;zw,wz biān;zl,lz	160
+听这歌	tīng;kj,jk zhèi;zw,wz gē;gq,qg	310
+听这句	tīng;kj,jk zhèi;zw,wz jù;bk,kb	110
+听这首	tīng;kj,jk zhèi;zw,wz shǒu;dz,zd,dm,md	360
+玩这个	wán;wy,yw zhèi;zw,wz ge;ru,ur	540
+玩这套	wán;wy,yw zhèi;zw,wz tào;di,id	290
+玩这些	wán;wy,yw zhèi;zw,wz xiē;ce,ec	390
+往这走	wǎng;rv,vr zhèi;zw,wz zǒu;tz,zt	180
+为这个	wèi;ld,dl zhèi;zw,wz gè;ru,ur	600
+为这事	wèi;ld,dl zhèi;zw,wz shì;hu,uh	460
+为这些	wèi;ld,dl zhèi;zw,wz xiē;ce,ec	560
+问这里	wèn;mk,km zhèi;zw,wz lǐ;rt,tr	280
+我这般	wǒ;ug,gu zhèi;zw,wz bān;vy,yv	300
+我这边	wǒ;ug,gu zhèi;zw,wz biān;zl,lz	560
+我这才	wǒ;ug,gu zhèi;zw,wz cái;hg,gh	420
+我这次	wǒ;ug,gu zhèi;zw,wz cì;uq,qu	520
+我这大	wǒ;ug,gu zhèi;zw,wz dà;hr,rh	230
+我这得	wǒ;ug,gu zhèi;zw,wz dé;rc,cr	140
+我这段	wǒ;ug,gu zhèi;zw,wz duàn;py,yp	510
+我这份	wǒ;ug,gu zhèi;zw,wz fèn;rf,fr	320
+我这分	wǒ;ug,gu zhèi;zw,wz fēn;bd,db	210
+我这个	wǒ;ug,gu zhèi;zw,wz ge;ru,ur	680
+我这和	wǒ;ug,gu zhèi;zw,wz hé;hk,kh	80
+我这回	wǒ;ug,gu zhèi;zw,wz huí;kk	300
+我这会	wǒ;ug,gu zhèi;zw,wz huì;ry,yr	230
+我这间	wǒ;ug,gu zhèi;zw,wz jiān;mr,rm	180
+我这叫	wǒ;ug,gu zhèi;zw,wz jiào;kj,jk	320
+我这就	wǒ;ug,gu zhèi;zw,wz jiù;jy,yj	420
+我这块	wǒ;ug,gu zhèi;zw,wz kuài;ty,yt	300
+我这来	wǒ;ug,gu zhèi;zw,wz lái;hm,mh	300
+我这里	wǒ;ug,gu zhèi;zw,wz lǐ;rt,tr	640
+我这面	wǒ;ug,gu zhèi;zw,wz miàn;ik,ki	170
+我这拿	wǒ;ug,gu zhèi;zw,wz ná;hu,uh	120
+我这年	wǒ;ug,gu zhèi;zw,wz nián;ru,ur	320
+我这盘	wǒ;ug,gu zhèi;zw,wz pán;vm,mv	200
+我这人	wǒ;ug,gu zhèi;zw,wz rén;pn,np	550
+我这是	wǒ;ug,gu zhèi;zw,wz shì;dz,zd	550
+我这时	wǒ;ug,gu zhèi;zw,wz shí;rc,cr	340
+我这手	wǒ;ug,gu zhèi;zw,wz shǒu;ph,hp	210
+我这书	wǒ;ug,gu zhèi;zw,wz shū;vv	230
+我这套	wǒ;ug,gu zhèi;zw,wz tào;di,id	320
+我这天	wǒ;ug,gu zhèi;zw,wz tiān;hd,dh	260
+我这下	wǒ;ug,gu zhèi;zw,wz xià;hb,bh	250
+我这样	wǒ;ug,gu zhèi;zw,wz yàng;my,ym	590
+我这有	wǒ;ug,gu zhèi;zw,wz yǒu;yy	380
+我这正	wǒ;ug,gu zhèi;zw,wz zhèng;hv,vh	200
+我这种	wǒ;ug,gu zhèi;zw,wz zhǒng;hv,vh	620
+我这周	wǒ;ug,gu zhèi;zw,wz zhōu;xk,kx	330
+我这组	wǒ;ug,gu zhèi;zw,wz zǔ;sq,qs	140
+下这个	xià;hb,bh zhèi;zw,wz ge;ru,ur	580
+下这里	xià;hb,bh zhèi;zw,wz lǐ;rt,tr	350
+先这样	xiān;ne,en zhèi;zw,wz yàng;my,ym	390
+向这边	xiàng;xk,kx zhèi;zw,wz biān;zl,lz	290
+像这个	xiàng;rx,xr zhèi;zw,wz ge;ru,ur	450
+向这里	xiàng;xk,kx zhèi;zw,wz lǐ;rt,tr	300
+向这些	xiàng;xk,kx zhèi;zw,wz xiē;ce,ec	460
+想这些	xiǎng;xx zhèi;zw,wz xiē;ce,ec	420
+像这样	xiàng;rx,xr zhèi;zw,wz yàng;my,ym	600
+像这种	xiàng;rx,xr zhèi;zw,wz zhǒng;hv,vh	580
+小这类	xiǎo;gp,pg zhèi;zw,wz lèi;md,dm	140
+写这段	xiě;gy,yg zhèi;zw,wz duàn;py,yp	380
+写这个	xiě;gy,yg zhèi;zw,wz ge;ru,ur	550
+写这篇	xiě;gy,yg zhèi;zw,wz piān;vb,bv	540
+写这些	xiě;gy,yg zhèi;zw,wz xiē;ce,ec	460
+熊这个	xióng;nh,hn zhèi;zw,wz ge;ru,ur	210
+选这个	xuǎn;zx,xz zhèi;zw,wz ge;ru,ur	500
+选这种	xuǎn;zx,xz zhèi;zw,wz zhǒng;hv,vh	360
+学这个	xué;dz,zd zhèi;zw,wz ge;ru,ur	510
+呀这里	ya;ky,yk zhèi;zw,wz lǐ;rt,tr	300
+演这种	yǎn;uy,yu zhèi;zw,wz zhǒng;hv,vh	320
+要这样	yào;xn,nx zhèi;zw,wz yàng;my,ym	530
+也这样	yě;vu,uv zhèi;zw,wz yàng;my,ym	550
+以这份	yǐ;ur,ru zhèi;zw,wz fèn;rf,fr	190
+以这个	yǐ;ur,ru zhèi;zw,wz ge;ru,ur	550
+以这样	yǐ;ur,ru zhèi;zw,wz yàng;my,ym	440
+以这种	yǐ;ur,ru zhèi;zw,wz zhǒng;hv,vh	560
+用这个	yòng;yu,uy zhèi;zw,wz ge;ru,ur	650
+用这颗	yòng;yu,uy zhèi;zw,wz kē;gy,yg	170
+用这样	yòng;yu,uy zhèi;zw,wz yàng;my,ym	470
+用这种	yòng;yu,uy zhèi;zw,wz zhǒng;hv,vh	620
+有这大	yǒu;yy zhèi;zw,wz dà;hr,rh	190
+有这的	yǒu;yy zhèi;zw,wz de;bu,ub	270
+有这多	yǒu;yy zhèi;zw,wz duō;xx	220
+有这个	yǒu;yy zhèi;zw,wz ge;ru,ur	660
+有这好	yǒu;yy zhèi;zw,wz hǎo;nz,zn	210
+有这话	yǒu;yy zhèi;zw,wz huà;yu,uy	110
+有这空	yǒu;yy zhèi;zw,wz kōng;xg,gx	160
+有这钱	yǒu;yy zhèi;zw,wz qián;jg,gj	360
+有这事	yǒu;yy zhèi;zw,wz shì;hu,uh	360
+有这些	yǒu;yy zhèi;zw,wz xiē;ce,ec	180
+由这些	yóu;tu,ut zhèi;zw,wz xiē;ce,ec	140
+有这样	yǒu;yy zhèi;zw,wz yàng;my,ym	670
+有这种	yǒu;yy zhèi;zw,wz zhǒng;hv,vh	660
+与这些	yǔ;hv,vh zhèi;zw,wz xiē;ce,ec	570
+咋这样	zǎ;kv,vk zhèi;zw,wz yàng;my,ym	270
+再这里	zài;hr,rh zhèi;zw,wz lǐ;rt,tr	400
+再这样	zài;hr,rh zhèi;zw,wz yàng;my,ym	530
+咱这个	zán;kz,zk zhèi;zw,wz ge;ru,ur	300
+咱这里	zán;kz,zk zhèi;zw,wz lǐ;rt,tr	260
+咱这些	zán;kz,zk zhèi;zw,wz xiē;ce,ec	240
+早这里	zǎo;ru,ur zhèi;zw,wz lǐ;rt,tr	170
+则这个	zé;bd,db zhèi;zw,wz ge;ru,ur	420
+站这边	zhàn;lv,vl zhèi;zw,wz biān;zl,lz	210
+站这里	zhàn;lv,vl zhèi;zw,wz lǐ;rt,tr	290
+照这个	zhào;vh,hv zhèi;zw,wz ge;ru,ur	460
+找这个	zhǎo;ug,gu zhèi;zw,wz ge;ru,ur	460
+照这样	zhào;vh,hv zhèi;zw,wz yàng;my,ym	450
+这爱情	zhèi;zw,wz ài;vy,yv qíng;xq,qx	300
+这安静	zhèi;zw,wz ān;bn,nb jìng;qv,vq	180
+这案子	zhèi;zw,wz àn;am,ma zi;lh,hl	370
+这把刀	zhèi;zw,wz bǎ;ub,bu dāo;vp,pv	430
+这八卦	zhèi;zw,wz bā;pn,np guà;gb,bg,tb,bt	180
+这把剑	zhèi;zw,wz bǎ;ub,bu jiàn;qd,dq	420
+这把你	zhèi;zw,wz bǎ;ub,bu nǐ;re,er	140
+这八年	zhèi;zw,wz bā;pn,np nián;ru,ur	360
+这把枪	zhèi;zw,wz bǎ;ub,bu qiāng;mc,cm	430
+这八天	zhèi;zw,wz bā;pn,np tiān;hd,dh	200
+这版本	zhèi;zw,wz bǎn;pf,fp běn;mh,hm	420
+这班车	zhèi;zw,wz bān;ww,wu,uw chē;hv,vh	340
+这半年	zhèi;zw,wz bàn;df,fd nián;ru,ur	510
+这班人	zhèi;zw,wz bān;ww,wu,uw rén;pn,np	270
+这般人	zhèi;zw,wz bān;vy,yv rén;pn,np	190
+这半天	zhèi;zw,wz bàn;df,fd tiān;hd,dh	280
+这半夜	zhèi;zw,wz bàn;df,fd yè;ww	150
+这帮人	zhèi;zw,wz bāng;bj,jb rén;pn,np	550
+这帮子	zhèi;zw,wz bāng;bj,jb zi;lh,hl	370
+这杯茶	zhèi;zw,wz bēi;mb,bm chá;cm,mc	330
+这背后	zhèi;zw,wz bèi;by,yb hòu;ik,ki	540
+这杯酒	zhèi;zw,wz bēi;mb,bm jiǔ;uy,yu	410
+这辈人	zhèi;zw,wz bèi;fi,if rén;pn,np	330
+这杯水	zhèi;zw,wz bēi;mb,bm shuǐ;gv,vg	350
+这辈子	zhèi;zw,wz bèi;fi,if zi;lh,hl	630
+这本来	zhèi;zw,wz běn;mh,hm lái;hm,mh	510
+这本身	zhèi;zw,wz běn;mh,hm shēn;zp,pz	550
+这本书	zhèi;zw,wz běn;mh,hm shū;vv	870
+这壁画	zhèi;zw,wz bì;pt,tp huà;ut,tu	150
+这比那	zhèi;zw,wz bǐ;bb nà;de,ed	150
+这笔钱	zhèi;zw,wz bǐ;vm,mv qián;jg,gj	620
+这逼样	zhèi;zw,wz bī;zt,tz yàng;my,ym	250
+这笔债	zhèi;zw,wz bǐ;vm,mv zhài;rz,zr	280
+这笔账	zhèi;zw,wz bǐ;vm,mv zhàng;bi,ib	440
+这边好	zhèi;zw,wz biān;zl,lz hǎo;nz,zn	300
+这编辑	zhèi;zw,wz biān;sb,bs jí;ie,ei	240
+这边来	zhèi;zw,wz biān;zl,lz lái;hm,mh	450
+这边买	zhèi;zw,wz biān;zl,lz mǎi;vt,tv	380
+这边请	zhèi;zw,wz biān;zl,lz qǐng;yq,qy	320
+这便是	zhèi;zw,wz biàn;rg,gr shì;dz,zd	580
+这边是	zhèi;zw,wz biān;zl,lz shì;dz,zd	490
+这边厢	zhèi;zw,wz biān;zl,lz xiāng;ix,xi	380
+这边有	zhèi;zw,wz biān;zl,lz yǒu;yy	470
+这边走	zhèi;zw,wz biān;zl,lz zǒu;tz,zt	350
+这表明	zhèi;zw,wz biǎo;fy,yf míng;ry,yr	610
+这表情	zhèi;zw,wz biǎo;fy,yf qíng;xq,qx	400
+这标题	zhèi;zw,wz biāo;mu,um tí;uy,yu	360
+这病毒	zhèi;zw,wz bìng;bb dú;fm,mf	280
+这并非	zhèi;zw,wz bìng;dk,kd fēi;uh,hu	540
+这柄剑	zhèi;zw,wz bǐng;mb,bm jiàn;qd,dq	240
+这波亏	zhèi;zw,wz bō;up,pu kuī;ev,ve	30
+这拨人	zhèi;zw,wz bō;uf,fu rén;pn,np	350
+这不比	zhèi;zw,wz bù;hx,xh bǐ;bb	340
+这不带	zhèi;zw,wz bú;hx,xh dài;sj,js,cj,jc	130
+这不但	zhèi;zw,wz bú;hx,xh dàn;rd,dr	460
+这不对	zhèi;zw,wz bú;hx,xh duì;yc,cy	340
+这部队	zhèi;zw,wz bù;le,el duì;er,re	140
+这部分	zhèi;zw,wz bù;le,el fèn;bd,db	660
+这不敢	zhèi;zw,wz bú;hx,xh gǎn;ew,we	190
+这不关	zhèi;zw,wz bù;hx,xh guān;dt,td	310
+这不好	zhèi;zw,wz bù;hx,xh hǎo;nz,zn	450
+这不会	zhèi;zw,wz bú;hx,xh huì;ry,yr	410
+这部机	zhèi;zw,wz bù;le,el jī;mj,jm	280
+这不叫	zhèi;zw,wz bú;hx,xh jiào;kj,jk	460
+这不仅	zhèi;zw,wz bù;hx,xh jǐn;ry,yr	630
+这不就	zhèi;zw,wz bú;hx,xh jiù;jy,yj	490
+这部剧	zhèi;zw,wz bù;le,el jù;jd,dj	630
+这不能	zhèi;zw,wz bù;hx,xh néng;sb,bs	500
+这不去	zhèi;zw,wz bú;hx,xh qù;ts,st	180
+这不是	zhèi;zw,wz bú;hx,xh shì;dz,zd	750
+这部书	zhèi;zw,wz bù;le,el shū;vv	530
+这不说	zhèi;zw,wz bù;hx,xh shuō;yd,dy	220
+这不算	zhèi;zw,wz bú;hx,xh suàn;vc,cv	470
+这不太	zhèi;zw,wz bú;hx,xh tài;dd	370
+这部位	zhèi;zw,wz bù;le,el wèi;rl,lr	310
+这部戏	zhèi;zw,wz bù;le,el xì;yg,gy	540
+这不行	zhèi;zw,wz bù;hx,xh xíng;rd,dr	380
+这才敢	zhèi;zw,wz cái;hg,gh gǎn;ew,we	230
+这才刚	zhèi;zw,wz cái;hg,gh gāng;gd,dg	330
+这才好	zhèi;zw,wz cái;hg,gh hǎo;nz,zn	150
+这才回	zhèi;zw,wz cái;hg,gh huí;kk	110
+这才叫	zhèi;zw,wz cái;hg,gh jiào;kj,jk	530
+这才能	zhèi;zw,wz cái;hg,gh néng;sb,bs	430
+这菜鸟	zhèi;zw,wz cài;cc niǎo;wd,dw	200
+这才是	zhèi;zw,wz cái;hg,gh shì;dz,zd	710
+这操行	zhèi;zw,wz cāo;um,mu xíng;rd,dr	220
+这操作	zhèi;zw,wz cāo;um,mu zuò;rv,vr	350
+这场火	zhèi;zw,wz chǎng;tn,nt huǒ;br,rb	240
+这场球	zhèi;zw,wz chǎng;tn,nt qiú;wq,qw	490
+这场雪	zhèi;zw,wz chǎng;tn,nt xuě;yz,zy	310
+这场雨	zhèi;zw,wz chǎng;tn,nt yǔ;hu,uh	420
+这场仗	zhèi;zw,wz chǎng;tn,nt zhàng;rv,vr	380
+这程度	zhèi;zw,wz chéng;hi,ih dù;gy,yg	320
+这成绩	zhèi;zw,wz chéng;wv,vw jì;sz,zs	350
+这城里	zhèi;zw,wz chéng;ti,it lǐ;rt,tr	190
+这城市	zhèi;zw,wz chéng;ti,it shì;wj,jw	410
+这充分	zhèi;zw,wz chōng;we,ew fèn;bd,db	480
+这出剧	zhèi;zw,wz chū;iu,ui jù;jd,dj	280
+这出戏	zhèi;zw,wz chū;iu,ui xì;yg,gy	420
+这次不	zhèi;zw,wz cì;uq,qu bù;hx,xh	420
+这次的	zhèi;zw,wz cì;uq,qu de;bu,ub	700
+这次第	zhèi;zw,wz cì;uq,qu dì;vd,dv	310
+这次来	zhèi;zw,wz cì;uq,qu lái;hm,mh	530
+这次拿	zhèi;zw,wz cì;uq,qu ná;hu,uh	250
+这次呢	zhèi;zw,wz cì;uq,qu ne;kn,nk	310
+这次你	zhèi;zw,wz cì;uq,qu nǐ;re,er	380
+这次您	zhèi;zw,wz cì;uq,qu nín;nx,xn	200
+这次去	zhèi;zw,wz cì;uq,qu qù;ts,st	580
+这次是	zhèi;zw,wz cì;uq,qu shì;dz,zd	620
+这次我	zhèi;zw,wz cì;uq,qu wǒ;ug,gu	540
+这次在	zhèi;zw,wz cì;uq,qu zài;yt,ty	530
+这村子	zhèi;zw,wz cūn;mc,cm zi;lh,hl	240
+这答案	zhèi;zw,wz dá;vh,hv àn;am,ma	450
+这大概	zhèi;zw,wz dà;hr,rh gài;mj,jm	550
+这大哥	zhèi;zw,wz dà;hr,rh gē;kk	350
+这大姐	zhèi;zw,wz dà;hr,rh jiě;nq,qn	280
+这大妈	zhèi;zw,wz dà;hr,rh mā;nm,mn	260
+这大叔	zhèi;zw,wz dà;hr,rh shū;uy,yu	300
+这大树	zhèi;zw,wz dà;hr,rh shù;md,dm	130
+这大雪	zhèi;zw,wz dà;hr,rh xuě;yz,zy	130
+这大爷	zhèi;zw,wz dà;hr,rh yé;fe,ef	290
+这大雨	zhèi;zw,wz dà;hr,rh yǔ;hu,uh	240
+这代表	zhèi;zw,wz dài;ry,yr biǎo;fy,yf	490
+这代码	zhèi;zw,wz dài;ry,yr mǎ;um,mu	290
+这代人	zhèi;zw,wz dài;ry,yr rén;pn,np	510
+这呆着	zhèi;zw,wz dāi;km,mk zhe;ym,my	210
+这当口	zhèi;zw,wz dāng;xz,zx kǒu;uv,vu	270
+这当然	zhèi;zw,wz dāng;xz,zx rán;xh,hx	550
+这当中	zhèi;zw,wz dāng;xz,zx zhōng;ku,uk	500
+这道菜	zhèi;zw,wz dào;zu,uz cài;cc	680
+这到底	zhèi;zw,wz dào;vd,dv dǐ;gu,ug	570
+这道关	zhèi;zw,wz dào;zu,uz guān;dt,td	260
+这道坎	zhèi;zw,wz dào;zu,uz kǎn;tq,qt	430
+这捣乱	zhèi;zw,wz dǎo;ud,du luàn;ug,gu	110
+这倒是	zhèi;zw,wz dào;rd,dr shì;dz,zd	480
+这道汤	zhèi;zw,wz dào;zu,uz tāng;un,nu	390
+这道题	zhèi;zw,wz dào;zu,uz tí;uy,yu	610
+这导致	zhèi;zw,wz dǎo;sc,cs zhì;vw,wv	580
+这得看	zhèi;zw,wz dé;rc,cr kàn;um,mu	420
+这得是	zhèi;zw,wz dé;rc,cr shì;dz,zd	350
+这的是	zhèi;zw,wz de;bu,ub shì;dz,zd	320
+这等你	zhèi;zw,wz děng;vs,sv nǐ;re,er	220
+这等人	zhèi;zw,wz děng;vs,sv rén;pn,np	250
+这等事	zhèi;zw,wz děng;vs,sv shì;hu,uh	320
+这等于	zhèi;zw,wz děng;vs,sv yú;eg,ge	440
+这地方	zhèi;zw,wz dì;ty,yt fāng;dw,wd	590
+这的确	zhèi;zw,wz dí;bu,ub què;uj,ju	510
+这地铁	zhèi;zw,wz dì;ty,yt tiě;ju,uj	230
+这地图	zhèi;zw,wz dì;ty,yt tú;kd,dk	300
+这电脑	zhèi;zw,wz diàn;rg,gr nǎo;yx,xy	370
+这点钱	zhèi;zw,wz diǎn;vh,hv qián;jg,gj	530
+这点去	zhèi;zw,wz diǎn;vh,hv qù;ts,st	260
+这点上	zhèi;zw,wz diǎn;vh,hv shàng;uh,hu	500
+这点血	zhèi;zw,wz diǎn;vh,hv xuè;pm,mp	120
+这点雪	zhèi;zw,wz diǎn;vh,hv xuě;yz,zy	110
+这电影	zhèi;zw,wz diàn;rg,gr yǐng;jp,pj	490
+这点子	zhèi;zw,wz diǎn;vh,hv zi;lh,hl	290
+这东东	zhèi;zw,wz dōng;yx,xy dōng;yx,xy	420
+这东西	zhèi;zw,wz dōng;yx,xy xi;ke,ek	680
+这都被	zhèi;zw,wz dōu;ve,ev bèi;yp,py	300
+这都不	zhèi;zw,wz dōu;ve,ev bù;hx,xh	490
+这都快	zhèi;zw,wz dōu;ve,ev kuài;xy,yx	320
+这都没	zhèi;zw,wz dōu;ve,ev méi;uy,yu	350
+这都能	zhèi;zw,wz dōu;ve,ev néng;sb,bs	440
+这都是	zhèi;zw,wz dōu;ve,ev shì;dz,zd	670
+这都算	zhèi;zw,wz dōu;ve,ev suàn;vc,cv	340
+这都些	zhèi;zw,wz dōu;ve,ev xiē;ce,ec	100
+这都信	zhèi;zw,wz dōu;ve,ev xìn;ry,yr	160
+这都行	zhèi;zw,wz dōu;ve,ev xíng;rd,dr	280
+这都要	zhèi;zw,wz dōu;ve,ev yào;xn,nx	390
+这都有	zhèi;zw,wz dōu;ve,ev yǒu;yy	370
+这犊子	zhèi;zw,wz dú;nm,mn zi;lh,hl	140
+这段话	zhèi;zw,wz duàn;py,yp huà;yu,uy	660
+这段情	zhèi;zw,wz duàn;py,yp qíng;xq,qx	350
+这段字	zhèi;zw,wz duàn;py,yp zì;bz,zb	230
+这对我	zhèi;zw,wz duì;yc,cy wǒ;ug,gu	450
+这队伍	zhèi;zw,wz duì;er,re wǔ;rw,wr	290
+这对于	zhèi;zw,wz duì;yc,cy yú;eg,ge	680
+这对子	zhèi;zw,wz duì;yc,cy zi;lh,hl	180
+这顿饭	zhèi;zw,wz dùn;ty,yt fàn;uf,fu	570
+这多好	zhèi;zw,wz duō;xx hǎo;nz,zn	250
+这朵花	zhèi;zw,wz duǒ;jm,mj huā;ch,hc	390
+这多年	zhèi;zw,wz duō;xx nián;ru,ur	380
+这多钱	zhèi;zw,wz duō;xx qián;jg,gj	190
+这多人	zhèi;zw,wz duō;xx rén;pn,np	310
+这多天	zhèi;zw,wz duō;xx tiān;hd,dh	310
+这多字	zhèi;zw,wz duō;xx zì;bz,zb	130
+这二货	zhèi;zw,wz èr;hh huò;hb,bh	330
+这二年	zhèi;zw,wz èr;hh nián;ru,ur	310
+这二天	zhèi;zw,wz èr;hh tiān;hd,dh	310
+这二位	zhèi;zw,wz èr;hh wèi;rl,lr	430
+这二者	zhèi;zw,wz èr;hh zhě;lr,rl	480
+这二字	zhèi;zw,wz èr;hh zì;bz,zb	280
+这番话	zhèi;zw,wz fān;ct,tc huà;yu,uy	500
+这翻译	zhèi;zw,wz fān;fy,yf yì;yf,fy	370
+这反映	zhèi;zw,wz fǎn;iy,yi yìng;ry,yr	370
+这方法	zhèi;zw,wz fāng;dw,wd fǎ;uq,qu	470
+这方面	zhèi;zw,wz fāng;dw,wd miàn;ik,ki	670
+这房子	zhèi;zw,wz fáng;hf,fh zi;lh,hl	490
+这份爱	zhèi;zw,wz fèn;rf,fr ài;vy,yv	470
+这份表	zhèi;zw,wz fèn;rf,fr biǎo;fy,yf	240
+这份工	zhèi;zw,wz fèn;rf,fr gōng;hu,uh	310
+这分明	zhèi;zw,wz fēn;bd,db míng;ry,yr	460
+这份情	zhèi;zw,wz fèn;rf,fr qíng;xq,qx	330
+这份上	zhèi;zw,wz fèn;rf,fr shàng;uh,hu	410
+这氛围	zhèi;zw,wz fēn;qf,fq wéi;kw,wk	280
+这分钟	zhèi;zw,wz fēn;bd,db zhōng;jv,vj	440
+这封信	zhèi;zw,wz fēng;gc,cg,tc,ct xìn;ry,yr	550
+这副本	zhèi;zw,wz fù;kd,dk běn;mh,hm	200
+这幅画	zhèi;zw,wz fú;jt,tj huà;ut,tu	630
+这附近	zhèi;zw,wz fù;ef,fe jìn;zj,jz	570
+这幅图	zhèi;zw,wz fú;jt,tj tú;kd,dk	480
+这复杂	zhèi;zw,wz fù;rw,wr zá;jm,mj	250
+这嘎达	zhèi;zw,wz gā;kg,gk dá;zd,dz	250
+这感觉	zhèi;zw,wz gǎn;xx jué;dj,jd	510
+这杆枪	zhèi;zw,wz gān;mg,gm qiāng;mc,cm	180
+这岗位	zhèi;zw,wz gǎng;ug,gu wèi;rl,lr	280
+这搞得	zhèi;zw,wz gǎo;ug,gu de;rc,cr	190
+这高的	zhèi;zw,wz gāo;wk,kw de;bu,ub	150
+这高级	zhèi;zw,wz gāo;wk,kw jí;sj,js	190
+这高兴	zhèi;zw,wz gāo;wk,kw xìng;db,bd	110
+这个啊	zhèi;zw,wz ge;ru,ur a;ka,ak	470
+这个吧	zhèi;zw,wz ge;ru,ur ba;kb,bk	530
+这个摆	zhèi;zw,wz ge;ru,ur bǎi;ub,bu	160
+这个班	zhèi;zw,wz ge;ru,ur bān;ww,wu,uw	470
+这个板	zhèi;zw,wz ge;ru,ur bǎn;mf,fm	280
+这个本	zhèi;zw,wz ge;ru,ur běn;mh,hm	430
+这个逼	zhèi;zw,wz ge;ru,ur bī;zt,tz	400
+这个表	zhèi;zw,wz ge;ru,ur biǎo;fy,yf	460
+这个标	zhèi;zw,wz ge;ru,ur biāo;mu,um	310
+这个别	zhèi;zw,wz ge;ru,ur bié;ld,dl	260
+这个兵	zhèi;zw,wz ge;ru,ur bīng;qb,bq	260
+这个不	zhèi;zw,wz ge;ru,ur bù;hx,xh	560
+这个厂	zhèi;zw,wz ge;ru,ur chǎng;hp,ph	360
+这个场	zhèi;zw,wz ge;ru,ur chǎng;tn,nt	340
+这个城	zhèi;zw,wz ge;ru,ur chéng;ti,it	310
+这个仇	zhèi;zw,wz ge;ru,ur chóu;rj,jr	260
+这个船	zhèi;zw,wz ge;ru,ur chuán;vk,kv	290
+这个词	zhèi;zw,wz ge;ru,ur cí;ys,sy	710
+这疙瘩	zhèi;zw,wz gē;bq,qb da;bh,hb	250
+这个单	zhèi;zw,wz ge;ru,ur dān;dz,zd	370
+这个蛋	zhèi;zw,wz ge;ru,ur dàn;pi,ip,zi,iz	340
+这个岛	zhèi;zw,wz ge;ru,ur dǎo;nu,un	430
+这个的	zhèi;zw,wz ge;ru,ur de;bu,ub	640
+这个灯	zhèi;zw,wz ge;ru,ur dēng;hd,dh	400
+这个底	zhèi;zw,wz ge;ru,ur dǐ;gu,ug	310
+这个店	zhèi;zw,wz ge;ru,ur diàn;gv,vg	670
+这个点	zhèi;zw,wz ge;ru,ur diǎn;vh,hv	570
+这个度	zhèi;zw,wz ge;ru,ur dù;gy,yg	440
+这个队	zhèi;zw,wz ge;ru,ur duì;er,re	400
+这个分	zhèi;zw,wz ge;ru,ur fēn;bd,db	430
+这个符	zhèi;zw,wz ge;ru,ur fú;vf,fv	200
+这个歌	zhèi;zw,wz ge;ru,ur gē;gq,qg	400
+这个给	zhèi;zw,wz ge;ru,ur gěi;sh,hs	400
+这个梗	zhèi;zw,wz ge;ru,ur gěng;mg,gm	510
+这个股	zhèi;zw,wz ge;ru,ur gǔ;yy	350
+这个瓜	zhèi;zw,wz ge;ru,ur guā;pp	320
+这个锅	zhèi;zw,wz ge;ru,ur guō;jn,nj	530
+这个国	zhèi;zw,wz ge;ru,ur guó;ky,yk	340
+这个还	zhèi;zw,wz ge;ru,ur hái;zb,bz	520
+这个函	zhèi;zw,wz ge;ru,ur hán;lu,ul	190
+这个好	zhèi;zw,wz ge;ru,ur hǎo;nz,zn	550
+这个号	zhèi;zw,wz ge;ru,ur hào;kv,vk	500
+这个和	zhèi;zw,wz ge;ru,ur hé;hk,kh	570
+这个很	zhèi;zw,wz ge;ru,ur hěn;rg,gr	540
+这个灰	zhèi;zw,wz ge;ru,ur huī;yh,hy	200
+这个货	zhèi;zw,wz ge;ru,ur huò;hb,bh	390
+这个价	zhèi;zw,wz ge;ru,ur jià;rj,jr	640
+这个家	zhèi;zw,wz ge;ru,ur jiā;bu,ub	550
+这个键	zhèi;zw,wz ge;ru,ur jiàn;jj	400
+这个奖	zhèi;zw,wz ge;ru,ur jiǎng;jd,dj	490
+这个叫	zhèi;zw,wz ge;ru,ur jiào;kj,jk	530
+这个节	zhèi;zw,wz ge;ru,ur jié;ce,ec	460
+这个井	zhèi;zw,wz ge;ru,ur jǐng;hh	270
+这个就	zhèi;zw,wz ge;ru,ur jiù;jy,yj	600
+这个酒	zhèi;zw,wz ge;ru,ur jiǔ;uy,yu	400
+这个剧	zhèi;zw,wz ge;ru,ur jù;jd,dj	480
+这个局	zhèi;zw,wz ge;ru,ur jú;uk,ku	420
+这个卡	zhèi;zw,wz ge;ru,ur kǎ;ub,bu	470
+这个坎	zhèi;zw,wz ge;ru,ur kǎn;tq,qt	440
+这个课	zhèi;zw,wz ge;ru,ur kè;yg,gy	430
+这个坑	zhèi;zw,wz ge;ru,ur kēng;tk,kt	480
+这个款	zhèi;zw,wz ge;ru,ur kuǎn;uq,qu	380
+这个框	zhèi;zw,wz ge;ru,ur kuāng;mw,wm	300
+这个啦	zhèi;zw,wz ge;ru,ur la;kl,lk	410
+这个来	zhèi;zw,wz ge;ru,ur lái;hm,mh	460
+这个雷	zhèi;zw,wz ge;ru,ur léi;yt,ty	290
+这个冷	zhèi;zw,wz ge;ru,ur lěng;ul,lu	390
+这个理	zhèi;zw,wz ge;ru,ur lǐ;wl,lw	410
+这个列	zhèi;zw,wz ge;ru,ur liè;dd	210
+这个龙	zhèi;zw,wz ge;ru,ur lóng;yp,py	260
+这个楼	zhèi;zw,wz ge;ru,ur lóu;ml,lm	400
+这个嘛	zhèi;zw,wz ge;ru,ur ma;km,mk	480
+这个吗	zhèi;zw,wz ge;ru,ur ma;km,mk	460
+这个忙	zhèi;zw,wz ge;ru,ur máng;xw,wx	400
+这哥们	zhèi;zw,wz gē;kk men;rm,mr	550
+这个门	zhèi;zw,wz ge;ru,ur mén;dx,xd	420
+这个梦	zhèi;zw,wz ge;ru,ur mèng;lx,xl	490
+这个南	zhèi;zw,wz ge;ru,ur nán;ug,gu	190
+这个呢	zhèi;zw,wz ge;ru,ur ne;kn,nk	480
+这个能	zhèi;zw,wz ge;ru,ur néng;sb,bs	450
+这个你	zhèi;zw,wz ge;ru,ur nǐ;re,er	480
+这个捏	zhèi;zw,wz ge;ru,ur niē;ut,tu	170
+这个哦	zhèi;zw,wz ge;ru,ur ó;kw,wk	360
+这个片	zhèi;zw,wz ge;ru,ur piàn;pu,up	360
+这个钱	zhèi;zw,wz ge;ru,ur qián;jg,gj	580
+这个签	zhèi;zw,wz ge;ru,ur qiān;vq,qv	240
+这个秋	zhèi;zw,wz ge;ru,ur qiū;hh	270
+这个群	zhèi;zw,wz ge;ru,ur qún;jy,yj	450
+这个人	zhèi;zw,wz ge;ru,ur rén;pn,np	730
+这个骚	zhèi;zw,wz ge;ru,ur sāo;mz,zm	210
+这歌声	zhèi;zw,wz gē;gq,qg shēng;uu	270
+这个是	zhèi;zw,wz ge;ru,ur shì;dz,zd	720
+这个事	zhèi;zw,wz ge;ru,ur shì;hu,uh	620
+这个书	zhèi;zw,wz ge;ru,ur shū;vv	570
+这个数	zhèi;zw,wz ge;ru,ur shù;lw,wl	530
+这个怂	zhèi;zw,wz ge;ru,ur sǒng;cx,xc	150
+这个算	zhèi;zw,wz ge;ru,ur suàn;vc,cv	490
+这个挺	zhèi;zw,wz ge;ru,ur tǐng;ut,tu	450
+这个图	zhèi;zw,wz ge;ru,ur tú;kd,dk	540
+这个娃	zhèi;zw,wz ge;ru,ur wá;ng,gn,nt,tn	300
+这个哇	zhèi;zw,wz ge;ru,ur wa;kg,gk,kt,tk	220
+这个外	zhèi;zw,wz ge;ru,ur wài;xb,bx	340
+这个网	zhèi;zw,wz ge;ru,ur wǎng;xy,yx,xi,ix	410
+这个我	zhèi;zw,wz ge;ru,ur wǒ;ug,gu	610
+这个夏	zhèi;zw,wz ge;ru,ur xià;bw,wb	250
+这个邪	zhèi;zw,wz ge;ru,ur xié;ye,ey	370
+这个鞋	zhèi;zw,wz ge;ru,ur xié;gg,gt,tg	350
+这个星	zhèi;zw,wz ge;ru,ur xīng;ru,ur	320
+这个雪	zhèi;zw,wz ge;ru,ur xuě;yz,zy	200
+这个要	zhèi;zw,wz ge;ru,ur yào;xn,nx	560
+这个药	zhèi;zw,wz ge;ru,ur yào;cy,yc	500
+这个也	zhèi;zw,wz ge;ru,ur yě;vu,uv	590
+这个夜	zhèi;zw,wz ge;ru,ur yè;ww	240
+这个有	zhèi;zw,wz ge;ru,ur yǒu;yy	520
+这个院	zhèi;zw,wz ge;ru,ur yuàn;ew,we	270
+这个月	zhèi;zw,wz ge;ru,ur yuè;pv,vp	630
+这个早	zhèi;zw,wz ge;ru,ur zǎo;ru,ur	280
+这个站	zhèi;zw,wz ge;ru,ur zhàn;lv,vl	400
+这个真	zhèi;zw,wz ge;ru,ur zhēn;uj,ju	480
+这个证	zhèi;zw,wz ge;ru,ur zhèng;yv,vy	460
+这个值	zhèi;zw,wz ge;ru,ur zhí;rv,vr	490
+这个周	zhèi;zw,wz ge;ru,ur zhōu;xk,kx	330
+这个字	zhèi;zw,wz ge;ru,ur zì;bz,zb	600
+这个总	zhèi;zw,wz ge;ru,ur zǒng;dx,xd	340
+这个组	zhèi;zw,wz ge;ru,ur zǔ;sq,qs	390
+这给你	zhèi;zw,wz gěi;sh,hs nǐ;re,er	250
+这给我	zhèi;zw,wz gěi;sh,hs wǒ;ug,gu	380
+这根本	zhèi;zw,wz gēn;mg,gm běn;mh,hm	540
+这根刺	zhèi;zw,wz gēn;mg,gm cì;cd,dc,ud,du	260
+这根梁	zhèi;zw,wz gēn;mg,gm liáng;um,mu	170
+这跟我	zhèi;zw,wz gēn;zg,gz wǒ;ug,gu	390
+这根弦	zhèi;zw,wz gēn;mg,gm xián;gx,xg	420
+这根线	zhèi;zw,wz gēn;mg,gm xiàn;sg,gs	360
+这功夫	zhèi;zw,wz gōng;gl,lg fū;er,re	390
+这功能	zhèi;zw,wz gōng;gl,lg néng;sb,bs	440
+这公司	zhèi;zw,wz gōng;bs,sb sī;vk,kv	450
+这狗的	zhèi;zw,wz gǒu;qj,jq de;bu,ub	140
+这股火	zhèi;zw,wz gǔ;yy huǒ;br,rb	170
+这估计	zhèi;zw,wz gū;rg,gr jì;yu,uy	390
+这股劲	zhèi;zw,wz gǔ;yy jìn;yl,ly	280
+这姑娘	zhèi;zw,wz gū;ng,gn niáng;nl,ln	530
+这关心	zhèi;zw,wz guān;dt,td xīn;dg,gd	110
+这管子	zhèi;zw,wz guǎn;vg,gv zi;lh,hl	140
+这光景	zhèi;zw,wz guāng;xe,ex jǐng;rj,jr	210
+这闺女	zhèi;zw,wz guī;mg,gm,mt,tm nǚ;vp,pv	270
+这规则	zhèi;zw,wz guī;fj,jf zé;bd,db	290
+这哈哈	zhèi;zw,wz hā;kh,hk hā;kh,hk	240
+这还不	zhèi;zw,wz hái;zb,bz bù;hx,xh	520
+这还好	zhèi;zw,wz hái;zb,bz hǎo;nz,zn	280
+这还叫	zhèi;zw,wz hái;zb,bz jiào;kj,jk	370
+这还没	zhèi;zw,wz hái;zb,bz méi;uy,yu	400
+这海上	zhèi;zw,wz hǎi;um,mu shàng;uh,hu	130
+这还是	zhèi;zw,wz hái;zb,bz shì;dz,zd	610
+这还要	zhèi;zw,wz hái;zb,bz yào;xn,nx	390
+这还用	zhèi;zw,wz hái;zb,bz yòng;yu,uy	400
+这还有	zhèi;zw,wz hái;zb,bz yǒu;yy	420
+这还真	zhèi;zw,wz hái;zb,bz zhēn;uj,ju	430
+这孩子	zhèi;zw,wz hái;zh,hz zi;lh,hl	600
+这行情	zhèi;zw,wz háng;rd,dr qíng;xq,qx	300
+这行业	zhèi;zw,wz háng;rd,dr yè;uu	460
+这好啊	zhèi;zw,wz hǎo;nz,zn a;ka,ak	200
+这好比	zhèi;zw,wz hǎo;nz,zn bǐ;bb	410
+这好的	zhèi;zw,wz hǎo;nz,zn de;bu,ub	260
+这号人	zhèi;zw,wz hào;kv,vk rén;pn,np	330
+这好事	zhèi;zw,wz hǎo;nz,zn shì;hu,uh	350
+这好像	zhèi;zw,wz hǎo;nz,zn xiàng;rx,xr	480
+这和爱	zhèi;zw,wz hé;hk,kh ài;vy,yv	140
+这合理	zhèi;zw,wz hé;rk,kr lǐ;wl,lw	260
+这和你	zhèi;zw,wz hé;hk,kh nǐ;re,er	370
+这黑人	zhèi;zw,wz hēi;uh,hu rén;pn,np	200
+这黑夜	zhèi;zw,wz hēi;uh,hu yè;ww	160
+这很好	zhèi;zw,wz hěn;rg,gr hǎo;nz,zn	450
+这很难	zhèi;zw,wz hěn;rg,gr nán;yv,vy	440
+这横山	zhèi;zw,wz héng;mh,hm shān;uu	10
+这后来	zhèi;zw,wz hòu;ik,ki lái;hm,mh	320
+这后生	zhèi;zw,wz hòu;ik,ki shēng;pw,wp	200
+这胡子	zhèi;zw,wz hú;gy,yg zi;lh,hl	210
+这话里	zhèi;zw,wz huà;yu,uy lǐ;rt,tr	200
+这话题	zhèi;zw,wz huà;yu,uy tí;uy,yu	420
+这环境	zhèi;zw,wz huán;wb,bw jìng;tj,jt	450
+这会都	zhèi;zw,wz huì;ry,yr dōu;ve,ev	180
+这回跟	zhèi;zw,wz huí;kk gēn;zg,gz	180
+这会还	zhèi;zw,wz huì;ry,yr hái;zb,bz	210
+这回好	zhèi;zw,wz huí;kk hǎo;nz,zn	140
+这回呢	zhèi;zw,wz huí;kk ne;kn,nk	180
+这回却	zhèi;zw,wz huí;kk què;qe,eq	250
+这回事	zhèi;zw,wz huí;kk shì;hu,uh	560
+这会使	zhèi;zw,wz huì;ry,yr shǐ;rl,lr	490
+这回我	zhèi;zw,wz huí;kk wǒ;ug,gu	370
+这回忆	zhèi;zw,wz huí;kk yì;xy,yx	220
+这会在	zhèi;zw,wz huì;ry,yr zài;yt,ty	340
+这徽章	zhèi;zw,wz huī;rw,wr zhāng;lz,zl	130
+这会正	zhèi;zw,wz huì;ry,yr zhèng;hv,vh	200
+这会子	zhèi;zw,wz huì;ry,yr zǐ;lh,hl	320
+这回子	zhèi;zw,wz huí;kk zǐ;lh,hl	150
+这回做	zhèi;zw,wz huí;kk zuò;rg,gr	120
+这婚事	zhèi;zw,wz hūn;nh,hn shì;hu,uh	200
+这活动	zhèi;zw,wz huó;uu dòng;yl,ly	410
+这伙计	zhèi;zw,wz huǒ;rh,hr jì;yu,uy	240
+这伙人	zhèi;zw,wz huǒ;rh,hr rén;pn,np	420
+这或许	zhèi;zw,wz huò;gk,kg xǔ;yw,wy	580
+这几把	zhèi;zw,wz jǐ;pv,vp bǎ;ub,bu	250
+这鸡巴	zhèi;zw,wz jī;yn,ny bā;vu,uv	170
+这基本	zhèi;zw,wz jī;qt,tq běn;mh,hm	450
+这几本	zhèi;zw,wz jǐ;pv,vp běn;mh,hm	450
+这几笔	zhèi;zw,wz jǐ;pv,vp bǐ;vm,mv	240
+这几波	zhèi;zw,wz jǐ;pv,vp bō;up,pu	220
+这几部	zhèi;zw,wz jǐ;pv,vp bù;le,el	450
+这几场	zhèi;zw,wz jǐ;pv,vp chǎng;tn,nt	390
+这几处	zhèi;zw,wz jǐ;pv,vp chù;wb,bw	340
+这几次	zhèi;zw,wz jǐ;pv,vp cì;uq,qu	460
+这几点	zhèi;zw,wz jǐ;pv,vp diǎn;vh,hv	550
+这激动	zhèi;zw,wz jī;uw,wu dòng;yl,ly	180
+这季度	zhèi;zw,wz jì;hz,zh dù;gy,yg	220
+这几段	zhèi;zw,wz jǐ;pv,vp duàn;py,yp	340
+这几对	zhèi;zw,wz jǐ;pv,vp duì;yc,cy	260
+这几份	zhèi;zw,wz jǐ;pv,vp fèn;rf,fr	250
+这几个	zhèi;zw,wz jǐ;pv,vp gè;ru,ur	700
+这几行	zhèi;zw,wz jǐ;pv,vp háng;rd,dr	240
+这几家	zhèi;zw,wz jǐ;pv,vp jiā;bu,ub	530
+这季节	zhèi;zw,wz jì;hz,zh jié;ce,ec	380
+这几届	zhèi;zw,wz jǐ;pv,vp jiè;uy,yu	270
+这几句	zhèi;zw,wz jǐ;pv,vp jù;bk,kb	450
+这几颗	zhèi;zw,wz jǐ;pv,vp kē;gy,yg	270
+这几块	zhèi;zw,wz jǐ;pv,vp kuài;ty,yt	370
+这几款	zhèi;zw,wz jǐ;pv,vp kuǎn;uq,qu	550
+这几类	zhèi;zw,wz jǐ;pv,vp lèi;md,dm	470
+这几辆	zhèi;zw,wz jǐ;pv,vp liàng;il,li	280
+这几名	zhèi;zw,wz jǐ;pv,vp míng;xk,kx	380
+这几年	zhèi;zw,wz jǐ;pv,vp nián;ru,ur	710
+这几篇	zhèi;zw,wz jǐ;pv,vp piān;vb,bv	360
+这几日	zhèi;zw,wz jǐ;pv,vp rì;kh,hk	500
+这既是	zhèi;zw,wz jì;gw,wg shì;dz,zd	510
+这几首	zhèi;zw,wz jǐ;pv,vp shǒu;dz,zd,dm,md	380
+这几套	zhèi;zw,wz jǐ;pv,vp tào;di,id	320
+这几天	zhèi;zw,wz jǐ;pv,vp tiān;hd,dh	720
+这几晚	zhèi;zw,wz jǐ;pv,vp wǎn;rm,mr	180
+这几位	zhèi;zw,wz jǐ;pv,vp wèi;rl,lr	530
+这几项	zhèi;zw,wz jǐ;pv,vp xiàng;gy,yg	460
+这几张	zhèi;zw,wz jǐ;pv,vp zhāng;gi,ig	490
+这几只	zhèi;zw,wz jǐ;pv,vp zhī;kb,bk	420
+这几种	zhèi;zw,wz jǐ;pv,vp zhǒng;hv,vh	580
+这家厂	zhèi;zw,wz jiā;bu,ub chǎng;hp,ph	270
+这家店	zhèi;zw,wz jiā;bu,ub diàn;gv,vg	840
+这家伙	zhèi;zw,wz jiā;bu,ub huo;rh,hr	570
+这家你	zhèi;zw,wz jiā;bu,ub nǐ;re,er	230
+这家人	zhèi;zw,wz jiā;bu,ub rén;pn,np	500
+这家是	zhèi;zw,wz jiā;bu,ub shì;dz,zd	620
+这家子	zhèi;zw,wz jiā;bu,ub zǐ;lh,hl	280
+这简单	zhèi;zw,wz jiǎn;vj,jv dān;dz,zd	340
+这件事	zhèi;zw,wz jiàn;rn,nr shì;hu,uh	770
+这简直	zhèi;zw,wz jiǎn;vj,jv zhí;uq,qu	540
+这将是	zhèi;zw,wz jiāng;jc,cj shì;dz,zd	590
+这将有	zhèi;zw,wz jiāng;jc,cj yǒu;yy	150
+这叫爱	zhèi;zw,wz jiào;kj,jk ài;vy,yv	190
+这阶段	zhèi;zw,wz jiē;ej,je duàn;py,yp	430
+这节课	zhèi;zw,wz jié;ce,ec kè;yg,gy	470
+这姐们	zhèi;zw,wz jiě;nq,qn men;rm,mr	320
+这节目	zhèi;zw,wz jié;ce,ec mù;ke,ek	460
+这节奏	zhèi;zw,wz jié;ce,ec zòu;st,ts	360
+这仅是	zhèi;zw,wz jǐn;ry,yr shì;dz,zd	430
+这经济	zhèi;zw,wz jīng;sg,gs jì;uq,qu	240
+这精神	zhèi;zw,wz jīng;mq,qm shén;uu	290
+这就不	zhèi;zw,wz jiù;jy,yj bù;hx,xh	460
+这就带	zhèi;zw,wz jiù;jy,yj dài;sj,js,cj,jc	290
+这就到	zhèi;zw,wz jiù;jy,yj dào;vd,dv	210
+这就得	zhèi;zw,wz jiù;jy,yj děi;rc,cr	380
+这就对	zhèi;zw,wz jiù;jy,yj duì;yc,cy	400
+这就该	zhèi;zw,wz jiù;jy,yj gāi;yh,hy	200
+这就跟	zhèi;zw,wz jiù;jy,yj gēn;zg,gz	470
+这就好	zhèi;zw,wz jiù;jy,yj hǎo;nz,zn	420
+这就和	zhèi;zw,wz jiù;jy,yj hé;hk,kh	450
+这就会	zhèi;zw,wz jiù;jy,yj huì;ry,yr	400
+这就叫	zhèi;zw,wz jiù;jy,yj jiào;kj,jk	530
+这究竟	zhèi;zw,wz jiū;xj,jx jìng;ye,ey	490
+这就来	zhèi;zw,wz jiù;jy,yj lái;hm,mh	350
+这就去	zhèi;zw,wz jiù;jy,yj qù;ts,st	300
+这就是	zhèi;zw,wz jiù;jy,yj shì;dz,zd	820
+这就使	zhèi;zw,wz jiù;jy,yj shǐ;rl,lr	450
+这就算	zhèi;zw,wz jiù;jy,yj suàn;vc,cv	410
+这就太	zhèi;zw,wz jiù;jy,yj tài;dd	280
+这就完	zhèi;zw,wz jiù;jy,yj wán;by,yb	210
+这就要	zhèi;zw,wz jiù;jy,yj yào;xn,nx	510
+这就有	zhèi;zw,wz jiù;jy,yj yǒu;yy	370
+这句好	zhèi;zw,wz jù;bk,kb hǎo;nz,zn	200
+这句话	zhèi;zw,wz jù;bk,kb huà;yu,uy	790
+这局面	zhèi;zw,wz jú;uk,ku miàn;ik,ki	290
+这绝不	zhèi;zw,wz jué;ss bù;hx,xh	370
+这看似	zhèi;zw,wz kàn;um,mu sì;ry,yr	460
+这靠谱	zhèi;zw,wz kào;gf,fg pǔ;yp,py	130
+这可能	zhèi;zw,wz kě;dk,kd néng;sb,bs	730
+这可是	zhèi;zw,wz kě;dk,kd shì;dz,zd	620
+这棵树	zhèi;zw,wz kē;mg,gm shù;md,dm	480
+这颗糖	zhèi;zw,wz kē;gy,yg táng;mt,tm	250
+这颗星	zhèi;zw,wz kē;gy,yg xīng;ru,ur	370
+这可以	zhèi;zw,wz kě;dk,kd yǐ;ur,ru	760
+这可真	zhèi;zw,wz kě;dk,kd zhēn;uj,ju	400
+这肯定	zhèi;zw,wz kěn;vy,yv dìng;bz,zb	470
+这坑爹	zhèi;zw,wz kēng;tk,kt diē;fd,df	220
+这恐怖	zhèi;zw,wz kǒng;gx,xg bù;xb,bx	210
+这恐怕	zhèi;zw,wz kǒng;gx,xg pà;xb,bx	510
+这口锅	zhèi;zw,wz kǒu;uv,vu guō;jn,nj	380
+这口气	zhèi;zw,wz kǒu;uv,vu qì;rv,vr	470
+这口音	zhèi;zw,wz kǒu;uv,vu yīn;lr,rl	210
+这裤子	zhèi;zw,wz kù;yk,ky zi;lh,hl	320
+这夸张	zhèi;zw,wz kuā;dk,kd zhāng;gi,ig	110
+这块布	zhèi;zw,wz kuài;ty,yt bù;yj,jy	290
+这块地	zhèi;zw,wz kuài;ty,yt dì;ty,yt	480
+这块料	zhèi;zw,wz kuài;ty,yt liào;md,dm	360
+这块钱	zhèi;zw,wz kuài;ty,yt qián;jg,gj	430
+这块肉	zhèi;zw,wz kuài;ty,yt ròu;nr,rn	350
+这款琴	zhèi;zw,wz kuǎn;uq,qu qín;wj,jw	260
+这老大	zhèi;zw,wz lǎo;lb,bl dà;hr,rh	200
+这老哥	zhèi;zw,wz lǎo;lb,bl gē;kk	330
+这老汉	zhèi;zw,wz lǎo;lb,bl hàn;uy,yu	170
+这老头	zhèi;zw,wz lǎo;lb,bl tóu;dd	390
+这老些	zhèi;zw,wz lǎo;lb,bl xiē;ce,ec	170
+这类词	zhèi;zw,wz lèi;md,dm cí;ys,sy	150
+这类人	zhèi;zw,wz lèi;md,dm rén;pn,np	600
+这里啊	zhèi;zw,wz lǐ;rt,tr a;ka,ak	420
+这里吧	zhèi;zw,wz lǐ;rt,tr ba;kb,bk	520
+这里边	zhèi;zw,wz lǐ;rt,tr biān;zl,lz	480
+这里曾	zhèi;zw,wz lǐ;rt,tr céng;dr,rd	420
+这里的	zhèi;zw,wz lǐ;rt,tr de;bu,ub	850
+这里等	zhèi;zw,wz lǐ;rt,tr děng;vs,sv	360
+这里过	zhèi;zw,wz lǐ;rt,tr guò;zc,cz	320
+这厉害	zhèi;zw,wz lì;iw,wi hài;bk,kb	140
+这里好	zhèi;zw,wz lǐ;rt,tr hǎo;nz,zn	420
+这里会	zhèi;zw,wz lǐ;rt,tr huì;ry,yr	460
+这里建	zhèi;zw,wz lǐ;rt,tr jiàn;jy,yj,je,ej	280
+这里将	zhèi;zw,wz lǐ;rt,tr jiāng;jc,cj	470
+这里就	zhèi;zw,wz lǐ;rt,tr jiù;jy,yj	640
+这里来	zhèi;zw,wz lǐ;rt,tr lái;hm,mh	510
+这里连	zhèi;zw,wz lǐ;rt,tr lián;zi,iz	350
+这里吗	zhèi;zw,wz lǐ;rt,tr ma;km,mk	390
+这里买	zhèi;zw,wz lǐ;rt,tr mǎi;vt,tv	570
+这里没	zhèi;zw,wz lǐ;rt,tr méi;uy,yu	460
+这里面	zhèi;zw,wz lǐ;rt,tr miàn;ik,ki	670
+这里木	zhèi;zw,wz lǐ;rt,tr mù;ub,bu	160
+这里那	zhèi;zw,wz lǐ;rt,tr nà;de,ed	310
+这里能	zhèi;zw,wz lǐ;rt,tr néng;sb,bs	430
+这里是	zhèi;zw,wz lǐ;rt,tr shì;dz,zd	720
+这里耍	zhèi;zw,wz lǐ;rt,tr shuǎ;en,ne	150
+这里我	zhèi;zw,wz lǐ;rt,tr wǒ;ug,gu	600
+这里雪	zhèi;zw,wz lǐ;rt,tr xuě;yz,zy	150
+这里也	zhèi;zw,wz lǐ;rt,tr yě;vu,uv	610
+这里有	zhèi;zw,wz lǐ;rt,tr yǒu;yy	710
+这理由	zhèi;zw,wz lǐ;wl,lw yóu;tu,ut	350
+这里找	zhèi;zw,wz lǐ;rt,tr zhǎo;ug,gu	380
+这里住	zhèi;zw,wz lǐ;rt,tr zhù;rv,vr	380
+这俩地	zhèi;zw,wz liǎ;rl,lr dì;ty,yt	220
+这俩队	zhèi;zw,wz liǎ;rl,lr duì;er,re	200
+这俩个	zhèi;zw,wz liǎ;rl,lr gè;ru,ur	360
+这俩人	zhèi;zw,wz liǎ;rl,lr rén;pn,np	480
+这俩事	zhèi;zw,wz liǎ;rl,lr shì;hu,uh	190
+这两把	zhèi;zw,wz liǎng;xc,cx bǎ;ub,bu	340
+这两本	zhèi;zw,wz liǎng;xc,cx běn;mh,hm	500
+这两部	zhèi;zw,wz liǎng;xc,cx bù;le,el	560
+这辆车	zhèi;zw,wz liàng;il,li chē;hv,vh	610
+这两处	zhèi;zw,wz liǎng;xc,cx chù;wb,bw	440
+这两次	zhèi;zw,wz liǎng;xc,cx cì;uq,qu	510
+这两大	zhèi;zw,wz liǎng;xc,cx dà;hr,rh	540
+这两点	zhèi;zw,wz liǎng;xc,cx diǎn;vh,hv	580
+这两份	zhèi;zw,wz liǎng;xc,cx fèn;rf,fr	450
+这两个	zhèi;zw,wz liǎng;xc,cx gè;ru,ur	780
+这两根	zhèi;zw,wz liǎng;xc,cx gēn;mg,gm	340
+这两行	zhèi;zw,wz liǎng;xc,cx háng;rd,dr	270
+这两家	zhèi;zw,wz liǎng;xc,cx jiā;bu,ub	590
+这两件	zhèi;zw,wz liǎng;xc,cx jiàn;rn,nr	490
+这两间	zhèi;zw,wz liǎng;xc,cx jiān;mr,rm	320
+这两句	zhèi;zw,wz liǎng;xc,cx jù;bk,kb	500
+这两颗	zhèi;zw,wz liǎng;xc,cx kē;gy,yg	430
+这两口	zhèi;zw,wz liǎng;xc,cx kǒu;uv,vu	230
+这两块	zhèi;zw,wz liǎng;xc,cx kuài;ty,yt	460
+这两款	zhèi;zw,wz liǎng;xc,cx kuǎn;uq,qu	620
+这两名	zhèi;zw,wz liǎng;xc,cx míng;xk,kx	490
+这两年	zhèi;zw,wz liǎng;xc,cx nián;ru,ur	680
+这两批	zhèi;zw,wz liǎng;xc,cx pī;ub,bu	280
+这两票	zhèi;zw,wz liǎng;xc,cx piào;xu,ux	160
+这两人	zhèi;zw,wz liǎng;xc,cx rén;pn,np	530
+这两日	zhèi;zw,wz liǎng;xc,cx rì;kh,hk	410
+这两首	zhèi;zw,wz liǎng;xc,cx shǒu;dz,zd,dm,md	420
+这两双	zhèi;zw,wz liǎng;xc,cx shuāng;yy	260
+这两台	zhèi;zw,wz liǎng;xc,cx tái;sk,ks	430
+这两天	zhèi;zw,wz liǎng;xc,cx tiān;hd,dh	700
+这两条	zhèi;zw,wz liǎng;xc,cx tiáo;wm,mw	550
+这两晚	zhèi;zw,wz liǎng;xc,cx wǎn;rm,mr	160
+这两位	zhèi;zw,wz liǎng;xc,cx wèi;rl,lr	600
+这两项	zhèi;zw,wz liǎng;xc,cx xiàng;gy,yg	550
+这两页	zhèi;zw,wz liǎng;xc,cx yè;ib,bi	270
+这两张	zhèi;zw,wz liǎng;xc,cx zhāng;gi,ig	510
+这两者	zhèi;zw,wz liǎng;xc,cx zhě;lr,rl	600
+这两只	zhèi;zw,wz liǎng;xc,cx zhǐ;kb,bk	490
+这两种	zhèi;zw,wz liǎng;xc,cx zhǒng;hv,vh	700
+这六点	zhèi;zw,wz liù;wb,bw diǎn;vh,hv	310
+这六个	zhèi;zw,wz liù;wb,bw gè;ru,ur	470
+这六年	zhèi;zw,wz liù;wb,bw nián;ru,ur	360
+这六人	zhèi;zw,wz liù;wb,bw rén;pn,np	260
+这六所	zhèi;zw,wz liù;wb,bw suǒ;hj,jh	240
+这路子	zhèi;zw,wz lù;zg,gz zi;lh,hl	240
+这轮回	zhèi;zw,wz lún;il,li huí;kk	140
+这逻辑	zhèi;zw,wz luó;zl,lz jí;ie,ei	420
+这买卖	zhèi;zw,wz mǎi;vt,tv mài;um,mu	340
+这貌似	zhèi;zw,wz mào;ve,ev,qe,eq sì;ry,yr	380
+这美人	zhèi;zw,wz měi;dd rén;pn,np	160
+这没啥	zhèi;zw,wz méi;uy,yu shá;ku,uk	360
+这每天	zhèi;zw,wz měi;rm,mr tiān;hd,dh	290
+这没用	zhèi;zw,wz méi;uy,yu yòng;yu,uy	220
+这没有	zhèi;zw,wz méi;uy,yu yǒu;yy	500
+这妹子	zhèi;zw,wz mèi;nw,wn zi;lh,hl	450
+这门课	zhèi;zw,wz mén;dx,xd kè;yg,gy	590
+这门口	zhèi;zw,wz mén;dx,xd kǒu;uv,vu	280
+这门子	zhèi;zw,wz mén;dx,xd zǐ;lh,hl	240
+这面墙	zhèi;zw,wz miàn;ik,ki qiáng;th,ht	380
+这明显	zhèi;zw,wz míng;ry,yr xiǎn;ry,yr	460
+这名字	zhèi;zw,wz míng;xk,kx zì;bz,zb	550
+这魔鬼	zhèi;zw,wz mó;mg,gm guǐ;bs,sb	210
+这那的	zhèi;zw,wz nà;de,ed de;bu,ub	310
+这哪是	zhèi;zw,wz nǎ;kn,nk shì;dz,zd	460
+这哪行	zhèi;zw,wz nǎ;kn,nk xíng;rd,dr	220
+这难道	zhèi;zw,wz nán;yv,vy dào;zu,uz	550
+这男的	zhèi;zw,wz nán;tl,lt de;bu,ub	480
+这男人	zhèi;zw,wz nán;tl,lt rén;pn,np	450
+这脑袋	zhèi;zw,wz nǎo;yx,xy dài;dy,yd	240
+这能力	zhèi;zw,wz néng;sb,bs lì;vp,pv	370
+这能让	zhèi;zw,wz néng;sb,bs ràng;yu,uy	400
+这能忍	zhèi;zw,wz néng;sb,bs rěn;rx,xr	260
+这你就	zhèi;zw,wz nǐ;re,er jiù;jy,yj	380
+这你妈	zhèi;zw,wz nǐ;re,er mā;nm,mn	200
+这年代	zhèi;zw,wz nián;ru,ur dài;ry,yr	370
+这年纪	zhèi;zw,wz nián;ru,ur jì;sj,js,sy,ys	350
+这年轻	zhèi;zw,wz nián;ru,ur qīng;ig,gi	240
+这年头	zhèi;zw,wz nián;ru,ur tóu;dd	600
+这年月	zhèi;zw,wz nián;ru,ur yuè;pv,vp	390
+这女的	zhèi;zw,wz nǚ;vp,pv de;bu,ub	470
+这女人	zhèi;zw,wz nǚ;vp,pv rén;pn,np	460
+这女娃	zhèi;zw,wz nǚ;vp,pv wá;ng,gn,nt,tn	210
+这女子	zhèi;zw,wz nǚ;vp,pv zǐ;lh,hl	360
+这牌子	zhèi;zw,wz pái;pb,bp zi;lh,hl	480
+这盘是	zhèi;zw,wz pán;vm,mv shì;dz,zd	240
+这匹马	zhèi;zw,wz pǐ;ye,ey mǎ;vv	390
+这片海	zhèi;zw,wz piàn;pu,up hǎi;um,mu	340
+这片湖	zhèi;zw,wz piàn;pu,up hú;uh,hu	220
+这篇文	zhèi;zw,wz piān;vb,bv wén;wi,iw	440
+这便宜	zhèi;zw,wz pián;rg,gr yi;bq,qb	330
+这片子	zhèi;zw,wz piān;pu,up zi;lh,hl	500
+这票的	zhèi;zw,wz piào;xu,ux de;bu,ub	260
+这破店	zhèi;zw,wz pò;up,pu diàn;gv,vg	220
+这破乎	zhèi;zw,wz pò;up,pu hū;pd,dp	260
+这婆娘	zhèi;zw,wz pó;bn,nb niáng;nl,ln	210
+这气场	zhèi;zw,wz qì;rv,vr chǎng;tn,nt	320
+这岂非	zhèi;zw,wz qǐ;uj,ju,uy,yu fēi;uh,hu	260
+这七个	zhèi;zw,wz qī;hg,gh gè;ru,ur	440
+这期间	zhèi;zw,wz qī;qy,yq jiān;mr,rm	610
+这其间	zhèi;zw,wz qí;gb,bg jiān;mr,rm	360
+这七款	zhèi;zw,wz qī;hg,gh kuǎn;uq,qu	170
+这七人	zhèi;zw,wz qī;hg,gh rén;pn,np	230
+这其中	zhèi;zw,wz qí;gb,bg zhōng;ku,uk	650
+这恰恰	zhèi;zw,wz qià;xh,hx qià;xh,hx	450
+这情怀	zhèi;zw,wz qíng;xq,qx huái;xb,bx	250
+这情况	zhèi;zw,wz qíng;xq,qx kuàng;ux,xu	490
+这区区	zhèi;zw,wz qū;yy,yi,iy qū;yy,yi,iy	330
+这泉水	zhèi;zw,wz quán;bu,ub shuǐ;gv,vg	190
+这群狗	zhèi;zw,wz qún;jy,yj gǒu;qj,jq	220
+这群里	zhèi;zw,wz qún;jy,yj lǐ;rt,tr	190
+这群人	zhèi;zw,wz qún;jy,yj rén;pn,np	550
+这让她	zhèi;zw,wz ràng;yu,uy tā;ny,yn	470
+这让我	zhèi;zw,wz ràng;yu,uy wǒ;ug,gu	630
+这人生	zhèi;zw,wz rén;pn,np shēng;pw,wp	380
+这日子	zhèi;zw,wz rì;kh,hk zi;lh,hl	470
+这软件	zhèi;zw,wz ruǎn;iq,qi jiàn;rn,nr	370
+这仨人	zhèi;zw,wz sā;rs,sr rén;pn,np	280
+这三大	zhèi;zw,wz sān;he,eh dà;hr,rh	540
+这三对	zhèi;zw,wz sān;he,eh duì;yc,cy	270
+这三份	zhèi;zw,wz sān;he,eh fèn;rf,fr	320
+这三个	zhèi;zw,wz sān;he,eh gè;ru,ur	690
+这三国	zhèi;zw,wz sān;he,eh guó;ky,yk	330
+这三家	zhèi;zw,wz sān;he,eh jiā;bu,ub	510
+这三类	zhèi;zw,wz sān;he,eh lèi;md,dm	480
+这三名	zhèi;zw,wz sān;he,eh míng;xk,kx	410
+这三年	zhèi;zw,wz sān;he,eh nián;ru,ur	510
+这三人	zhèi;zw,wz sān;he,eh rén;pn,np	470
+这三天	zhèi;zw,wz sān;he,eh tiān;hd,dh	460
+这三条	zhèi;zw,wz sān;he,eh tiáo;wm,mw	470
+这三位	zhèi;zw,wz sān;he,eh wèi;rl,lr	510
+这三项	zhèi;zw,wz sān;he,eh xiàng;gy,yg	470
+这三只	zhèi;zw,wz sān;he,eh zhǐ;kb,bk	400
+这三种	zhèi;zw,wz sān;he,eh zhǒng;hv,vh	610
+这傻逼	zhèi;zw,wz shǎ;rw,wr bī;zt,tz	370
+这社会	zhèi;zw,wz shè;ut,tu huì;ry,yr	430
+这神秘	zhèi;zw,wz shén;uu mì;hb,bh	250
+这深夜	zhèi;zw,wz shēn;um,mu yè;ww	180
+这身子	zhèi;zw,wz shēn;zp,pz zi;lh,hl	170
+这生活	zhèi;zw,wz shēng;pw,wp huó;uu	360
+这盛世	zhèi;zw,wz shèng;im,mi shì;nv,vn,cv,vc	380
+这声音	zhèi;zw,wz shēng;uu yīn;lr,rl	440
+这事啊	zhèi;zw,wz shì;hu,uh a;ka,ak	310
+这是爱	zhèi;zw,wz shì;dz,zd ài;vy,yv	370
+这是把	zhèi;zw,wz shì;dz,zd bǎ;ub,bu	410
+这事吧	zhèi;zw,wz shì;hu,uh ba;kb,bk	370
+这是病	zhèi;zw,wz shì;dz,zd bìng;bb	440
+这是从	zhèi;zw,wz shì;dz,zd cóng;rr	510
+这时代	zhèi;zw,wz shí;rc,cr dài;ry,yr	360
+这是带	zhèi;zw,wz shì;dz,zd dài;sj,js,cj,jc	280
+这世代	zhèi;zw,wz shì;nv,vn,cv,vc dài;ry,yr	230
+这世道	zhèi;zw,wz shì;nv,vn,cv,vc dào;zu,uz	440
+这使得	zhèi;zw,wz shǐ;rl,lr de;rc,cr	690
+这是第	zhèi;zw,wz shì;dz,zd dì;vd,dv	440
+这事都	zhèi;zw,wz shì;hu,uh dōu;ve,ev	320
+这是对	zhèi;zw,wz shì;dz,zd duì;yc,cy	600
+这是非	zhèi;zw,wz shì;dz,zd fēi;uh,hu	330
+这是否	zhèi;zw,wz shì;dz,zd fǒu;bk,kb	580
+这是个	zhèi;zw,wz shì;dz,zd gè;ru,ur	700
+这是给	zhèi;zw,wz shì;dz,zd gěi;sh,hs	470
+这是跟	zhèi;zw,wz shì;dz,zd gēn;zg,gz	380
+这时光	zhèi;zw,wz shí;rc,cr guāng;xe,ex	290
+这是很	zhèi;zw,wz shì;dz,zd hěn;rg,gr	570
+这时候	zhèi;zw,wz shí;rc,cr hòu;ru,ur	700
+这是家	zhèi;zw,wz shì;dz,zd jiā;bu,ub	490
+这世间	zhèi;zw,wz shì;nv,vn,cv,vc jiān;mr,rm	510
+这时间	zhèi;zw,wz shí;rc,cr jiān;mr,rm	460
+这世界	zhèi;zw,wz shì;nv,vn,cv,vc jiè;tj,jt	600
+这时就	zhèi;zw,wz shí;rc,cr jiù;jy,yj	520
+这是嘛	zhèi;zw,wz shì;dz,zd ma;km,mk	230
+这是没	zhèi;zw,wz shì;dz,zd méi;uy,yu	400
+这是梦	zhèi;zw,wz shì;dz,zd mèng;lx,xl	280
+这是命	zhèi;zw,wz shì;dz,zd mìng;rk,kr	300
+这是哪	zhèi;zw,wz shì;dz,zd nǎ;kn,nk	440
+这时你	zhèi;zw,wz shí;rc,cr nǐ;re,er	560
+这是你	zhèi;zw,wz shì;dz,zd nǐ;re,er	560
+这十年	zhèi;zw,wz shí;hu,uh nián;ru,ur	510
+这是怕	zhèi;zw,wz shì;dz,zd pà;xb,bx	280
+这视频	zhèi;zw,wz shì;uj,ju pín;by,yb	430
+这时期	zhèi;zw,wz shí;rc,cr qī;qy,yq	430
+这事情	zhèi;zw,wz shì;hu,uh qíng;xq,qx	520
+这事请	zhèi;zw,wz shì;hu,uh qǐng;yq,qy	130
+这是啥	zhèi;zw,wz shì;dz,zd shá;ku,uk	500
+这世上	zhèi;zw,wz shì;nv,vn,cv,vc shàng;uh,hu	590
+这是神	zhèi;zw,wz shì;dz,zd shén;uu	330
+这是谁	zhèi;zw,wz shì;dz,zd shuí;yv,vy	480
+这是他	zhèi;zw,wz shì;dz,zd tā;ry,yr	620
+这是她	zhèi;zw,wz shì;dz,zd tā;ny,yn	560
+这是我	zhèi;zw,wz shì;dz,zd wǒ;ug,gu	740
+这使我	zhèi;zw,wz shǐ;rl,lr wǒ;ug,gu	430
+这实习	zhèi;zw,wz shí;bt,tb xí;vu,uv	110
+这是想	zhèi;zw,wz shì;dz,zd xiǎng;xx	370
+这是些	zhèi;zw,wz shì;dz,zd xiē;ce,ec	280
+这是由	zhèi;zw,wz shì;dz,zd yóu;tu,ut	550
+这是咋	zhèi;zw,wz shì;dz,zd zǎ;kv,vk	280
+这是在	zhèi;zw,wz shì;dz,zd zài;yt,ty	630
+这是正	zhèi;zw,wz shì;dz,zd zhèng;hv,vh	270
+这首词	zhèi;zw,wz shǒu;dz,zd,dm,md cí;ys,sy	480
+这首歌	zhèi;zw,wz shǒu;dz,zd,dm,md gē;gq,qg	710
+这手机	zhèi;zw,wz shǒu;ph,hp jī;mj,jm	480
+这首诗	zhèi;zw,wz shǒu;dz,zd,dm,md shī;ys,sy	590
+这手速	zhèi;zw,wz shǒu;ph,hp sù;zu,uz	200
+这舒服	zhèi;zw,wz shū;uy,yu fú;yy	230
+这数字	zhèi;zw,wz shù;lw,wl zì;bz,zb	390
+这双手	zhèi;zw,wz shuāng;yy shǒu;ph,hp	350
+这双鞋	zhèi;zw,wz shuāng;yy xié;gg,gt,tg	500
+这谁啊	zhèi;zw,wz shuí;yv,vy a;ka,ak	300
+这谁呀	zhèi;zw,wz shuí;yv,vy ya;ky,yk	210
+这说的	zhèi;zw,wz shuō;yd,dy de;bu,ub	420
+这说明	zhèi;zw,wz shuō;yd,dy míng;ry,yr	650
+这四个	zhèi;zw,wz sì;ke,ek gè;ru,ur	600
+这似乎	zhèi;zw,wz sì;ry,yr hū;pd,dp	550
+这四名	zhèi;zw,wz sì;ke,ek míng;xk,kx	350
+这四年	zhèi;zw,wz sì;ke,ek nián;ru,ur	480
+这四天	zhèi;zw,wz sì;ke,ek tiān;hd,dh	330
+这艘船	zhèi;zw,wz sōu;vy,yv chuán;vk,kv	490
+这速度	zhèi;zw,wz sù;zu,uz dù;gy,yg	460
+这算不	zhèi;zw,wz suàn;vc,cv bù;hx,xh	170
+这算是	zhèi;zw,wz suàn;vc,cv shì;dz,zd	580
+这酸爽	zhèi;zw,wz suān;yw,wy shuǎng;dy,yd,di,id	410
+这岁数	zhèi;zw,wz sui;ux,xu shù;lw,wl	320
+这孙子	zhèi;zw,wz sūn;zx,xz zi;lh,hl	400
+这他妈	zhèi;zw,wz tā;ry,yr mā;nm,mn	450
+这台风	zhèi;zw,wz tái;sk,ks fēng;ji,ij	230
+这台机	zhèi;zw,wz tái;sk,ks jī;mj,jm	350
+这太阳	zhèi;zw,wz tài;dd yáng;er,re	230
+这堂课	zhèi;zw,wz táng;xt,tx kè;yg,gy	420
+这套房	zhèi;zw,wz tào;di,id fáng;hf,fh	420
+这套书	zhèi;zw,wz tào;di,id shū;vv	660
+这体格	zhèi;zw,wz tǐ;rb,br gé;mg,gm	240
+这题目	zhèi;zw,wz tí;uy,yu mù;ke,ek	450
+这题选	zhèi;zw,wz tí;uy,yu xuǎn;zx,xz	220
+这天气	zhèi;zw,wz tiān;hd,dh qì;rv,vr	460
+这天色	zhèi;zw,wz tiān;hd,dh sè;db,bd	170
+这天下	zhèi;zw,wz tiān;hd,dh xià;hb,bh	370
+这条虫	zhèi;zw,wz tiáo;wm,mw chóng;vd,dv	110
+这条船	zhèi;zw,wz tiáo;wm,mw chuán;vk,kv	380
+这条狗	zhèi;zw,wz tiáo;wm,mw gǒu;qj,jq	400
+这条河	zhèi;zw,wz tiáo;wm,mw hé;uk,ku	450
+这条件	zhèi;zw,wz tiáo;wm,mw jiàn;rn,nr	390
+这条街	zhèi;zw,wz tiáo;wm,mw jiē;rd,dr	560
+这条龙	zhèi;zw,wz tiáo;wm,mw lóng;yp,py	340
+这条路	zhèi;zw,wz tiáo;wm,mw lù;zg,gz	650
+这条命	zhèi;zw,wz tiáo;wm,mw mìng;rk,kr	410
+这条线	zhèi;zw,wz tiáo;wm,mw xiàn;sg,gs	540
+这挺好	zhèi;zw,wz tǐng;ut,tu hǎo;nz,zn	250
+这头猪	zhèi;zw,wz tóu;dd zhū;qv,vq	350
+这推理	zhèi;zw,wz tuī;uv,vu lǐ;wl,lw	130
+这娃娃	zhèi;zw,wz wá;ng,gn,nt,tn wa;ng,gn,nt,tn	240
+这碗饭	zhèi;zw,wz wǎn;uw,wu fàn;uf,fu	450
+这碗酒	zhèi;zw,wz wǎn;uw,wu jiǔ;uy,yu	260
+这完全	zhèi;zw,wz wán;by,yb quán;rw,wr	550
+这万是	zhèi;zw,wz wàn;hv,vh shì;dz,zd	340
+这玩玩	zhèi;zw,wz wán;wy,yw wán;wy,yw	200
+这玩意	zhèi;zw,wz wán;wy,yw yì;yx,xy	630
+这万一	zhèi;zw,wz wàn;hv,vh yī;h	260
+这玩应	zhèi;zw,wz wán;wy,yw yīng;gd,dg	220
+这碗粥	zhèi;zw,wz wǎn;uw,wu zhōu;gg	280
+这网络	zhèi;zw,wz wǎng;xy,yx,xi,ix luò;sg,gs	260
+这网速	zhèi;zw,wz wǎng;xy,yx,xi,ix sù;zu,uz	200
+这未必	zhèi;zw,wz wèi;hm,mh bì;xp,px	340
+这胃口	zhèi;zw,wz wèi;ty,yt kǒu;uv,vu	200
+这位老	zhèi;zw,wz wèi;rl,lr lǎo;lb,bl	450
+这位是	zhèi;zw,wz wèi;rl,lr shì;dz,zd	440
+这味药	zhèi;zw,wz wèi;kw,wk yào;cy,yc	300
+这位爷	zhèi;zw,wz wèi;rl,lr yé;fe,ef	360
+这问题	zhèi;zw,wz wèn;mk,km tí;uy,yu	620
+这我就	zhèi;zw,wz wǒ;ug,gu jiù;jy,yj	420
+这五个	zhèi;zw,wz wǔ;hw,wh gè;ru,ur	550
+这五家	zhèi;zw,wz wǔ;hw,wh jiā;bu,ub	360
+这五年	zhèi;zw,wz wǔ;hw,wh nián;ru,ur	440
+这五人	zhèi;zw,wz wǔ;hw,wh rén;pn,np	320
+这无疑	zhèi;zw,wz wú;hy,yh yí;bp,pb,bz,zb	580
+这五种	zhèi;zw,wz wǔ;hw,wh zhǒng;hv,vh	460
+这习惯	zhèi;zw,wz xí;vu,uv guàn;xg,gx	360
+这喜欢	zhèi;zw,wz xǐ;uk,ku huān;yq,qy	270
+这系列	zhèi;zw,wz xì;ps,sp liè;dd	480
+这系统	zhèi;zw,wz xì;ps,sp tǒng;si,is	360
+这下看	zhèi;zw,wz xià;hb,bh kàn;um,mu	190
+这下面	zhèi;zw,wz xià;hb,bh miàn;ik,ki	360
+这下去	zhèi;zw,wz xià;hb,bh qù;ts,st	150
+这下子	zhèi;zw,wz xià;hb,bh zǐ;lh,hl	440
+这先生	zhèi;zw,wz xiān;ne,en shēng;pw,wp	200
+这小哥	zhèi;zw,wz xiǎo;gp,pg gē;kk	330
+这小孩	zhèi;zw,wz xiǎo;gp,pg hái;zh,hz	410
+这小伙	zhèi;zw,wz xiǎo;gp,pg huǒ;rh,hr	350
+这潇洒	zhèi;zw,wz xiāo;ux,xu sǎ;ux,xu	130
+这小样	zhèi;zw,wz xiǎo;gp,pg yàng;my,ym	160
+这小子	zhèi;zw,wz xiǎo;gp,pg zi;lh,hl	510
+这些表	zhèi;zw,wz xiē;ce,ec biǎo;fy,yf	340
+这些厂	zhèi;zw,wz xiē;ce,ec chǎng;hp,ph	240
+这些场	zhèi;zw,wz xiē;ce,ec chǎng;tn,nt	230
+这些车	zhèi;zw,wz xiē;ce,ec chē;hv,vh	500
+这些词	zhèi;zw,wz xiē;ce,ec cí;ys,sy	530
+这些点	zhèi;zw,wz xiē;ce,ec diǎn;vh,hv	460
+这些都	zhèi;zw,wz xiē;ce,ec dōu;ve,ev	710
+这些队	zhèi;zw,wz xiē;ce,ec duì;er,re	220
+这些个	zhèi;zw,wz xiē;ce,ec gè;ru,ur	520
+这些歌	zhèi;zw,wz xiē;ce,ec gē;gq,qg	460
+这些狗	zhèi;zw,wz xiē;ce,ec gǒu;qj,jq	370
+这些股	zhèi;zw,wz xiē;ce,ec gǔ;yy	400
+这些哈	zhèi;zw,wz xiē;ce,ec hā;kh,hk	180
+这些好	zhèi;zw,wz xiē;ce,ec hǎo;nz,zn	370
+这些话	zhèi;zw,wz xiē;ce,ec huà;yu,uy	590
+这些货	zhèi;zw,wz xiē;ce,ec huò;hb,bh	340
+这些课	zhèi;zw,wz xiē;ce,ec kè;yg,gy	410
+这些料	zhèi;zw,wz xiē;ce,ec liào;md,dm	290
+这些吗	zhèi;zw,wz xiē;ce,ec ma;km,mk	430
+这些年	zhèi;zw,wz xiē;ce,ec nián;ru,ur	680
+这些票	zhèi;zw,wz xiē;ce,ec piào;xu,ux	330
+这些钱	zhèi;zw,wz xiē;ce,ec qián;jg,gj	600
+这些群	zhèi;zw,wz xiē;ce,ec qún;jy,yj	330
+这些人	zhèi;zw,wz xiē;ce,ec rén;pn,np	720
+这些是	zhèi;zw,wz xiē;ce,ec shì;dz,zd	600
+这些事	zhèi;zw,wz xiē;ce,ec shì;hu,uh	600
+这些时	zhèi;zw,wz xiē;ce,ec shí;rc,cr	380
+这些书	zhèi;zw,wz xiē;ce,ec shū;vv	560
+这些数	zhèi;zw,wz xiē;ce,ec shù;lw,wl	320
+这些天	zhèi;zw,wz xiē;ce,ec tiān;hd,dh	560
+这些娃	zhèi;zw,wz xiē;ce,ec wá;ng,gn,nt,tn	210
+这些项	zhèi;zw,wz xiē;ce,ec xiàng;gy,yg	280
+这些字	zhèi;zw,wz xiē;ce,ec zì;bz,zb	470
+这鞋子	zhèi;zw,wz xié;gg,gt,tg zi;lh,hl	360
+这些子	zhèi;zw,wz xiē;ce,ec zǐ;lh,hl	310
+这辛苦	zhèi;zw,wz xīn;lu,ul kǔ;cg,gc	170
+这心情	zhèi;zw,wz xīn;dg,gd qíng;xq,qx	300
+这心思	zhèi;zw,wz xīn;dg,gd sī;tx,xt	290
+这心态	zhèi;zw,wz xīn;dg,gd tài;tx,xt	310
+这型号	zhèi;zw,wz xíng;xt,tx hào;kv,vk	290
+这星期	zhèi;zw,wz xīng;ru,ur qī;qy,yq	380
+这形势	zhèi;zw,wz xíng;kp,pk shì;vl,lv	240
+这兄弟	zhèi;zw,wz xiōng;ke,ek dì;dg,gd	380
+这熊样	zhèi;zw,wz xióng;nh,hn yàng;my,ym	280
+这需要	zhèi;zw,wz xū;ye,ey yào;xn,nx	670
+这学期	zhèi;zw,wz xué;dz,zd qī;qy,yq	560
+这学校	zhèi;zw,wz xué;dz,zd xiào;mj,jm	440
+这丫头	zhèi;zw,wz yā;du,ud tou;dd	380
+这颜色	zhèi;zw,wz yán;iy,yi sè;db,bd	410
+这言语	zhèi;zw,wz yán;wk,kw yǔ;yw,wy	120
+这颜值	zhèi;zw,wz yán;iy,yi zhí;rv,vr	390
+这严重	zhèi;zw,wz yán;yp,py zhòng;ql,lq	390
+这样啊	zhèi;zw,wz yàng;my,ym a;ka,ak	560
+这样爱	zhèi;zw,wz yàng;my,ym ài;vy,yv	350
+这样吧	zhèi;zw,wz yàng;my,ym ba;kb,bk	600
+这样办	zhèi;zw,wz yàng;my,ym bàn;lb,bl	310
+这样才	zhèi;zw,wz yàng;my,ym cái;hg,gh	670
+这样穿	zhèi;zw,wz yàng;my,ym chuān;xy,yx	490
+这样打	zhèi;zw,wz yàng;my,ym dǎ;ud,du	410
+这样哒	zhèi;zw,wz yàng;my,ym dá;kd,dk	320
+这样的	zhèi;zw,wz yàng;my,ym de;bu,ub	920
+这样滴	zhèi;zw,wz yàng;my,ym dī;ug,gu	460
+这样地	zhèi;zw,wz yàng;my,ym dì;ty,yt	390
+这样对	zhèi;zw,wz yàng;my,ym duì;yc,cy	590
+这样额	zhèi;zw,wz yàng;my,ym é;ky,yk	250
+这样干	zhèi;zw,wz yàng;my,ym gàn;hu,uh	410
+这样搞	zhèi;zw,wz yàng;my,ym gǎo;ug,gu	430
+这样怪	zhèi;zw,wz yàng;my,ym guài;xu,ux	230
+这样和	zhèi;zw,wz yàng;my,ym hé;hk,kh	450
+这样合	zhèi;zw,wz yàng;my,ym hé;rk,kr	210
+这样很	zhèi;zw,wz yàng;my,ym hěn;rg,gr	490
+这样会	zhèi;zw,wz yàng;my,ym huì;ry,yr	600
+这样叫	zhèi;zw,wz yàng;my,ym jiào;kj,jk	410
+这样就	zhèi;zw,wz yàng;my,ym jiù;jy,yj	680
+这样坑	zhèi;zw,wz yàng;my,ym kēng;tk,kt	270
+这样快	zhèi;zw,wz yàng;my,ym kuài;xy,yx	340
+这样啦	zhèi;zw,wz yàng;my,ym la;kl,lk	450
+这样来	zhèi;zw,wz yàng;my,ym lái;hm,mh	480
+这样类	zhèi;zw,wz yàng;my,ym lèi;md,dm	170
+这样聊	zhèi;zw,wz yàng;my,ym liáo;em,me	220
+这样吗	zhèi;zw,wz yàng;my,ym ma;km,mk	570
+这样嘛	zhèi;zw,wz yàng;my,ym ma;km,mk	420
+这样能	zhèi;zw,wz yàng;my,ym néng;sb,bs	530
+这样哦	zhèi;zw,wz yàng;my,ym ó;kw,wk	360
+这样噢	zhèi;zw,wz yàng;my,ym ō;ka,ak	170
+这样喔	zhèi;zw,wz yàng;my,ym ō;kw,wk	170
+这样怕	zhèi;zw,wz yàng;my,ym pà;xb,bx	220
+这样排	zhèi;zw,wz yàng;my,ym pái;uf,fu	260
+这样撒	zhèi;zw,wz yàng;my,ym sā;us,su	160
+这样三	zhèi;zw,wz yàng;my,ym sān;he,eh	260
+这样事	zhèi;zw,wz yàng;my,ym shì;hu,uh	300
+这样说	zhèi;zw,wz yàng;my,ym shuō;yd,dy	650
+这样算	zhèi;zw,wz yàng;my,ym suàn;vc,cv	490
+这样所	zhèi;zw,wz yàng;my,ym suǒ;hj,jh	300
+这样天	zhèi;zw,wz yàng;my,ym tiān;hd,dh	260
+这样填	zhèi;zw,wz yàng;my,ym tián;tv,vt	200
+这样玩	zhèi;zw,wz yàng;my,ym wán;wy,yw	480
+这样晚	zhèi;zw,wz yàng;my,ym wǎn;rm,mr	170
+这样问	zhèi;zw,wz yàng;my,ym wèn;mk,km	490
+这样我	zhèi;zw,wz yàng;my,ym wǒ;ug,gu	590
+这样想	zhèi;zw,wz yàng;my,ym xiǎng;xx	580
+这样写	zhèi;zw,wz yàng;my,ym xiě;gy,yg	530
+这样学	zhèi;zw,wz yàng;my,ym xué;dz,zd	380
+这样呀	zhèi;zw,wz yàng;my,ym ya;ky,yk	380
+这样也	zhèi;zw,wz yàng;my,ym yě;vu,uv	580
+这样耶	zhèi;zw,wz yàng;my,ym yé;ee	120
+这样有	zhèi;zw,wz yàng;my,ym yǒu;yy	500
+这样在	zhèi;zw,wz yàng;my,ym zài;yt,ty	580
+这样装	zhèi;zw,wz yàng;my,ym zhuāng;vy,yv	340
+这样子	zhèi;zw,wz yàng;my,ym zi;lh,hl	640
+这样紫	zhèi;zw,wz yàng;my,ym zǐ;cs,sc	170
+这样走	zhèi;zw,wz yàng;my,ym zǒu;tz,zt	420
+这样做	zhèi;zw,wz yàng;my,ym zuò;rg,gr	720
+这要看	zhèi;zw,wz yào;xn,nx kàn;um,mu	520
+这要求	zhèi;zw,wz yāo;xn,nx qiú;hu,uh	490
+这也不	zhèi;zw,wz yě;vu,uv bù;hx,xh	490
+这也成	zhèi;zw,wz yě;vu,uv chéng;wv,vw	350
+这也带	zhèi;zw,wz yě;vu,uv dài;sj,js,cj,jc	190
+这也得	zhèi;zw,wz yě;vu,uv de;rc,cr	320
+这也跟	zhèi;zw,wz yě;vu,uv gēn;zg,gz	380
+这也叫	zhèi;zw,wz yě;vu,uv jiào;kj,jk	470
+这也就	zhèi;zw,wz yě;vu,uv jiù;jy,yj	580
+这页面	zhèi;zw,wz yè;ib,bi miàn;ik,ki	210
+这也能	zhèi;zw,wz yě;vu,uv néng;sb,bs	460
+这也让	zhèi;zw,wz yě;vu,uv ràng;yu,uy	570
+这也是	zhèi;zw,wz yě;vu,uv shì;dz,zd	800
+这也算	zhèi;zw,wz yě;vu,uv suàn;vc,cv	530
+这也太	zhèi;zw,wz yě;vu,uv tài;dd	510
+这也忒	zhèi;zw,wz yě;vu,uv tè;yx,xy	300
+这也行	zhèi;zw,wz yě;vu,uv xíng;rd,dr	360
+这也许	zhèi;zw,wz yě;vu,uv xǔ;yw,wy	540
+这也要	zhèi;zw,wz yě;vu,uv yào;xn,nx	390
+这一把	zhèi;zw,wz yì;h bǎ;ub,bu	370
+这一拜	zhèi;zw,wz yí;h bài;uf,fu	200
+这一版	zhèi;zw,wz yì;h bǎn;pf,fp	500
+这一般	zhèi;zw,wz yì;h bān;vy,yv	420
+这一半	zhèi;zw,wz yí;h bàn;df,fd	340
+这一辈	zhèi;zw,wz yí;h bèi;fi,if	430
+这一杯	zhèi;zw,wz yì;h bēi;mb,bm	380
+这一本	zhèi;zw,wz yì;h běn;mh,hm	570
+这一笔	zhèi;zw,wz yì;h bǐ;vm,mv	410
+这一边	zhèi;zw,wz yì;h biān;zl,lz	470
+这一别	zhèi;zw,wz yì;h bié;ld,dl	330
+这一波	zhèi;zw,wz yì;h bō;up,pu	550
+这一步	zhèi;zw,wz yí;h bù;vp,pv	640
+这一部	zhèi;zw,wz yì;h bù;le,el	510
+这一层	zhèi;zw,wz yì;h céng;uy,yu	510
+这一茬	zhèi;zw,wz yì;h chá;cz,zc	300
+这一场	zhèi;zw,wz yì;h chǎng;tn,nt	540
+这一出	zhèi;zw,wz yì;h chū;iu,ui	410
+这一处	zhèi;zw,wz yí;h chù;wb,bw	390
+这一串	zhèi;zw,wz yí;h chuàn;lu,ul	390
+这一次	zhèi;zw,wz yí;h cì;uq,qu	700
+这一代	zhèi;zw,wz yí;h dài;ry,yr	600
+这一带	zhèi;zw,wz yí;h dài;sj,js,cj,jc	540
+这一刀	zhèi;zw,wz yì;h dāo;vp,pv	360
+这一点	zhèi;zw,wz yì;h diǎn;vh,hv	780
+这一定	zhèi;zw,wz yí;h dìng;bz,zb	490
+这一栋	zhèi;zw,wz yí;h dòng;md,dm	250
+这一动	zhèi;zw,wz yí;h dòng;yl,ly	220
+这一段	zhèi;zw,wz yí;h duàn;py,yp	630
+这一对	zhèi;zw,wz yí;h duì;yc,cy	510
+这一堆	zhèi;zw,wz yì;h duī;tv,vt	410
+这一发	zhèi;zw,wz yí;h fā;vp,pv	280
+这一番	zhèi;zw,wz yì;h fān;ct,tc	420
+这一方	zhèi;zw,wz yì;h fāng;dw,wd	420
+这一份	zhèi;zw,wz yí;h fèn;rf,fr	500
+这一分	zhèi;zw,wz yì;h fēn;bd,db	350
+这衣服	zhèi;zw,wz yī;wy,yw fú;yy	440
+这一搞	zhèi;zw,wz yì;h gǎo;ug,gu	180
+这一稿	zhèi;zw,wz yì;h gǎo;hg,gh	160
+这一个	zhèi;zw,wz yí;h gè;ru,ur	630
+这一挂	zhèi;zw,wz yí;h guà;ug,gu,ut,tu	220
+这一关	zhèi;zw,wz yì;h guān;dt,td	500
+这一跪	zhèi;zw,wz yí;h guì;zw,wz	290
+这一锅	zhèi;zw,wz yì;h guō;jn,nj	380
+这一行	zhèi;zw,wz yì;h háng;rd,dr	560
+这一号	zhèi;zw,wz yí;h hào;kv,vk	220
+这以后	zhèi;zw,wz yǐ;ur,ru hòu;ik,ki	440
+这一环	zhèi;zw,wz yì;h huán;wb,bw	360
+这一回	zhèi;zw,wz yì;h huí;kk	470
+这一季	zhèi;zw,wz yì;h jì;hz,zh	550
+这一集	zhèi;zw,wz yì;h jí;vm,mv	510
+这一级	zhèi;zw,wz yì;h jí;sj,js	400
+这一件	zhèi;zw,wz yí;h jiàn;rn,nr	420
+这一剑	zhèi;zw,wz yí;h jiàn;qd,dq	290
+这一届	zhèi;zw,wz yí;h jiè;uy,yu	510
+这一节	zhèi;zw,wz yì;h jié;ce,ec	430
+这一劫	zhèi;zw,wz yì;h jié;ql,lq	370
+这一截	zhèi;zw,wz yì;h jié;gv,vg	240
+这已经	zhèi;zw,wz yǐ;vh,hv jīng;sg,gs	600
+这一句	zhèi;zw,wz yí;h jù;bk,kb	540
+这一局	zhèi;zw,wz yì;h jú;uk,ku	430
+这一看	zhèi;zw,wz yí;h kàn;um,mu	410
+这一刻	zhèi;zw,wz yí;h kè;hd,dh	600
+这一课	zhèi;zw,wz yí;h kè;yg,gy	420
+这一颗	zhèi;zw,wz yì;h kē;gy,yg	350
+这一块	zhèi;zw,wz yí;h kuài;ty,yt	630
+这一款	zhèi;zw,wz yì;h kuǎn;uq,qu	580
+这一来	zhèi;zw,wz yì;h lái;hm,mh	350
+这一类	zhèi;zw,wz yí;h lèi;md,dm	620
+这一路	zhèi;zw,wz yí;h lù;zg,gz	540
+这一轮	zhèi;zw,wz yì;h lún;il,li	590
+这一面	zhèi;zw,wz yì;h miàn;ik,ki	460
+这一秒	zhèi;zw,wz yì;h miǎo;hu,uh	410
+这一幕	zhèi;zw,wz yí;h mù;mj,jm	610
+这一年	zhèi;zw,wz yì;h nián;ru,ur	660
+这一弄	zhèi;zw,wz yí;h nòng;wc,cw	170
+这一排	zhèi;zw,wz yì;h pái;uf,fu	380
+这一批	zhèi;zw,wz yì;h pī;ub,bu	490
+这一片	zhèi;zw,wz yí;h piàn;pu,up	520
+这一篇	zhèi;zw,wz yì;h piān;vb,bv	490
+这一票	zhèi;zw,wz yí;h piào;xu,ux	370
+这一瓶	zhèi;zw,wz yì;h píng;bw,wb	350
+这一期	zhèi;zw,wz yì;h qī;qy,yq	530
+这一切	zhèi;zw,wz yí;h qiè;qd,dq	690
+这一去	zhèi;zw,wz yí;h qù;ts,st	380
+这一曲	zhèi;zw,wz yì;h qǔ;kc,ck	320
+这一日	zhèi;zw,wz yí;h rì;kh,hk	380
+这一身	zhèi;zw,wz yì;h shēn;zp,pz	480
+这一生	zhèi;zw,wz yì;h shēng;pw,wp	580
+这已是	zhèi;zw,wz yǐ;vh,hv shì;dz,zd	500
+这一世	zhèi;zw,wz yí;h shì;nv,vn,cv,vc	450
+这一事	zhèi;zw,wz yí;h shì;hu,uh	290
+这一首	zhèi;zw,wz yì;h shǒu;dz,zd,dm,md	430
+这一手	zhèi;zw,wz yì;h shǒu;ph,hp	420
+这意思	zhèi;zw,wz yì;yx,xy sī;tx,xt	430
+这一台	zhèi;zw,wz yì;h tái;sk,ks	350
+这一趟	zhèi;zw,wz yí;h tàng;zu,uz	440
+这一套	zhèi;zw,wz yí;h tào;di,id	590
+这一天	zhèi;zw,wz yì;h tiān;hd,dh	670
+这一跳	zhèi;zw,wz yí;h tiào;zv,vz	300
+这一通	zhèi;zw,wz yí;h tòng;zy,yz	320
+这一头	zhèi;zw,wz yì;h tóu;dd	390
+这一碗	zhèi;zw,wz yì;h wǎn;uw,wu	420
+这一晚	zhèi;zw,wz yì;h wǎn;rm,mr	390
+这一网	zhèi;zw,wz yì;h wǎng;xy,yx,xi,ix	180
+这意味	zhèi;zw,wz yì;yx,xy wèi;kw,wk	440
+这一位	zhèi;zw,wz yí;h wèi;rl,lr	430
+这一吻	zhèi;zw,wz yì;h wěn;kw,wk	310
+这一窝	zhèi;zw,wz yì;h wō;xn,nx	220
+这一物	zhèi;zw,wz yí;h wù;nw,wn	260
+这一下	zhèi;zw,wz yí;h xià;hb,bh	450
+这一项	zhèi;zw,wz yí;h xiàng;gy,yg	570
+这一向	zhèi;zw,wz yí;h xiàng;xk,kx	240
+这一些	zhèi;zw,wz yì;h xiē;ce,ec	450
+这一夜	zhèi;zw,wz yí;h yè;ww	440
+这一页	zhèi;zw,wz yì;h yè;ib,bi	440
+这一战	zhèi;zw,wz yí;h zhàn;vg,gv	440
+这一站	zhèi;zw,wz yí;h zhàn;lv,vl	410
+这一张	zhèi;zw,wz yì;h zhāng;gi,ig	490
+这一章	zhèi;zw,wz yì;h zhāng;lz,zl	480
+这一仗	zhèi;zw,wz yí;h zhàng;rv,vr	430
+这一掌	zhèi;zw,wz yì;h zhǎng;xu,ux	270
+这一招	zhèi;zw,wz yì;h zhāo;uv,vu	540
+这一阵	zhèi;zw,wz yí;h zhèn;ei,ie	370
+这一帧	zhèi;zw,wz yí;h zhēn;jv,vj	240
+这一支	zhèi;zw,wz yì;h zhī;uy,yu	430
+这一只	zhèi;zw,wz yì;h zhī;kb,bk	400
+这一种	zhèi;zw,wz yì;h zhǒng;hv,vh	540
+这一周	zhèi;zw,wz yì;h zhōu;xk,kx	520
+这一株	zhèi;zw,wz yì;h zhū;mv,vm	220
+这一转	zhèi;zw,wz yí;h zhuǎn;iv,vi	300
+这一字	zhèi;zw,wz yì;h zì;bz,zb	250
+这一宗	zhèi;zw,wz yì;h zōng;bu,ub	220
+这一座	zhèi;zw,wz yí;h zuò;gz,zg	370
+这应该	zhèi;zw,wz yīng;gd,dg gāi;yh,hy	610
+这又不	zhèi;zw,wz yòu;vn,nv bù;hx,xh	350
+这有个	zhèi;zw,wz yǒu;yy gè;ru,ur	400
+这又没	zhèi;zw,wz yòu;vn,nv méi;uy,yu	170
+这有钱	zhèi;zw,wz yǒu;yy qián;jg,gj	190
+这有啥	zhèi;zw,wz yǒu;yy shá;ku,uk	430
+这又是	zhèi;zw,wz yòu;vn,nv shì;dz,zd	570
+这游戏	zhèi;zw,wz yóu;uz,zu xì;yg,gy	590
+这悠闲	zhèi;zw,wz yōu;rx,xr xián;mm	130
+这语气	zhèi;zw,wz yǔ;yw,wy qì;rv,vr	280
+这咋还	zhèi;zw,wz zǎ;kv,vk hái;zb,bz	210
+这在哪	zhèi;zw,wz zài;yt,ty nǎ;kn,nk	170
+这渣男	zhèi;zw,wz zhā;ui,iu nán;tl,lt	190
+这张车	zhèi;zw,wz zhāng;gi,ig chē;hv,vh	80
+这张床	zhèi;zw,wz zhāng;gi,ig chuáng;gm,mg	340
+这张单	zhèi;zw,wz zhāng;gi,ig dān;dz,zd	280
+这张的	zhèi;zw,wz zhāng;gi,ig de;bu,ub	410
+这张好	zhèi;zw,wz zhāng;gi,ig hǎo;nz,zn	260
+这张脸	zhèi;zw,wz zhāng;gi,ig liǎn;yq,qy	470
+这张牌	zhèi;zw,wz zhāng;gi,ig pái;pb,bp	460
+这张图	zhèi;zw,wz zhāng;gi,ig tú;kd,dk	650
+着这座	zhe;ym,my zhèi;zw,wz zuò;gz,zg	380
+这阵容	zhèi;zw,wz zhèn;ei,ie róng;bg,gb	360
+这真是	zhèi;zw,wz zhēn;uj,ju shì;dz,zd	590
+这阵子	zhèi;zw,wz zhèn;ei,ie zi;lh,hl	440
+这正如	zhèi;zw,wz zhèng;hv,vh rú;nk,kn	380
+这正是	zhèi;zw,wz zhèng;hv,vh shì;dz,zd	610
+这之间	zhèi;zw,wz zhī;dv,vd jiān;mr,rm	420
+这之类	zhèi;zw,wz zhī;dv,vd lèi;md,dm	180
+这只猫	zhèi;zw,wz zhǐ;kb,bk māo;qm,mq	490
+这只能	zhèi;zw,wz zhǐ;kb,bk néng;sb,bs	460
+这只鸟	zhèi;zw,wz zhǐ;kb,bk niǎo;wd,dw	370
+这只票	zhèi;zw,wz zhǐ;kb,bk piào;xu,ux	300
+这之前	zhèi;zw,wz zhī;dv,vd qián;dd	500
+这智商	zhèi;zw,wz zhì;vr,rv shāng;wk,kw	400
+这只是	zhèi;zw,wz zhǐ;kb,bk shì;dz,zd	700
+这只要	zhèi;zw,wz zhǐ;kb,bk yào;xn,nx	270
+这只鹰	zhèi;zw,wz zhǐ;kb,bk yīng;gn,ng	280
+这只猪	zhèi;zw,wz zhǐ;kb,bk zhū;qv,vq	300
+这种啊	zhèi;zw,wz zhǒng;hv,vh a;ka,ak	280
+这种爱	zhèi;zw,wz zhǒng;hv,vh ài;vy,yv	460
+这种表	zhèi;zw,wz zhǒng;hv,vh biǎo;fy,yf	290
+这种病	zhèi;zw,wz zhǒng;hv,vh bìng;bb	570
+这种车	zhèi;zw,wz zhǒng;hv,vh chē;hv,vh	460
+这种虫	zhèi;zw,wz zhǒng;hv,vh chóng;vd,dv	330
+这种船	zhèi;zw,wz zhǒng;hv,vh chuán;vk,kv	290
+这种词	zhèi;zw,wz zhǒng;hv,vh cí;ys,sy	150
+这种单	zhèi;zw,wz zhǒng;hv,vh dān;dz,zd	330
+这种的	zhèi;zw,wz zhǒng;hv,vh de;bu,ub	560
+这种地	zhèi;zw,wz zhòng;hv,vh dì;ty,yt	300
+这种店	zhèi;zw,wz zhǒng;hv,vh diàn;gv,vg	540
+这种点	zhèi;zw,wz zhǒng;hv,vh diǎn;vh,hv	260
+这种多	zhèi;zw,wz zhǒng;hv,vh duō;xx	350
+这种房	zhèi;zw,wz zhǒng;hv,vh fáng;hf,fh	270
+这种该	zhèi;zw,wz zhǒng;hv,vh gāi;yh,hy	230
+这种给	zhèi;zw,wz zhǒng;hv,vh gěi;sh,hs	310
+这种梗	zhèi;zw,wz zhǒng;hv,vh gěng;mg,gm	320
+这种话	zhèi;zw,wz zhǒng;hv,vh huà;yu,uy	570
+这种花	zhèi;zw,wz zhòng;hv,vh huā;ch,hc	420
+这中间	zhèi;zw,wz zhōng;ku,uk jiān;mr,rm	550
+这种讲	zhèi;zw,wz zhǒng;hv,vh jiǎng;yj,jy	250
+这种课	zhèi;zw,wz zhǒng;hv,vh kè;yg,gy	360
+这种啦	zhèi;zw,wz zhǒng;hv,vh la;kl,lk	220
+这种嘛	zhèi;zw,wz zhǒng;hv,vh ma;km,mk	280
+这种猫	zhèi;zw,wz zhǒng;hv,vh māo;qm,mq	310
+这种美	zhèi;zw,wz zhǒng;hv,vh měi;dd	410
+这种呢	zhèi;zw,wz zhǒng;hv,vh ne;kn,nk	300
+这种枪	zhèi;zw,wz zhǒng;hv,vh qiāng;mc,cm	300
+这种人	zhèi;zw,wz zhǒng;hv,vh rén;pn,np	660
+这种事	zhèi;zw,wz zhǒng;hv,vh shì;hu,uh	660
+这种鞋	zhèi;zw,wz zhǒng;hv,vh xié;gg,gt,tg	360
+这种药	zhèi;zw,wz zhǒng;hv,vh yào;cy,yc	470
+这周二	zhèi;zw,wz zhōu;xk,kx èr;hh	270
+这周还	zhèi;zw,wz zhōu;xk,kx hái;zb,bz	230
+这周六	zhèi;zw,wz zhōu;xk,kx liù;wb,bw	390
+这周末	zhèi;zw,wz zhōu;xk,kx mò;hm,mh	490
+这周内	zhèi;zw,wz zhōu;xk,kx nà;xr,rx	240
+这周日	zhèi;zw,wz zhōu;xk,kx rì;kh,hk	340
+这周三	zhèi;zw,wz zhōu;xk,kx sān;he,eh	290
+这周四	zhèi;zw,wz zhōu;xk,kx sì;ke,ek	280
+这周天	zhèi;zw,wz zhōu;xk,kx tiān;hd,dh	170
+这周五	zhèi;zw,wz zhōu;xk,kx wǔ;hw,wh	380
+这主播	zhèi;zw,wz zhǔ;dw,wd bō;uf,fu	190
+这主意	zhèi;zw,wz zhǔ;dw,wd yì;yx,xy	350
+这专业	zhèi;zw,wz zhuān;hh yè;uu	420
+这幢楼	zhèi;zw,wz zhuàng;jt,tj lóu;ml,lm	410
+这姿势	zhèi;zw,wz zī;cn,nc shì;vl,lv	390
+这滋味	zhèi;zw,wz zī;uz,zu wèi;kw,wk	340
+这最后	zhèi;zw,wz zuì;rq,qr hòu;ik,ki	470
+这最终	zhèi;zw,wz zuì;rq,qr zhōng;sd,ds	410
+这座城	zhèi;zw,wz zuò;gz,zg chéng;ti,it	460
+这座岛	zhèi;zw,wz zuò;gz,zg dǎo;nu,un	350
+这作者	zhèi;zw,wz zuò;rv,vr zhě;lr,rl	350
+真这样	zhēn;uj,ju zhèi;zw,wz yàng;my,ym	330
+整这些	zhěng;uv,vu zhèi;zw,wz xiē;ce,ec	310
+装这种	zhuāng;vy,yv zhèi;zw,wz zhǒng;hv,vh	260
+总这样	zǒng;dx,xd zhèi;zw,wz yàng;my,ym	380
+走这边	zǒu;tz,zt zhèi;zw,wz biān;zl,lz	260
+走这个	zǒu;tz,zt zhèi;zw,wz ge;ru,ur	400
+做这个	zuò;rg,gr zhèi;zw,wz ge;ru,ur	610
+做这事	zuò;rg,gr zhèi;zw,wz shì;hu,uh	380
+做这些	zuò;rg,gr zhèi;zw,wz xiē;ce,ec	540
+做这种	zuò;rg,gr zhèi;zw,wz zhǒng;hv,vh	520
+半熟	bàn;df,fd shóu;xh,hx	98
+保熟	bǎo;rd,dr shóu;xh,hx	481
+背熟	bèi;by,yb shóu;xh,hx	318
+变熟	biàn;yy shóu;xh,hx	937
+不熟	bù;hx,xh shóu;xh,hx	3674
+炒熟	chǎo;hu,uh shóu;xh,hx	158
+纯熟	chún;st,ts shóu;xh,hx	794
+大熟	dà;hr,rh shóu;xh,hx	384
+蛋熟	dàn;pi,ip,zi,iz shóu;xh,hx	1010
+读熟	dú;ym,my shóu;xh,hx	359
+炖熟	dùn;ht,th shóu;xh,hx	862
+耳熟	ěr;hu,uh shóu;xh,hx	754
+刚熟	gāng;gd,dg shóu;xh,hx	1948
+搞熟	gǎo;ug,gu shóu;xh,hx	333
+瓜熟	guā;pp shóu;xh,hx	51
+过熟	guò;zc,cz shóu;xh,hx	500
+果熟	guǒ;rm,mr shóu;xh,hx	470
+很熟	hěn;rg,gr shóu;xh,hx	2095
+混熟	hùn;uk,ku shóu;xh,hx	460
+记熟	jì;yj,jy,yy shóu;xh,hx	490
+即熟	jí;ge,eg shóu;xh,hx	460
+较熟	jiào;ij,ji shóu;xh,hx	1038
+烤熟	kǎo;hk,kh shóu;xh,hx	1040
+快熟	kuài;xy,yx shóu;xh,hx	9610
+烂熟	làn;hl,lh shóu;xh,hx	171
+老熟	lǎo;lb,bl shóu;xh,hx	4925
+脸熟	liǎn;yq,qy shóu;xh,hx	4563
+练熟	liàn;sd,ds shóu;xh,hx	4533
+蛮熟	mán;yi,iy shóu;xh,hx	526
+没熟	méi;uy,yu shóu;xh,hx	206
+面熟	miàn;ik,ki shóu;xh,hx	688
+摸熟	mō;um,mu shóu;xh,hx	821
+全熟	quán;rw,wr shóu;xh,hx	2020
+软熟	ruǎn;iq,qi shóu;xh,hx	380
+杀熟	shā;ym,my,im,mi shóu;xh,hx	12147
+烧熟	shāo;hy,yh shóu;xh,hx	255
+生熟	shēng;pw,wp shóu;xh,hx	120
+手熟	shǒu;ph,hp shóu;xh,hx	319
+熟啊	shóu;xh,hx a;ka,ak	460
+熟背	shóu;xh,hx bèi;by,yb	1581
+熟菜	shóu;xh,hx cài;cc	869
+熟茶	shóu;xh,hx chá;cm,mc	158
+熟词	shóu;xh,hx cí;ys,sy	641
+熟的	shóu;xh,hx de;bu,ub	2849
+熟得	shóu;xh,hx de;rc,cr	2819
+熟点	shóu;xh,hx diǎn;vh,hv	318
+熟读	shóu;xh,hx dú;ym,my	10272
+熟度	shóu;xh,hx dù;gy,yg	10242
+熟饭	shóu;xh,hx fàn;uf,fu	42
+熟果	shóu;xh,hx guǒ;rm,mr	673
+熟后	shóu;xh,hx hòu;ik,ki	1043
+熟记	shóu;xh,hx jì;yj,jy,yy	1743
+熟筋	shóu;xh,hx jīn;vl,lv	500
+熟客	shóu;xh,hx kè;bg,gb	239
+熟烂	shóu;xh,hx làn;hl,lh	146
+熟了	shóu;xh,hx le;vg,gv	5194
+熟练	shóu;xh,hx liàn;sd,ds	1173
+熟脸	shóu;xh,hx liǎn;yq,qy	1203
+熟路	shóu;xh,hx lù;zg,gz	1177
+熟络	shóu;xh,hx luò;sg,gs	205
+熟普	shóu;xh,hx pǔ;dr,rd	822
+熟人	shóu;xh,hx rén;pn,np	792
+熟肉	shóu;xh,hx ròu;nr,rn	2287
+熟食	shóu;xh,hx shí;rl,lr	3615
+熟时	shóu;xh,hx shí;rc,cr	3555
+熟手	shóu;xh,hx shǒu;ph,hp	349
+熟水	shóu;xh,hx shuǐ;gv,vg	2510
+熟透	shóu;xh,hx tòu;zx,xz	8313
+熟悉	shóu;xh,hx xī;cx,xc	268
+熟虾	shóu;xh,hx xiā;ix,xi	1696
+熟用	shóu;xh,hx yòng;yu,uy	853
+熟油	shóu;xh,hx yóu;uy,yu	189
+睡熟	shuì;mi,im shóu;xh,hx	2974
+太熟	tài;dd shóu;xh,hx	2861
+挺熟	tǐng;ut,tu shóu;xh,hx	776
+玩熟	wán;wy,yw shóu;xh,hx	159
+未熟	wèi;hm,mh shóu;xh,hx	318
+我熟	wǒ;ug,gu shóu;xh,hx	399
+娴熟	xián;nx,xn shóu;xh,hx	340
+相熟	xiāng;mm shóu;xh,hx	707
+眼熟	yǎn;mg,gm shóu;xh,hx	751
+一熟	yì;h shóu;xh,hx	478
+用熟	yòng;yu,uy shóu;xh,hx	12213
+再熟	zài;hr,rh shóu;xh,hx	2104
+炸熟	zhà;hv,vh shóu;xh,hx	208
+蒸熟	zhēng;ch,hc shóu;xh,hx	4262
+至熟	zhì;ht,th shóu;xh,hx	1699
+煮熟	zhǔ;vh,hv shóu;xh,hx	1960
+最熟	zuì;rq,qr shóu;xh,hx	2080
+难煮熟	nán;yv,vy zhǔ;vh,hv shóu;xh,hx	272
+八成熟	bā;pn,np chéng;wv,vw shóu;xh,hx	230
+八分熟	bā;pn,np fēn;bd,db shóu;xh,hx	565
+把蒸熟	bǎ;ub,bu zhēng;ch,hc shóu;xh,hx	100
+把煮熟	bǎ;ub,bu zhǔ;vh,hv shóu;xh,hx	140
+半生熟	bàn;df,fd shēng;pw,wp shóu;xh,hx	170
+半熟蛋	bàn;df,fd shóu;xh,hx dàn;pi,ip,zi,iz	180
+半熟的	bàn;df,fd shóu;xh,hx de;bu,ub	210
+半熟练	bàn;df,fd shóu;xh,hx liàn;sd,ds	120
+半熟人	bàn;df,fd shóu;xh,hx rén;pn,np	1395
+半熟时	bàn;df,fd shóu;xh,hx shí;rc,cr	50
+被烤熟	bèi;yp,py kǎo;hk,kh shóu;xh,hx	140
+背熟了	bèi;by,yb shóu;xh,hx le;vg,gv	655
+被煮熟	bèi;yp,py zhǔ;vh,hv shóu;xh,hx	120
+比较熟	bǐ;bb jiào;ij,ji shóu;xh,hx	938
+并不熟	bìng;dk,kd bù;hx,xh shóu;xh,hx	160
+不熟啊	bù;hx,xh shóu;xh,hx a;ka,ak	130
+不熟吧	bù;hx,xh shóu;xh,hx ba;kb,bk	272
+不熟练	bù;hx,xh shóu;xh,hx liàn;sd,ds	822
+不熟悉	bù;hx,xh shóu;xh,hx xī;cx,xc	320
+不太熟	bú;hx,xh tài;dd shóu;xh,hx	4
+不娴熟	bù;hx,xh xián;nx,xn shóu;xh,hx	462
+不眼熟	bù;hx,xh yǎn;mg,gm shóu;xh,hx	20
+菜熟了	cài;cc shóu;xh,hx le;vg,gv	588
+炒不熟	chǎo;hu,uh bù;hx,xh shóu;xh,hx	130
+炒熟后	chǎo;hu,uh shóu;xh,hx hòu;ik,ki	220
+炒熟了	chǎo;hu,uh shóu;xh,hx le;vg,gv	160
+吃熟食	chī;kq,qk shóu;xh,hx shí;rl,lr	170
+从熟悉	cóng;rr shóu;xh,hx xī;cx,xc	30
+大家熟	dà;hr,rh jiā;bu,ub shóu;xh,hx	90
+的熟了	de;bu,ub shóu;xh,hx le;vg,gv	177
+等熟了	děng;vs,sv shóu;xh,hx le;vg,gv	277
+地不熟	dì;ty,yt bù;hx,xh shóu;xh,hx	480
+东京熟	dōng;yx,xy jīng;wx,xw shóu;xh,hx	50
+都不熟	dōu;ve,ev bù;hx,xh shóu;xh,hx	240
+都熟了	dōu;ve,ev shóu;xh,hx le;vg,gv	117
+都熟悉	dōu;ve,ev shóu;xh,hx xī;cx,xc	210
+多熟了	duō;xx shóu;xh,hx le;vg,gv	794
+多熟悉	duō;xx shóu;xh,hx xī;cx,xc	170
+二回熟	èr;hh huí;kk shóu;xh,hx	160
+耳熟啊	ěr;hu,uh shóu;xh,hx a;ka,ak	140
+耳熟吧	ěr;hu,uh shóu;xh,hx ba;kb,bk	304
+耳熟了	ěr;hu,uh shóu;xh,hx le;vg,gv	140
+非常熟	fēi;uh,hu cháng;xd,dx shóu;xh,hx	637
+分熟吧	fēn;bd,db shóu;xh,hx ba;kb,bk	356
+分熟了	fēn;bd,db shóu;xh,hx le;vg,gv	2874
+干熟么	gàn;hu,uh shóu;xh,hx me;ps,sp	80
+搞熟了	gǎo;ug,gu shóu;xh,hx le;vg,gv	804
+更熟练	gèng;hi,ih shóu;xh,hx liàn;sd,ds	170
+更熟悉	gèng;hi,ih shóu;xh,hx xī;cx,xc	220
+过熟的	guò;zc,cz shóu;xh,hx de;bu,ub	140
+过熟了	guò;zc,cz shóu;xh,hx le;vg,gv	170
+还不熟	hái;zb,bz bù;hx,xh shóu;xh,hx	161
+还算熟	hái;zb,bz suàn;vc,cv shóu;xh,hx	100
+好耳熟	hǎo;nz,zn ěr;hu,uh shóu;xh,hx	120
+好面熟	hǎo;nz,zn miàn;ik,ki shóu;xh,hx	140
+好熟悉	hǎo;nz,zn shóu;xh,hx xī;cx,xc	190
+好眼熟	hǎo;nz,zn yǎn;mg,gm shóu;xh,hx	190
+很纯熟	hěn;rg,gr chún;st,ts shóu;xh,hx	230
+很耳熟	hěn;rg,gr ěr;hu,uh shóu;xh,hx	190
+很面熟	hěn;rg,gr miàn;ik,ki shóu;xh,hx	150
+很熟啊	hěn;rg,gr shóu;xh,hx a;ka,ak	140
+很熟吧	hěn;rg,gr shóu;xh,hx ba;kb,bk	130
+很熟但	hěn;rg,gr shóu;xh,hx dàn;rd,dr	300
+很熟很	hěn;rg,gr shóu;xh,hx hěn;rg,gr	350
+很熟了	hěn;rg,gr shóu;xh,hx le;vg,gv	240
+很熟练	hěn;rg,gr shóu;xh,hx liàn;sd,ds	416
+很熟络	hěn;rg,gr shóu;xh,hx luò;sg,gs	300
+很熟悉	hěn;rg,gr shóu;xh,hx xī;cx,xc	290
+很娴熟	hěn;rg,gr xián;nx,xn shóu;xh,hx	754
+很眼熟	hěn;rg,gr yǎn;mg,gm shóu;xh,hx	80
+会熟练	huì;ry,yr shóu;xh,hx liàn;sd,ds	750
+混脸熟	hùn;uk,ku liǎn;yq,qy shóu;xh,hx	170
+混熟吧	hùn;uk,ku shóu;xh,hx ba;kb,bk	180
+混熟了	hùn;uk,ku shóu;xh,hx le;vg,gv	170
+混眼熟	hùn;uk,ku yǎn;mg,gm shóu;xh,hx	100
+几成熟	jǐ;pv,vp chéng;wv,vw shóu;xh,hx	190
+几分熟	jǐ;pv,vp fēn;bd,db shóu;xh,hx	260
+记熟了	jì;yj,jy,yy shóu;xh,hx le;vg,gv	570
+将熟时	jiāng;jc,cj shóu;xh,hx shí;rc,cr	421
+将蒸熟	jiāng;jc,cj zhēng;ch,hc shóu;xh,hx	516
+将煮熟	jiāng;jc,cj zhǔ;vh,hv shóu;xh,hx	376
+九成熟	jiǔ;pv,vp chéng;wv,vw shóu;xh,hx	170
+九分熟	jiǔ;pv,vp fēn;bd,db shóu;xh,hx	1078
+就熟了	jiù;jy,yj shóu;xh,hx le;vg,gv	621
+就熟时	jiù;jy,yj shóu;xh,hx shí;rc,cr	310
+就熟悉	jiù;jy,yj shóu;xh,hx xī;cx,xc	150
+看熟了	kàn;um,mu shóu;xh,hx le;vg,gv	367
+烤熟后	kǎo;hk,kh shóu;xh,hx hòu;ik,ki	200
+烤熟了	kǎo;hk,kh shóu;xh,hx le;vg,gv	160
+可熟了	kě;dk,kd shóu;xh,hx le;vg,gv	90
+可熟悉	kě;dk,kd shóu;xh,hx xī;cx,xc	130
+快熟了	kuài;xy,yx shóu;xh,hx le;vg,gv	493
+快熟面	kuài;xy,yx shóu;xh,hx miàn;ik,ki	100
+快熟时	kuài;xy,yx shóu;xh,hx shí;rc,cr	650
+来熟了	lái;hm,mh shóu;xh,hx le;vg,gv	458
+烂熟时	làn;hl,lh shóu;xh,hx shí;rc,cr	480
+老熟客	lǎo;lb,bl shóu;xh,hx kè;bg,gb	140
+老熟人	lǎo;lb,bl shóu;xh,hx rén;pn,np	210
+脸熟吧	liǎn;yq,qy shóu;xh,hx ba;kb,bk	462
+脸熟了	liǎn;yq,qy shóu;xh,hx le;vg,gv	420
+练熟了	liàn;sd,ds shóu;xh,hx le;vg,gv	390
+两次熟	liǎng;xc,cx cì;uq,qu shóu;xh,hx	50
+六分熟	liù;wb,bw fēn;bd,db shóu;xh,hx	160
+路不熟	lù;zg,gz bù;hx,xh shóu;xh,hx	160
+卖熟食	mài;um,mu shóu;xh,hx shí;rl,lr	95
+没炒熟	méi;uy,yu chǎo;hu,uh shóu;xh,hx	90
+没烤熟	méi;uy,yu kǎo;hk,kh shóu;xh,hx	440
+没烧熟	méi;uy,yu shāo;hy,yh shóu;xh,hx	70
+没熟吧	méi;uy,yu shóu;xh,hx ba;kb,bk	80
+没熟就	méi;uy,yu shóu;xh,hx jiù;jy,yj	50
+没熟人	méi;uy,yu shóu;xh,hx rén;pn,np	500
+没熟似	méi;uy,yu shóu;xh,hx sì;ry,yr	230
+没熟透	méi;uy,yu shóu;xh,hx tòu;zx,xz	60
+没有熟	méi;uy,yu yǒu;yy shóu;xh,hx	108
+没蒸熟	méi;uy,yu zhēng;ch,hc shóu;xh,hx	120
+没煮熟	méi;uy,yu zhǔ;vh,hv shóu;xh,hx	110
+面熟吧	miàn;ik,ki shóu;xh,hx ba;kb,bk	190
+摸熟了	mō;um,mu shóu;xh,hx le;vg,gv	689
+能熟练	néng;sb,bs shóu;xh,hx liàn;sd,ds	240
+你不熟	nǐ;re,er bù;hx,xh shóu;xh,hx	477
+你很熟	nǐ;re,er hěn;rg,gr shóu;xh,hx	488
+你熟练	nǐ;re,er shóu;xh,hx liàn;sd,ds	370
+你熟人	nǐ;re,er shóu;xh,hx rén;pn,np	100
+你熟悉	nǐ;re,er shóu;xh,hx xī;cx,xc	200
+你眼熟	nǐ;re,er yǎn;mg,gm shóu;xh,hx	180
+你最熟	nǐ;re,er zuì;rq,qr shóu;xh,hx	466
+您熟悉	nín;nx,xn shóu;xh,hx xī;cx,xc	170
+弄熟了	nòng;wc,cw shóu;xh,hx le;vg,gv	170
+七成熟	qī;hg,gh chéng;wv,vw shóu;xh,hx	150
+七分熟	qī;hg,gh fēn;bd,db shóu;xh,hx	50
+情况熟	qíng;xq,qx kuàng;ux,xu shóu;xh,hx	90
+去熟悉	qù;ts,st shóu;xh,hx xī;cx,xc	180
+全熟吧	quán;rw,wr shóu;xh,hx ba;kb,bk	180
+全熟了	quán;rw,wr shóu;xh,hx le;vg,gv	552
+人不熟	rén;pn,np bù;hx,xh shóu;xh,hx	100
+人熟人	rén;pn,np shóu;xh,hx rén;pn,np	40
+容易熟	róng;bg,gb yì;rw,wr shóu;xh,hx	547
+三分熟	sān;he,eh fēn;bd,db shóu;xh,hx	628
+烧熟了	shāo;hy,yh shóu;xh,hx le;vg,gv	502
+生变熟	shēng;pw,wp biàn;yy shóu;xh,hx	90
+生吃熟	shēng;pw,wp chī;kq,qk shóu;xh,hx	160
+十成熟	shí;hu,uh chéng;wv,vw shóu;xh,hx	130
+十分熟	shí;hu,uh fēn;bd,db shóu;xh,hx	130
+是熟么	shì;dz,zd shóu;xh,hx me;ps,sp	100
+熟不熟	shóu;xh,hx bù;hx,xh shóu;xh,hx	224
+熟菜油	shóu;xh,hx cài;cc yóu;uy,yu	150
+熟吃好	shóu;xh,hx chī;kq,qk hǎo;nz,zn	130
+熟蛋黄	shóu;xh,hx dàn;pi,ip,zi,iz huáng;cb,bc	150
+熟当时	shóu;xh,hx dāng;xz,zx shí;rc,cr	629
+熟的吧	shóu;xh,hx de;bu,ub ba;kb,bk	283
+熟得快	shóu;xh,hx de;rc,cr kuài;xy,yx	14
+熟的了	shóu;xh,hx de;bu,ub le;vg,gv	356
+熟读了	shóu;xh,hx dú;ym,my le;vg,gv	448
+熟归熟	shóu;xh,hx guī;uz,zu shóu;xh,hx	110
+熟过头	shóu;xh,hx guò;zc,cz tóu;dd	150
+熟花生	shóu;xh,hx huā;ch,hc shēng;pw,wp	295
+熟火腿	shóu;xh,hx huǒ;br,rb tuǐ;yt,ty	170
+熟鸡蛋	shóu;xh,hx jī;yn,ny dàn;pi,ip,zi,iz	484
+熟客吧	shóu;xh,hx kè;bg,gb ba;kb,bk	218
+熟烂时	shóu;xh,hx làn;hl,lh shí;rc,cr	70
+熟了吧	shóu;xh,hx le;vg,gv ba;kb,bk	94
+熟了后	shóu;xh,hx le;vg,gv hòu;ik,ki	170
+熟了吗	shóu;xh,hx le;vg,gv ma;km,mk	42
+熟了么	shóu;xh,hx le;vg,gv me;ps,sp	80
+熟了没	shóu;xh,hx le;vg,gv méi;uy,yu	11
+熟梨糕	shóu;xh,hx lí;lm,ml gāo;mg,gm	120
+熟练啊	shóu;xh,hx liàn;sd,ds a;ka,ak	140
+熟练吧	shóu;xh,hx liàn;sd,ds ba;kb,bk	277
+熟练地	shóu;xh,hx liàn;sd,ds de;ty,yt	1593
+熟练的	shóu;xh,hx liàn;sd,ds de;bu,ub	1563
+熟练度	shóu;xh,hx liàn;sd,ds dù;gy,yg	260
+熟练工	shóu;xh,hx liàn;sd,ds gōng;hu,uh	210
+熟练后	shóu;xh,hx liàn;sd,ds hòu;ik,ki	210
+熟练活	shóu;xh,hx liàn;sd,ds huó;uu	10
+熟练了	shóu;xh,hx liàn;sd,ds le;vg,gv	1010
+熟练那	shóu;xh,hx liàn;sd,ds nà;de,ed	60
+熟练时	shóu;xh,hx liàn;sd,ds shí;rc,cr	444
+熟练性	shóu;xh,hx liàn;sd,ds xìng;xu,ux	315
+熟练于	shóu;xh,hx liàn;sd,ds yú;eg,ge	606
+熟练者	shóu;xh,hx liàn;sd,ds zhě;lr,rl	140
+熟络了	shóu;xh,hx luò;sg,gs le;vg,gv	488
+熟没熟	shóu;xh,hx méi;uy,yu shóu;xh,hx	29
+熟米饭	shóu;xh,hx mǐ;dm,md fàn;uf,fu	180
+熟面孔	shóu;xh,hx miàn;ik,ki kǒng;zg,gz	200
+熟牛排	shóu;xh,hx niú;pg,gp pái;uf,fu	160
+熟牛肉	shóu;xh,hx niú;pg,gp ròu;nr,rn	858
+熟螃蟹	shóu;xh,hx páng;ip,pi xiè;ji,ij	100
+熟朋友	shóu;xh,hx péng;yy yǒu;yy	110
+熟苹果	shóu;xh,hx píng;cp,pc guǒ;rm,mr	430
+熟起来	shóu;xh,hx qǐ;zj,jz,zy,yz lái;hm,mh	1672
+熟人啊	shóu;xh,hx rén;pn,np a;ka,ak	130
+熟人吧	shóu;xh,hx rén;pn,np ba;kb,bk	264
+熟人带	shóu;xh,hx rén;pn,np dài;sj,js,cj,jc	150
+熟人多	shóu;xh,hx rén;pn,np duō;xx	140
+熟人间	shóu;xh,hx rén;pn,np jiān;mr,rm	552
+熟人了	shóu;xh,hx rén;pn,np le;vg,gv	472
+熟人们	shóu;xh,hx rén;pn,np men;rm,mr	660
+熟人圈	shóu;xh,hx rén;pn,np quān;kj,jk	160
+树上熟	shù;md,dm shàng;uh,hu shóu;xh,hx	80
+熟食吧	shóu;xh,hx shí;rl,lr ba;kb,bk	20
+熟食店	shóu;xh,hx shí;rl,lr diàn;gv,vg	67
+熟食柜	shóu;xh,hx shí;rl,lr guì;mj,jm	80
+熟食类	shóu;xh,hx shí;rl,lr lèi;md,dm	416
+熟食品	shóu;xh,hx shí;rl,lr pǐn;kk	574
+熟食区	shóu;xh,hx shí;rl,lr qū;yy,yi,iy	180
+熟熟的	shóu;xh,hx shóu;xh,hx de;bu,ub	485
+熟透后	shóu;xh,hx tòu;zx,xz hòu;ik,ki	190
+熟透了	shóu;xh,hx tòu;zx,xz le;vg,gv	210
+熟透时	shóu;xh,hx tòu;zx,xz shí;rc,cr	250
+熟悉啊	shóu;xh,hx xī;cx,xc a;ka,ak	180
+熟悉吧	shóu;xh,hx xī;cx,xc ba;kb,bk	120
+熟悉不	shóu;xh,hx xī;cx,xc bù;hx,xh	170
+熟悉的	shóu;xh,hx xī;cx,xc de;bu,ub	583
+熟悉度	shóu;xh,hx xī;cx,xc dù;gy,yg	210
+熟悉感	shóu;xh,hx xī;cx,xc gǎn;xx	210
+熟悉很	shóu;xh,hx xī;cx,xc hěn;rg,gr	80
+熟悉后	shóu;xh,hx xī;cx,xc hòu;ik,ki	200
+熟悉了	shóu;xh,hx xī;cx,xc le;vg,gv	340
+熟悉吗	shóu;xh,hx xī;cx,xc ma;km,mk	180
+熟悉你	shóu;xh,hx xī;cx,xc nǐ;re,er	170
+熟悉人	shóu;xh,hx xī;cx,xc rén;pn,np	120
+熟悉时	shóu;xh,hx xī;cx,xc shí;rc,cr	120
+熟悉他	shóu;xh,hx xī;cx,xc tā;ry,yr	170
+熟悉下	shóu;xh,hx xī;cx,xc xià;hb,bh	180
+熟一个	shóu;xh,hx yí;h gè;ru,ur	240
+熟一些	shóu;xh,hx yì;h xiē;ce,ec	560
+熟玉米	shóu;xh,hx yù;wd,dw mǐ;dm,md	552
+熟芝麻	shóu;xh,hx zhī;cv,vc má;gl,lg	210
+熟猪油	shóu;xh,hx zhū;qv,vq yóu;uy,yu	210
+睡不熟	shuì;mi,im bù;hx,xh shóu;xh,hx	100
+睡熟了	shuì;mi,im shóu;xh,hx le;vg,gv	336
+四书熟	sì;ke,ek shū;vv shóu;xh,hx	20
+所熟悉	suǒ;hj,jh shóu;xh,hx xī;cx,xc	220
+他不熟	tā;ry,yr bù;hx,xh shóu;xh,hx	20
+他很熟	tā;ry,yr hěn;rg,gr shóu;xh,hx	434
+他混熟	tā;ry,yr hùn;uk,ku shóu;xh,hx	80
+他熟读	tā;ry,yr shóu;xh,hx dú;ym,my	570
+他熟练	tā;ry,yr shóu;xh,hx liàn;sd,ds	542
+他熟络	tā;ry,yr shóu;xh,hx luò;sg,gs	90
+他熟悉	tā;ry,yr shóu;xh,hx xī;cx,xc	120
+他睡熟	tā;ry,yr shuì;mi,im shóu;xh,hx	250
+他太熟	tā;ry,yr tài;dd shóu;xh,hx	321
+他娴熟	tā;ry,yr xián;nx,xn shóu;xh,hx	120
+他相熟	tā;ry,yr xiāng;mm shóu;xh,hx	321
+他眼熟	tā;ry,yr yǎn;mg,gm shóu;xh,hx	120
+太熟了	tài;dd shóu;xh,hx le;vg,gv	416
+太熟练	tài;dd shóu;xh,hx liàn;sd,ds	150
+太熟悉	tài;dd shóu;xh,hx xī;cx,xc	250
+烫熟后	tàng;th,ht shóu;xh,hx hòu;ik,ki	170
+烫熟了	tàng;th,ht shóu;xh,hx le;vg,gv	524
+特眼熟	tè;ns,sn yǎn;mg,gm shóu;xh,hx	80
+托熟人	tuō;uq,qu shóu;xh,hx rén;pn,np	160
+玩熟了	wán;wy,yw shóu;xh,hx le;vg,gv	180
+喂不熟	wèi;kw,wk bù;hx,xh shóu;xh,hx	120
+未熟的	wèi;hm,mh shóu;xh,hx de;bu,ub	1478
+未熟透	wèi;hm,mh shóu;xh,hx tòu;zx,xz	170
+未煮熟	wèi;hm,mh zhǔ;vh,hv shóu;xh,hx	210
+我不熟	wǒ;ug,gu bù;hx,xh shóu;xh,hx	511
+我都熟	wǒ;ug,gu dōu;ve,ev shóu;xh,hx	642
+我很熟	wǒ;ug,gu hěn;rg,gr shóu;xh,hx	786
+我们熟	wǒ;ug,gu men;rm,mr shóu;xh,hx	478
+我熟得	wǒ;ug,gu shóu;xh,hx de;rc,cr	80
+我熟的	wǒ;ug,gu shóu;xh,hx de;bu,ub	70
+我熟练	wǒ;ug,gu shóu;xh,hx liàn;sd,ds	462
+我熟悉	wǒ;ug,gu shóu;xh,hx xī;cx,xc	349
+我睡熟	wǒ;ug,gu shuì;mi,im shóu;xh,hx	90
+我相熟	wǒ;ug,gu xiāng;mm shóu;xh,hx	848
+我眼熟	wǒ;ug,gu yǎn;mg,gm shóu;xh,hx	110
+五成熟	wǔ;hw,wh chéng;wv,vw shóu;xh,hx	200
+五分熟	wǔ;hw,wh fēn;bd,db shóu;xh,hx	220
+娴熟地	xián;nx,xn shóu;xh,hx dì;ty,yt	200
+娴熟了	xián;nx,xn shóu;xh,hx le;vg,gv	560
+先熟悉	xiān;ne,en shóu;xh,hx xī;cx,xc	200
+相熟了	xiāng;mm shóu;xh,hx le;vg,gv	1200
+眼熟啊	yǎn;mg,gm shóu;xh,hx a;ka,ak	140
+眼熟吧	yǎn;mg,gm shóu;xh,hx ba;kb,bk	170
+眼熟了	yǎn;mg,gm shóu;xh,hx le;vg,gv	76
+眼熟吗	yǎn;mg,gm shóu;xh,hx ma;km,mk	170
+养不熟	yǎng;du,ud bù;hx,xh shóu;xh,hx	140
+也不熟	yě;vu,uv bù;hx,xh shóu;xh,hx	830
+也熟了	yě;vu,uv shóu;xh,hx le;vg,gv	606
+也熟悉	yě;vu,uv shóu;xh,hx xī;cx,xc	470
+烫熟	tàng;th,ht shóu;xh,hx	990
+一锅熟	yì;h guō;jn,nj shóu;xh,hx	100
+用熟了	yòng;yu,uy shóu;xh,hx le;vg,gv	180
+又不熟	yòu;vn,nv bù;hx,xh shóu;xh,hx	160
+有熟人	yǒu;yy shóu;xh,hx rén;pn,np	286
+园梅熟	yuán;ky,yk méi;mm shóu;xh,hx	10
+再熟了	zài;hr,rh shóu;xh,hx le;vg,gv	480
+再熟悉	zài;hr,rh shóu;xh,hx xī;cx,xc	250
+这么熟	zhè;zw,wz me;ps,sp shóu;xh,hx	812
+真不熟	zhēn;uj,ju bù;hx,xh shóu;xh,hx	90
+蒸不熟	zhēng;ch,hc bù;hx,xh shóu;xh,hx	120
+蒸熟的	zhēng;ch,hc shóu;xh,hx de;bu,ub	240
+蒸熟后	zhēng;ch,hc shóu;xh,hx hòu;ik,ki	230
+蒸熟了	zhēng;ch,hc shóu;xh,hx le;vg,gv	583
+煮不熟	zhǔ;vh,hv bù;hx,xh shóu;xh,hx	210
+煮熟后	zhǔ;vh,hv shóu;xh,hx hòu;ik,ki	290
+煮熟了	zhǔ;vh,hv shóu;xh,hx le;vg,gv	475
+煮熟时	zhǔ;vh,hv shóu;xh,hx shí;rc,cr	340
+自来熟	zì;pm,mp lái;hm,mh shóu;xh,hx	210
+自然熟	zì;pm,mp rán;xh,hx shóu;xh,hx	416
+最熟的	zuì;rq,qr shóu;xh,hx de;bu,ub	160
+最熟悉	zuì;rq,qr shóu;xh,hx xī;cx,xc	230
+做熟了	zuò;rg,gr shóu;xh,hx le;vg,gv	100
+爱谁	ài;vy,yv shéi;yv,vy	420
+把谁	bǎ;ub,bu shéi;yv,vy	380
+帮谁	bāng;bj,jb shéi;yv,vy	340
+被谁	bèi;yp,py shéi;yv,vy	500
+比谁	bǐ;bb shéi;yv,vy	560
+吃谁	chī;kq,qk shéi;yv,vy	300
+打谁	dǎ;ud,du shéi;yv,vy	410
+带谁	dài;sj,js,cj,jc shéi;yv,vy	300
+到谁	dào;vd,dv shéi;yv,vy	370
+等谁	děng;vs,sv shéi;yv,vy	330
+对谁	duì;yc,cy shéi;yv,vy	490
+放谁	fàng;fw,wf shéi;yv,vy	280
+服谁	fú;yy shéi;yv,vy	350
+该谁	gāi;yh,hy shéi;yv,vy	360
+给谁	gěi;sh,hs shéi;yv,vy	560
+跟谁	gēn;zg,gz shéi;yv,vy	570
+怪谁	guài;xu,ux shéi;yv,vy	440
+归谁	guī;uz,zu shéi;yv,vy	440
+和谁	hé;hk,kh shéi;yv,vy	570
+恨谁	hèn;xg,gx shéi;yv,vy	310
+换谁	huàn;ud,du shéi;yv,vy	420
+见谁	jiàn;xe,ex shéi;yv,vy	410
+叫谁	jiào;kj,jk shéi;yv,vy	330
+看谁	kàn;um,mu shéi;yv,vy	570
+靠谁	kào;gf,fg shéi;yv,vy	370
+可谁	kě;dk,kd shéi;yv,vy	410
+坑谁	kēng;tk,kt shéi;yv,vy	310
+赖谁	lài;uf,fu shéi;yv,vy	250
+骂谁	mà;km,mk shéi;yv,vy	350
+没谁	méi;uy,yu shéi;yv,vy	410
+蒙谁	méng;cu,uc shéi;yv,vy	200
+那谁	nà;de,ed shéi;yv,vy	490
+怕谁	pà;xb,bx shéi;yv,vy	310
+陪谁	péi;ek,ke shéi;yv,vy	260
+娶谁	qǔ;qn,nq shéi;yv,vy	280
+让谁	ràng;yu,uy shéi;yv,vy	450
+惹谁	rě;rx,xr shéi;yv,vy	310
+任谁	rèn;rr shéi;yv,vy	420
+是谁	shì;dz,zd shéi;yv,vy	760
+谁啊	shéi;yv,vy a;ka,ak	510
+谁把	shéi;yv,vy bǎ;ub,bu	470
+谁不	shéi;yv,vy bù;hx,xh	540
+谁曾	shéi;yv,vy céng;dr,rd	340
+谁吃	shéi;yv,vy chī;kq,qk	390
+谁出	shéi;yv,vy chū;iu,ui	380
+谁错	shéi;yv,vy cuò;jx,xj	290
+谁带	shéi;yv,vy dài;sj,js,cj,jc	340
+谁当	shéi;yv,vy dāng;xz,zx	420
+谁的	shéi;yv,vy de;bu,ub	680
+谁等	shéi;yv,vy děng;vs,sv	240
+谁定	shéi;yv,vy dìng;bz,zb	240
+谁懂	shéi;yv,vy dǒng;xd,dx	400
+谁都	shéi;yv,vy dōu;ve,ev	690
+谁对	shéi;yv,vy duì;yc,cy	470
+谁负	shéi;yv,vy fù;db,bd	300
+谁改	shéi;yv,vy gǎi;jw,wj,yw,wy	210
+谁敢	shéi;yv,vy gǎn;ew,we	570
+谁干	shéi;yv,vy gàn;hu,uh	350
+谁高	shéi;yv,vy gāo;wk,kw	400
+谁给	shéi;yv,vy gěi;sh,hs	530
+谁跟	shéi;yv,vy gēn;zg,gz	360
+谁管	shéi;yv,vy guǎn;vg,gv	420
+谁还	shéi;yv,vy hái;zb,bz	560
+谁喊	shéi;yv,vy hǎn;kx,xk	280
+谁好	shéi;yv,vy hǎo;nz,zn	460
+谁坏	shéi;yv,vy huài;tb,bt	380
+谁会	shéi;yv,vy huì;ry,yr	630
+谁家	shéi;yv,vy jiā;bu,ub	550
+谁将	shéi;yv,vy jiāng;jc,cj	520
+谁叫	shéi;yv,vy jiào;kj,jk	550
+谁教	shéi;yv,vy jiào;xw,wx	340
+谁接	shéi;yv,vy jiē;un,nu	290
+谁就	shéi;yv,vy jiù;jy,yj	570
+谁开	shéi;yv,vy kāi;hc,ch	340
+谁看	shéi;yv,vy kàn;um,mu	410
+谁肯	shéi;yv,vy kěn;vy,yv	350
+谁快	shéi;yv,vy kuài;xy,yx	350
+谁来	shéi;yv,vy lái;hm,mh	640
+谁料	shéi;yv,vy liào;md,dm	470
+谁买	shéi;yv,vy mǎi;vt,tv	480
+谁卖	shéi;yv,vy mài;um,mu	290
+谁拿	shéi;yv,vy ná;hu,uh	380
+谁呢	shéi;yv,vy ne;kn,nk	550
+谁能	shéi;yv,vy néng;sb,bs	720
+谁哦	shéi;yv,vy ó;kw,wk	240
+谁怕	shéi;yv,vy pà;xb,bx	370
+谁去	shéi;yv,vy qù;ts,st	510
+谁让	shéi;yv,vy ràng;yu,uy	590
+谁人	shéi;yv,vy rén;pn,np	500
+谁傻	shéi;yv,vy shǎ;rw,wr	330
+谁上	shéi;yv,vy shàng;uh,hu	370
+谁是	shéi;yv,vy shì;dz,zd	680
+谁输	shéi;yv,vy shū;iy,yi	430
+谁谁	shéi;yv,vy shéi;yv,vy	540
+谁说	shéi;yv,vy shuō;yd,dy	640
+谁送	shéi;yv,vy sòng;zg,gz	290
+谁玩	shéi;yv,vy wán;wy,yw	330
+谁问	shéi;yv,vy wèn;mk,km	300
+谁无	shéi;yv,vy wú;hy,yh	300
+谁先	shéi;yv,vy xiān;ne,en	540
+谁想	shéi;yv,vy xiǎng;xx	500
+谁信	shéi;yv,vy xìn;ry,yr	410
+谁选	shéi;yv,vy xuǎn;zx,xz	240
+谁呀	shéi;yv,vy ya;ky,yk	430
+谁演	shéi;yv,vy yǎn;uy,yu	360
+谁养	shéi;yv,vy yǎng;du,ud	300
+谁要	shéi;yv,vy yào;xn,nx	530
+谁也	shéi;yv,vy yě;vu,uv	670
+谁赢	shéi;yv,vy yíng;wf,fw,wb,bw	470
+谁用	shéi;yv,vy yòng;yu,uy	510
+谁有	shéi;yv,vy yǒu;yy	630
+谁又	shéi;yv,vy yòu;vn,nv	550
+谁与	shéi;yv,vy yǔ;hv,vh	400
+谁在	shéi;yv,vy zài;yt,ty	580
+谁再	shéi;yv,vy zài;hr,rh	420
+谁真	shéi;yv,vy zhēn;uj,ju	300
+谁知	shéi;yv,vy zhī;uk,ku	600
+谁最	shéi;yv,vy zuì;rq,qr	540
+谁做	shéi;yv,vy zuò;rg,gr	450
+说谁	shuō;yd,dy shéi;yv,vy	500
+送谁	sòng;zg,gz shéi;yv,vy	300
+挑谁	tiāo;uv,vu shéi;yv,vy	220
+听谁	tīng;kj,jk shéi;yv,vy	330
+为谁	wéi;ld,dl shéi;yv,vy	530
+问谁	wèn;mk,km shéi;yv,vy	460
+向谁	xiàng;xk,kx shéi;yv,vy	470
+像谁	xiàng;rx,xr shéi;yv,vy	400
+笑谁	xiào;vy,yv shéi;yv,vy	240
+选谁	xuǎn;zx,xz shéi;yv,vy	470
+用谁	yòng;yu,uy shéi;yv,vy	370
+有谁	yǒu;yy shéi;yv,vy	630
+由谁	yóu;tu,ut shéi;yv,vy	500
+与谁	yǔ;hv,vh shéi;yv,vy	460
+怨谁	yuàn;xx shéi;yv,vy	350
+找谁	zhǎo;ug,gu shéi;yv,vy	530
+招谁	zhāo;uv,vu shéi;yv,vy	280
+这谁	zhè;zw,wz shéi;yv,vy	410
+指谁	zhǐ;uv,vu shéi;yv,vy	300
+追谁	zhuī;zy,yz,zl,lz shéi;yv,vy	300
+啊有谁	a;ka,ak yǒu;yy shéi;yv,vy	340
+爱过谁	ài;vy,yv guò;zc,cz shéi;yv,vy	300
+爱看谁	ài;vy,yv kàn;um,mu shéi;yv,vy	210
+爱上谁	ài;vy,yv shàng;uh,hu shéi;yv,vy	340
+爱谁啊	ài;vy,yv shéi;yv,vy a;ka,ak	110
+爱谁谁	ài;vy,yv shéi;yv,vy shéi;yv,vy	420
+爱着谁	ài;vy,yv zhe;ym,my shéi;yv,vy	280
+把谁谁	bǎ;ub,bu shéi;yv,vy shéi;yv,vy	110
+帮助谁	bāng;bj,jb zhù;ql,lq shéi;yv,vy	260
+比谁差	bǐ;bb shéi;yv,vy chà;yg,gy	270
+比谁都	bǐ;bb shéi;yv,vy dōu;ve,ev	510
+不到谁	bú;hx,xh dào;vd,dv shéi;yv,vy	170
+不管谁	bù;hx,xh guǎn;vg,gv shéi;yv,vy	450
+不过谁	bú;hx,xh guò;zc,cz shéi;yv,vy	360
+不能谁	bù;hx,xh néng;sb,bs shéi;yv,vy	200
+不是谁	bú;hx,xh shì;dz,zd shéi;yv,vy	470
+不为谁	bù;hx,xh wéi;ld,dl shéi;yv,vy	340
+不知谁	bù;hx,xh zhī;uk,ku shéi;yv,vy	400
+不准谁	bù;hx,xh zhǔn;uv,vu shéi;yv,vy	110
+猜猜谁	cāi;qq cāi;qq shéi;yv,vy	310
+传给谁	chuán;rv,vr gěi;sh,hs shéi;yv,vy	230
+打给谁	dǎ;ud,du gěi;sh,hs shéi;yv,vy	280
+代表谁	dài;ry,yr biǎo;fy,yf shéi;yv,vy	290
+但谁也	dàn;rd,dr shéi;yv,vy yě;vu,uv	440
+到底谁	dào;vd,dv dǐ;gu,ug shéi;yv,vy	550
+到谁了	dào;vd,dv shéi;yv,vy le;vg,gv	310
+爹是谁	diē;fd,df shì;dz,zd shéi;yv,vy	240
+都是谁	dōu;ve,ev shì;dz,zd shéi;yv,vy	450
+都谁啊	dōu;ve,ev shéi;yv,vy a;ka,ak	140
+都有谁	dōu;ve,ev yǒu;yy shéi;yv,vy	480
+对谁都	duì;yc,cy shéi;yv,vy dōu;ve,ev	470
+对谁说	duì;yc,cy shéi;yv,vy shuō;yd,dy	280
+发给谁	fā;vp,pv gěi;sh,hs shéi;yv,vy	310
+放到谁	fàng;fw,wf dào;vd,dv shéi;yv,vy	170
+分给谁	fēn;bd,db gěi;sh,hs shéi;yv,vy	250
+分跟谁	fēn;bd,db gēn;zg,gz shéi;yv,vy	160
+扶持谁	fú;uf,fu chí;us,su shéi;yv,vy	260
+付给谁	fù;rc,cr gěi;sh,hs shéi;yv,vy	140
+该给谁	gāi;yh,hy gěi;sh,hs shéi;yv,vy	270
+该怪谁	gāi;yh,hy guài;xu,ux shéi;yv,vy	260
+该归谁	gāi;yh,hy guī;uz,zu shéi;yv,vy	240
+该是谁	gāi;yh,hy shì;dz,zd shéi;yv,vy	170
+该谁出	gāi;yh,hy shéi;yv,vy chū;iu,ui	160
+该信谁	gāi;yh,hy xìn;ry,yr shéi;yv,vy	340
+该选谁	gāi;yh,hy xuǎn;zx,xz shéi;yv,vy	310
+该由谁	gāi;yh,hy yóu;tu,ut shéi;yv,vy	400
+该找谁	gāi;yh,hy zhǎo;ug,gu shéi;yv,vy	400
+干掉谁	gàn;hu,uh diào;uv,vu shéi;yv,vy	240
+告诉谁	gào;nk,kn sù;yi,iy shéi;yv,vy	230
+给谁啊	gěi;sh,hs shéi;yv,vy a;ka,ak	210
+给谁了	gěi;sh,hs shéi;yv,vy le;vg,gv	350
+给谁买	gěi;sh,hs shéi;yv,vy mǎi;vt,tv	170
+给谁说	gěi;sh,hs shéi;yv,vy shuō;yd,dy	160
+跟谁啊	gēn;zg,gz shéi;yv,vy a;ka,ak	200
+跟谁打	gēn;zg,gz shéi;yv,vy dǎ;ud,du	210
+跟谁都	gēn;zg,gz shéi;yv,vy dōu;ve,ev	380
+跟谁过	gēn;zg,gz shéi;yv,vy guò;zc,cz	290
+跟谁急	gēn;zg,gz shéi;yv,vy jí;dx,xd	400
+跟谁去	gēn;zg,gz shéi;yv,vy qù;ts,st	330
+跟谁睡	gēn;zg,gz shéi;yv,vy shuì;mi,im	310
+跟谁谈	gēn;zg,gz shéi;yv,vy tán;yy	170
+跟谁玩	gēn;zg,gz shéi;yv,vy wán;wy,yw	250
+跟谁姓	gēn;zg,gz shéi;yv,vy xìng;nu,un	320
+跟谁也	gēn;zg,gz shéi;yv,vy yě;vu,uv	160
+跟谁走	gēn;zg,gz shéi;yv,vy zǒu;tz,zt	290
+跟着谁	gēn;zg,gz zhe;ym,my shéi;yv,vy	260
+更像谁	gèng;hi,ih xiàng;rx,xr shéi;yv,vy	130
+勾引谁	gōu;bs,sb yǐn;gu,ug shéi;yv,vy	190
+关于谁	guān;dt,td yú;eg,ge shéi;yv,vy	280
+归谁管	guī;uz,zu shéi;yv,vy guǎn;vg,gv	340
+还是谁	hái;zb,bz shì;dz,zd shéi;yv,vy	350
+还有谁	hái;zb,bz yǒu;yy shéi;yv,vy	540
+和那谁	hé;hk,kh nà;de,ed shéi;yv,vy	240
+和谁啊	hé;hk,kh shéi;yv,vy a;ka,ak	190
+和谁家	hé;hk,kh shéi;yv,vy jiā;bu,ub	150
+和谁了	hé;hk,kh shéi;yv,vy le;vg,gv	150
+和谁去	hé;hk,kh shéi;yv,vy qù;ts,st	300
+和谁说	hé;hk,kh shéi;yv,vy shuō;yd,dy	270
+怀疑谁	huái;xb,bx yí;bp,pb,bz,zb shéi;yv,vy	140
+还给谁	huán;zb,bz gěi;sh,hs shéi;yv,vy	110
+会是谁	huì;ry,yr shì;dz,zd shéi;yv,vy	450
+会选谁	huì;ry,yr xuǎn;zx,xz shéi;yv,vy	290
+会有谁	huì;ry,yr yǒu;yy shéi;yv,vy	300
+几个谁	jǐ;pv,vp gè;ru,ur shéi;yv,vy	150
+寄给谁	jì;bq,qb gěi;sh,hs shéi;yv,vy	200
+嫁给谁	jià;nj,jn gěi;sh,hs shéi;yv,vy	380
+见到谁	jiàn;xe,ex dào;vd,dv shéi;yv,vy	300
+见过谁	jiàn;xe,ex guò;zc,cz shéi;yv,vy	320
+见了谁	jiàn;xe,ex le;vg,gv shéi;yv,vy	240
+交给谁	jiāo;wf,fw gěi;sh,hs shéi;yv,vy	350
+介是谁	jiè;ru,ur shì;dz,zd shéi;yv,vy	210
+究竟谁	jiū;xj,jx jìng;ye,ey shéi;yv,vy	480
+就看谁	jiù;jy,yj kàn;um,mu shéi;yv,vy	390
+就是谁	jiù;jy,yj shì;dz,zd shéi;yv,vy	420
+看到谁	kàn;um,mu dào;vd,dv shéi;yv,vy	380
+看好谁	kàn;um,mu hǎo;nz,zn shéi;yv,vy	360
+看见谁	kàn;um,mu jiàn;xe,ex shéi;yv,vy	300
+看看谁	kàn;um,mu kàn;um,mu shéi;yv,vy	450
+看上谁	kàn;um,mu shàng;uh,hu shéi;yv,vy	230
+看是谁	kàn;um,mu shì;dz,zd shéi;yv,vy	330
+看谁快	kàn;um,mu shéi;yv,vy kuài;xy,yx	200
+可谁曾	kě;dk,kd shéi;yv,vy céng;dr,rd	200
+可谁想	kě;dk,kd shéi;yv,vy xiǎng;xx	230
+可谁有	kě;dk,kd shéi;yv,vy yǒu;yy	70
+可谁知	kě;dk,kd shéi;yv,vy zhī;uk,ku	390
+坑谁呢	kēng;tk,kt shéi;yv,vy ne;kn,nk	190
+离开谁	lí;wn,nw kāi;hc,ch shéi;yv,vy	310
+联系谁	lián;eg,ge xì;ps,sp shéi;yv,vy	310
+留给谁	liú;mt,tm gěi;sh,hs shéi;yv,vy	230
+轮到谁	lún;il,li dào;vd,dv shéi;yv,vy	270
+落谁家	luò;cl,lc shéi;yv,vy jiā;bu,ub	330
+买的谁	mǎi;vt,tv de;bu,ub shéi;yv,vy	160
+没谁了	méi;uy,yu shéi;yv,vy le;vg,gv	480
+没有谁	méi;uy,yu yǒu;yy shéi;yv,vy	550
+模仿谁	mó;mm fǎng;rf,fr shéi;yv,vy	290
+那个谁	nà;de,ed gè;ru,ur shéi;yv,vy	430
+那是谁	nà;de,ed shì;dz,zd shéi;yv,vy	360
+那谁谁	nà;de,ed shéi;yv,vy shéi;yv,vy	380
+内小谁	nèi;xr,rx xiǎo;gp,pg shéi;yv,vy	110
+能怪谁	néng;sb,bs guài;xu,ux shéi;yv,vy	360
+能有谁	néng;sb,bs yǒu;yy shéi;yv,vy	250
+你爱谁	nǐ;re,er ài;vy,yv shéi;yv,vy	300
+你跟谁	nǐ;re,er gēn;zg,gz shéi;yv,vy	340
+你和谁	nǐ;re,er hé;hk,kh shéi;yv,vy	390
+你救谁	nǐ;re,er jiù;qw,wq shéi;yv,vy	280
+你看谁	nǐ;re,er kàn;um,mu shéi;yv,vy	290
+你俩谁	nǐ;re,er liǎ;rl,lr shéi;yv,vy	230
+你骂谁	nǐ;re,er mà;km,mk shéi;yv,vy	220
+你是谁	nǐ;re,er shì;dz,zd shéi;yv,vy	540
+你谁啊	nǐ;re,er shéi;yv,vy a;ka,ak	380
+你谁来	nǐ;re,er shéi;yv,vy lái;hm,mh	90
+你谁呀	nǐ;re,er shéi;yv,vy ya;ky,yk	240
+你谁也	nǐ;re,er shéi;yv,vy yě;vu,uv	240
+你说谁	nǐ;re,er shuō;yd,dy shéi;yv,vy	360
+你听谁	nǐ;re,er tīng;kj,jk shéi;yv,vy	180
+你问谁	nǐ;re,er wèn;mk,km shéi;yv,vy	210
+你选谁	nǐ;re,er xuǎn;zx,xz shéi;yv,vy	380
+你站谁	nǐ;re,er zhàn;lv,vl shéi;yv,vy	140
+你找谁	nǐ;re,er zhǎo;ug,gu shéi;yv,vy	330
+您是谁	nín;nx,xn shì;dz,zd shéi;yv,vy	250
+弄死谁	nòng;wc,cw sǐ;db,bd shéi;yv,vy	200
+怕过谁	pà;xb,bx guò;zc,cz shéi;yv,vy	300
+骗谁呢	piàn;mb,bm shéi;yv,vy ne;kn,nk	330
+偏向谁	piān;rb,br xiàng;xk,kx shéi;yv,vy	280
+凭谁问	píng;rj,jr shéi;yv,vy wèn;mk,km	280
+欺负谁	qī;qq fù;db,bd shéi;yv,vy	270
+气死谁	qì;rv,vr sǐ;db,bd shéi;yv,vy	200
+取代谁	qǔ;ey,ye dài;ry,yr shéi;yv,vy	250
+去谁家	qù;ts,st shéi;yv,vy jiā;bu,ub	280
+饶过谁	ráo;uy,yu guò;zc,cz shéi;yv,vy	380
+惹了谁	rě;rx,xr le;vg,gv shéi;yv,vy	280
+惹谁了	rě;rx,xr shéi;yv,vy le;vg,gv	290
+人是谁	rén;pn,np shì;dz,zd shéi;yv,vy	510
+认识谁	rèn;yr,ry shi;yv,vy shéi;yv,vy	360
+任谁都	rèn;rr shéi;yv,vy dōu;ve,ev	410
+任谁看	rèn;rr shéi;yv,vy kàn;um,mu	190
+人问谁	rén;pn,np wèn;mk,km shéi;yv,vy	160
+杀了谁	shā;ym,my,im,mi le;vg,gv shéi;yv,vy	250
+是个谁	shì;dz,zd gè;ru,ur shéi;yv,vy	180
+适合谁	shì;zu,uz hé;rk,kr shéi;yv,vy	280
+是谁啊	shì;dz,zd shéi;yv,vy a;ka,ak	500
+是谁吧	shì;dz,zd shéi;yv,vy ba;kb,bk	360
+是谁的	shì;dz,zd shéi;yv,vy de;bu,ub	560
+是谁家	shì;dz,zd shéi;yv,vy jiā;bu,ub	360
+是谁教	shì;dz,zd shéi;yv,vy jiào;xw,wx	220
+是谁来	shì;dz,zd shéi;yv,vy lái;hm,mh	350
+是谁了	shì;dz,zd shéi;yv,vy le;vg,gv	450
+是谁吗	shì;dz,zd shéi;yv,vy ma;km,mk	470
+是谁呢	shì;dz,zd shéi;yv,vy ne;kn,nk	530
+是谁让	shì;dz,zd shéi;yv,vy ràng;yu,uy	330
+是谁人	shì;dz,zd shéi;yv,vy rén;pn,np	190
+是谁偷	shì;dz,zd shéi;yv,vy tōu;ry,yr	180
+是谁先	shì;dz,zd shéi;yv,vy xiān;ne,en	380
+是谁呀	shì;dz,zd shéi;yv,vy ya;ky,yk	400
+是谁也	shì;dz,zd shéi;yv,vy yě;vu,uv	420
+是谁在	shì;dz,zd shéi;yv,vy zài;yt,ty	490
+属于谁	shǔ;uy,yu yú;eg,ge shéi;yv,vy	380
+谁爱你	shéi;yv,vy ài;vy,yv nǐ;re,er	180
+谁爱谁	shéi;yv,vy ài;vy,yv shéi;yv,vy	300
+谁爱我	shéi;yv,vy ài;vy,yv wǒ;ug,gu	230
+谁把你	shéi;yv,vy bǎ;ub,bu nǐ;re,er	280
+谁霸气	shéi;yv,vy bà;yy qì;rv,vr	150
+谁伴我	shéi;yv,vy bàn;rb,br wǒ;ug,gu	260
+谁帮你	shéi;yv,vy bāng;bj,jb nǐ;re,er	260
+谁帮谁	shéi;yv,vy bāng;bj,jb shéi;yv,vy	170
+谁帮我	shéi;yv,vy bāng;bj,jb wǒ;ug,gu	430
+谁保护	shéi;yv,vy bǎo;rd,dr hù;uh,hu	270
+谁背锅	shéi;yv,vy bèi;by,yb guō;jn,nj	220
+谁比和	shéi;yv,vy bǐ;bb hé;hk,kh	160
+谁比较	shéi;yv,vy bǐ;bb jiào;ij,ji	410
+谁不爱	shéi;yv,vy bú;hx,xh ài;vy,yv	400
+谁不曾	shéi;yv,vy bù;hx,xh céng;dr,rd	320
+谁不懂	shéi;yv,vy bù;hx,xh dǒng;xd,dx	270
+谁不对	shéi;yv,vy bú;hx,xh duì;yc,cy	150
+谁不服	shéi;yv,vy bù;hx,xh fú;yy	320
+谁不好	shéi;yv,vy bù;hx,xh hǎo;nz,zn	340
+谁不会	shéi;yv,vy bú;hx,xh huì;ry,yr	440
+谁不来	shéi;yv,vy bù;hx,xh lái;hm,mh	190
+谁不怕	shéi;yv,vy bú;hx,xh pà;xb,bx	250
+谁不去	shéi;yv,vy bú;hx,xh qù;ts,st	220
+谁不是	shéi;yv,vy bú;hx,xh shì;dz,zd	470
+谁不说	shéi;yv,vy bù;hx,xh shuō;yd,dy	300
+谁不想	shéi;yv,vy bù;hx,xh xiǎng;xx	510
+谁不信	shéi;yv,vy bú;hx,xh xìn;ry,yr	230
+谁不行	shéi;yv,vy bù;hx,xh xíng;rd,dr	230
+谁不要	shéi;yv,vy bú;hx,xh yào;xn,nx	270
+谁不愿	shéi;yv,vy bú;hx,xh yuàn;yx,xy	260
+谁不在	shéi;yv,vy bú;hx,xh zài;yt,ty	240
+谁不知	shéi;yv,vy bù;hx,xh zhī;uk,ku	290
+谁才是	shéi;yv,vy cái;hg,gh shì;dz,zd	530
+谁曾见	shéi;yv,vy céng;dr,rd jiàn;xe,ex	150
+谁曾想	shéi;yv,vy céng;dr,rd xiǎng;xx	400
+谁唱的	shéi;yv,vy chàng;ki,ik de;bu,ub	380
+谁唱歌	shéi;yv,vy chàng;ki,ik gē;gq,qg	180
+谁承担	shéi;yv,vy chéng;vg,gv dān;ud,du	350
+谁承想	shéi;yv,vy chéng;vg,gv xiǎng;xx	310
+谁吃亏	shéi;yv,vy chī;kq,qk kuī;ev,ve	310
+谁吃谁	shéi;yv,vy chī;kq,qk shéi;yv,vy	370
+谁出的	shéi;yv,vy chū;iu,ui de;bu,ub	340
+谁出轨	shéi;yv,vy chū;iu,ui guǐ;ij,ji	200
+谁出来	shéi;yv,vy chū;iu,ui lái;hm,mh	260
+谁出钱	shéi;yv,vy chū;iu,ui qián;jg,gj	350
+谁出去	shéi;yv,vy chū;iu,ui qù;ts,st	210
+谁出资	shéi;yv,vy chū;iu,ui zī;cb,bc	180
+谁聪明	shéi;yv,vy cōng;ez,ze míng;ry,yr	230
+谁错了	shéi;yv,vy cuò;jx,xj le;vg,gv	330
+谁打的	shéi;yv,vy dǎ;ud,du de;bu,ub	310
+谁打你	shéi;yv,vy dǎ;ud,du nǐ;re,er	190
+谁打谁	shéi;yv,vy dǎ;ud,du shéi;yv,vy	330
+谁打我	shéi;yv,vy dǎ;ud,du wǒ;ug,gu	290
+谁带来	shéi;yv,vy dài;sj,js,cj,jc lái;hm,mh	170
+谁带你	shéi;yv,vy dài;sj,js,cj,jc nǐ;re,er	170
+谁带我	shéi;yv,vy dài;sj,js,cj,jc wǒ;ug,gu	230
+谁带走	shéi;yv,vy dài;sj,js,cj,jc zǒu;tz,zt	100
+谁担责	shéi;yv,vy dān;ud,du zé;fb,bf	320
+谁当家	shéi;yv,vy dāng;xz,zx jiā;bu,ub	240
+谁到了	shéi;yv,vy dào;vd,dv le;vg,gv	170
+谁倒霉	shéi;yv,vy dǎo;rd,dr méi;ym,my	380
+谁的啊	shéi;yv,vy de;bu,ub a;ka,ak	270
+谁的爱	shéi;yv,vy de;bu,ub ài;vy,yv	230
+谁的车	shéi;yv,vy de;bu,ub chē;hv,vh	290
+谁的错	shéi;yv,vy de;bu,ub cuò;jx,xj	380
+谁的大	shéi;yv,vy de;bu,ub dà;hr,rh	180
+谁的歌	shéi;yv,vy de;bu,ub gē;gq,qg	320
+谁的光	shéi;yv,vy de;bu,ub guāng;xe,ex	220
+谁的锅	shéi;yv,vy de;bu,ub guō;jn,nj	250
+谁的号	shéi;yv,vy de;bu,ub hào;kv,vk	150
+谁的话	shéi;yv,vy de;bu,ub huà;yu,uy	360
+谁的家	shéi;yv,vy de;bu,ub jiā;bu,ub	320
+谁的脚	shéi;yv,vy de;bu,ub jiǎo;yq,qy	220
+谁的了	shéi;yv,vy de;bu,ub le;vg,gv	230
+谁的脸	shéi;yv,vy de;bu,ub liǎn;yq,qy	350
+谁的梦	shéi;yv,vy de;bu,ub mèng;lx,xl	210
+谁的钱	shéi;yv,vy de;bu,ub qián;jg,gj	420
+谁的群	shéi;yv,vy de;bu,ub qún;jy,yj	150
+谁的人	shéi;yv,vy de;bu,ub rén;pn,np	230
+谁的事	shéi;yv,vy de;bu,ub shì;hu,uh	220
+谁的手	shéi;yv,vy de;bu,ub shǒu;ph,hp	320
+谁的谁	shéi;yv,vy de;bu,ub shéi;yv,vy	320
+谁的心	shéi;yv,vy de;bu,ub xīn;dg,gd	340
+谁的呀	shéi;yv,vy de;bu,ub ya;ky,yk	250
+谁的眼	shéi;yv,vy de;bu,ub yǎn;mg,gm	180
+谁第一	shéi;yv,vy dì;vd,dv yī;h	300
+谁掉的	shéi;yv,vy diào;uv,vu de;bu,ub	130
+谁订的	shéi;yv,vy dìng;yd,dy de;bu,ub	160
+谁懂啊	shéi;yv,vy dǒng;xd,dx a;ka,ak	220
+谁懂得	shéi;yv,vy dǒng;xd,dx de;rc,cr	240
+谁动了	shéi;yv,vy dòng;yl,ly le;vg,gv	420
+谁懂我	shéi;yv,vy dǒng;xd,dx wǒ;ug,gu	180
+谁都爱	shéi;yv,vy dōu;ve,ev ài;vy,yv	270
+谁都不	shéi;yv,vy dōu;ve,ev bù;hx,xh	560
+谁都懂	shéi;yv,vy dōu;ve,ev dǒng;xd,dx	380
+谁都会	shéi;yv,vy dōu;ve,ev huì;ry,yr	510
+谁都能	shéi;yv,vy dōu;ve,ev néng;sb,bs	520
+谁都怕	shéi;yv,vy dōu;ve,ev pà;xb,bx	320
+谁都去	shéi;yv,vy dōu;ve,ev qù;ts,st	100
+谁都是	shéi;yv,vy dōu;ve,ev shì;dz,zd	440
+谁都想	shéi;yv,vy dōu;ve,ev xiǎng;xx	470
+谁都行	shéi;yv,vy dōu;ve,ev xíng;rd,dr	290
+谁都有	shéi;yv,vy dōu;ve,ev yǒu;yy	490
+谁都在	shéi;yv,vy dōu;ve,ev zài;yt,ty	270
+谁对谁	shéi;yv,vy duì;yc,cy shéi;yv,vy	520
+谁儿子	shéi;yv,vy ér;pg,gp zi;lh,hl	130
+谁发的	shéi;yv,vy fā;vp,pv de;bu,ub	290
+谁发明	shéi;yv,vy fā;vp,pv míng;ry,yr	360
+谁发现	shéi;yv,vy fā;vp,pv xiàn;wj,jw	230
+谁放在	shéi;yv,vy fàng;fw,wf zài;yt,ty	70
+谁付费	shéi;yv,vy fù;rc,cr fèi;fb,bf	230
+谁付钱	shéi;yv,vy fù;rc,cr qián;jg,gj	290
+谁服务	shéi;yv,vy fú;yy wù;wl,lw	270
+谁负责	shéi;yv,vy fù;db,bd zé;fb,bf	490
+谁改的	shéi;yv,vy gǎi;jw,wj,yw,wy de;bu,ub	330
+谁敢把	shéi;yv,vy gǎn;ew,we bǎ;ub,bu	230
+谁敢不	shéi;yv,vy gǎn;ew,we bù;hx,xh	250
+谁干的	shéi;yv,vy gàn;hu,uh de;bu,ub	420
+谁干净	shéi;yv,vy gān;hu,uh jìng;uv,vu	70
+谁敢拦	shéi;yv,vy gǎn;ew,we lán;ul,lu	170
+谁敢娶	shéi;yv,vy gǎn;ew,we qǔ;qn,nq	240
+谁敢惹	shéi;yv,vy gǎn;ew,we rě;rx,xr	270
+谁敢上	shéi;yv,vy gǎn;ew,we shàng;uh,hu	150
+谁告诉	shéi;yv,vy gào;nk,kn sù;yi,iy	400
+谁高兴	shéi;yv,vy gāo;wk,kw xìng;db,bd	240
+谁给了	shéi;yv,vy gěi;sh,hs le;vg,gv	280
+谁给你	shéi;yv,vy gěi;sh,hs nǐ;re,er	410
+谁给谁	shéi;yv,vy gěi;sh,hs shéi;yv,vy	310
+谁给说	shéi;yv,vy gěi;sh,hs shuō;yd,dy	110
+谁给我	shéi;yv,vy gěi;sh,hs wǒ;ug,gu	460
+谁给咱	shéi;yv,vy gěi;sh,hs zán;kz,zk	150
+谁跟你	shéi;yv,vy gēn;zg,gz nǐ;re,er	390
+谁跟谁	shéi;yv,vy gēn;zg,gz shéi;yv,vy	370
+谁跟他	shéi;yv,vy gēn;zg,gz tā;ry,yr	300
+谁跟我	shéi;yv,vy gēn;zg,gz wǒ;ug,gu	380
+谁更	shéi;yv,vy gèng;hi,ih	339
+谁更爱	shéi;yv,vy gèng;hi,ih ài;vy,yv	250
+谁更惨	shéi;yv,vy gèng;hi,ih cǎn;xc,cx	250
+谁更大	shéi;yv,vy gèng;hi,ih dà;hr,rh	290
+谁更好	shéi;yv,vy gèng;hi,ih hǎo;nz,zn	410
+谁更狠	shéi;yv,vy gèng;hi,ih hěn;qg,gq	150
+谁更红	shéi;yv,vy gèng;hi,ih hóng;sg,gs	260
+谁更快	shéi;yv,vy gèng;hi,ih kuài;xy,yx	260
+谁更美	shéi;yv,vy gèng;hi,ih měi;dd	370
+谁更牛	shéi;yv,vy gèng;hi,ih niú;pg,gp	290
+谁更强	shéi;yv,vy gèng;hi,ih qiáng;gs,sg	440
+谁更帅	shéi;yv,vy gèng;hi,ih shuài;uj,ju	320
+谁更像	shéi;yv,vy gèng;hi,ih xiàng;rx,xr	270
+谁公开	shéi;yv,vy gōng;bs,sb kāi;hc,ch	180
+谁共我	shéi;yv,vy gòng;cb,bc wǒ;ug,gu	210
+谁管理	shéi;yv,vy guǎn;vg,gv lǐ;wl,lw	260
+谁管你	shéi;yv,vy guǎn;vg,gv nǐ;re,er	400
+谁管钱	shéi;yv,vy guǎn;vg,gv qián;jg,gj	300
+谁管他	shéi;yv,vy guǎn;vg,gv tā;ry,yr	180
+谁规定	shéi;yv,vy guī;fj,jf dìng;bz,zb	400
+谁过来	shéi;yv,vy guò;zc,cz lái;hm,mh	230
+谁还敢	shéi;yv,vy hái;zb,bz gǎn;ew,we	480
+谁还管	shéi;yv,vy hái;zb,bz guǎn;vg,gv	320
+谁还会	shéi;yv,vy hái;zb,bz huì;ry,yr	480
+谁还没	shéi;yv,vy hái;zb,bz méi;uy,yu	430
+谁还能	shéi;yv,vy hái;zb,bz néng;sb,bs	420
+谁害怕	shéi;yv,vy hài;bk,kb pà;xb,bx	210
+谁还去	shéi;yv,vy hái;zb,bz qù;ts,st	360
+谁还要	shéi;yv,vy hái;zb,bz yào;xn,nx	310
+谁还用	shéi;yv,vy hái;zb,bz yòng;yu,uy	310
+谁还有	shéi;yv,vy hái;zb,bz yǒu;yy	400
+谁还在	shéi;yv,vy hái;zb,bz zài;yt,ty	310
+谁好看	shéi;yv,vy hǎo;nz,zn kàn;um,mu	290
+谁好像	shéi;yv,vy hǎo;nz,zn xiàng;rx,xr	160
+谁和你	shéi;yv,vy hé;hk,kh nǐ;re,er	320
+谁和我	shéi;yv,vy hé;hk,kh wǒ;ug,gu	340
+谁画的	shéi;yv,vy huà;ut,tu de;bu,ub	310
+谁花钱	shéi;yv,vy huā;ch,hc qián;jg,gj	240
+谁会得	shéi;yv,vy huì;ry,yr de;rc,cr	100
+谁会跟	shéi;yv,vy huì;ry,yr gēn;zg,gz	250
+谁会来	shéi;yv,vy huì;ry,yr lái;hm,mh	330
+谁回来	shéi;yv,vy huí;kk lái;hm,mh	170
+谁会买	shéi;yv,vy huì;ry,yr mǎi;vt,tv	340
+谁会去	shéi;yv,vy huì;ry,yr qù;ts,st	410
+谁会想	shéi;yv,vy huì;ry,yr xiǎng;xx	310
+谁会信	shéi;yv,vy huì;ry,yr xìn;ry,yr	250
+谁记得	shéi;yv,vy jì;yj,jy,yy de;rc,cr	320
+谁家里	shéi;yv,vy jiā;bu,ub lǐ;rt,tr	330
+谁家去	shéi;yv,vy jiā;bu,ub qù;ts,st	110
+谁家有	shéi;yv,vy jiā;bu,ub yǒu;yy	370
+谁家做	shéi;yv,vy jiā;bu,ub zuò;rg,gr	190
+谁建的	shéi;yv,vy jiàn;jy,yj,je,ej de;bu,ub	170
+谁监管	shéi;yv,vy jiān;um,mu guǎn;vg,gv	300
+谁见过	shéi;yv,vy jiàn;xe,ex guò;zc,cz	410
+谁见了	shéi;yv,vy jiàn;xe,ex le;vg,gv	380
+谁讲的	shéi;yv,vy jiǎng;yj,jy de;bu,ub	270
+谁教的	shéi;yv,vy jiào;xw,wx de;bu,ub	260
+谁叫你	shéi;yv,vy jiào;kj,jk nǐ;re,er	430
+谁教你	shéi;yv,vy jiào;xw,wx nǐ;re,er	250
+谁叫他	shéi;yv,vy jiào;kj,jk tā;ry,yr	370
+谁教他	shéi;yv,vy jiào;xw,wx tā;ry,yr	30
+谁叫我	shéi;yv,vy jiào;kj,jk wǒ;ug,gu	450
+谁教我	shéi;yv,vy jiào;xw,wx wǒ;ug,gu	310
+谁接的	shéi;yv,vy jiē;un,nu de;bu,ub	180
+谁结婚	shéi;yv,vy jié;sj,js hūn;nh,hn	280
+谁借我	shéi;yv,vy jiè;rx,xr wǒ;ug,gu	260
+谁进的	shéi;yv,vy jìn;zj,jz de;bu,ub	240
+谁就能	shéi;yv,vy jiù;jy,yj néng;sb,bs	470
+谁就是	shéi;yv,vy jiù;jy,yj shì;dz,zd	480
+谁举报	shéi;yv,vy jǔ;df,fd bào;uy,yu	310
+谁举证	shéi;yv,vy jǔ;df,fd zhèng;yv,vy	400
+谁开车	shéi;yv,vy kāi;hc,ch chē;hv,vh	220
+谁开的	shéi;yv,vy kāi;hc,ch de;bu,ub	270
+谁开发	shéi;yv,vy kāi;hc,ch fā;vp,pv	270
+谁看到	shéi;yv,vy kàn;um,mu dào;vd,dv	350
+谁看的	shéi;yv,vy kàn;um,mu de;bu,ub	320
+谁看过	shéi;yv,vy kàn;um,mu guò;zc,cz	380
+谁看了	shéi;yv,vy kàn;um,mu le;vg,gv	380
+谁看你	shéi;yv,vy kàn;um,mu nǐ;re,er	220
+谁看谁	shéi;yv,vy kàn;um,mu shéi;yv,vy	380
+谁可比	shéi;yv,vy kě;dk,kd bǐ;bb	210
+谁可以	shéi;yv,vy kě;dk,kd yǐ;ur,ru	530
+谁坑谁	shéi;yv,vy kēng;tk,kt shéi;yv,vy	160
+谁来帮	shéi;yv,vy lái;hm,mh bāng;bj,jb	330
+谁来出	shéi;yv,vy lái;hm,mh chū;iu,ui	280
+谁来打	shéi;yv,vy lái;hm,mh dǎ;ud,du	190
+谁来带	shéi;yv,vy lái;hm,mh dài;sj,js,cj,jc	230
+谁来的	shéi;yv,vy lái;hm,mh de;bu,ub	230
+谁来扶	shéi;yv,vy lái;hm,mh fú;uf,fu	250
+谁来干	shéi;yv,vy lái;hm,mh gàn;hu,uh	250
+谁来管	shéi;yv,vy lái;hm,mh guǎn;vg,gv	390
+谁来讲	shéi;yv,vy lái;hm,mh jiǎng;yj,jy	200
+谁来教	shéi;yv,vy lái;hm,mh jiào;xw,wx	270
+谁来接	shéi;yv,vy lái;hm,mh jiē;un,nu	260
+谁来看	shéi;yv,vy lái;hm,mh kàn;um,mu	180
+谁来了	shéi;yv,vy lái;hm,mh le;vg,gv	310
+谁来买	shéi;yv,vy lái;hm,mh mǎi;vt,tv	270
+谁来赔	shéi;yv,vy lái;hm,mh péi;bk,kb	300
+谁来陪	shéi;yv,vy lái;hm,mh péi;ek,ke	200
+谁来收	shéi;yv,vy lái;hm,mh shōu;jw,wj	130
+谁来问	shéi;yv,vy lái;hm,mh wèn;mk,km	160
+谁来演	shéi;yv,vy lái;hm,mh yǎn;uy,yu	350
+谁来养	shéi;yv,vy lái;hm,mh yǎng;du,ud	230
+谁来找	shéi;yv,vy lái;hm,mh zhǎo;ug,gu	180
+谁来着	shéi;yv,vy lái;hm,mh zhe;ym,my	290
+谁来做	shéi;yv,vy lái;hm,mh zuò;rg,gr	390
+谁了么	shéi;yv,vy le;vg,gv me;ps,sp	150
+谁了呢	shéi;yv,vy le;vg,gv ne;kn,nk	200
+谁乐意	shéi;yv,vy lè;pv,vp yì;yx,xy	270
+谁厉害	shéi;yv,vy lì;iw,wi hài;bk,kb	430
+谁理你	shéi;yv,vy lǐ;wl,lw nǐ;re,er	280
+谁了解	shéi;yv,vy liǎo;vg,gv jiě;jn,nj	380
+谁骂谁	shéi;yv,vy mà;km,mk shéi;yv,vy	240
+谁买单	shéi;yv,vy mǎi;vt,tv dān;dz,zd	360
+谁买的	shéi;yv,vy mǎi;vt,tv de;bu,ub	310
+谁买了	shéi;yv,vy mǎi;vt,tv le;vg,gv	340
+谁没点	shéi;yv,vy méi;uy,yu diǎn;vh,hv	270
+谁没事	shéi;yv,vy méi;uy,yu shì;hu,uh	400
+谁每天	shéi;yv,vy měi;rm,mr tiān;hd,dh	230
+谁没有	shéi;yv,vy méi;uy,yu yǒu;yy	490
+谁明白	shéi;yv,vy míng;ry,yr bái;pr,rp	310
+谁拿的	shéi;yv,vy ná;hu,uh de;bu,ub	230
+谁哪个	shéi;yv,vy nǎ;kn,nk gè;ru,ur	210
+谁拿了	shéi;yv,vy ná;hu,uh le;vg,gv	360
+谁能把	shéi;yv,vy néng;sb,bs bǎ;ub,bu	410
+谁能保	shéi;yv,vy néng;sb,bs bǎo;rd,dr	110
+谁能比	shéi;yv,vy néng;sb,bs bǐ;bb	340
+谁能吃	shéi;yv,vy néng;sb,bs chī;kq,qk	180
+谁能带	shéi;yv,vy néng;sb,bs dài;sj,js,cj,jc	190
+谁能敌	shéi;yv,vy néng;sb,bs dí;uw,wu	230
+谁能懂	shéi;yv,vy néng;sb,bs dǒng;xd,dx	320
+谁能干	shéi;yv,vy néng;sb,bs gàn;hu,uh	170
+谁能给	shéi;yv,vy néng;sb,bs gěi;sh,hs	480
+谁能管	shéi;yv,vy néng;sb,bs guǎn;vg,gv	190
+谁能及	shéi;yv,vy néng;sb,bs jí;pv,vp	150
+谁能记	shéi;yv,vy néng;sb,bs jì;yj,jy,yy	30
+谁能接	shéi;yv,vy néng;sb,bs jiē;un,nu	120
+谁能说	shéi;yv,vy néng;sb,bs shuō;yd,dy	410
+谁能向	shéi;yv,vy néng;sb,bs xiàng;xk,kx	150
+谁能知	shéi;yv,vy néng;sb,bs zhī;uk,ku	180
+谁能做	shéi;yv,vy néng;sb,bs zuò;rg,gr	310
+谁尼玛	shéi;yv,vy ní;ub,bu mǎ;wm,mw	320
+谁怕谁	shéi;yv,vy pà;xb,bx shéi;yv,vy	410
+谁拍的	shéi;yv,vy pāi;ub,bu de;bu,ub	330
+谁排的	shéi;yv,vy pái;uf,fu de;bu,ub	130
+谁陪你	shéi;yv,vy péi;ek,ke nǐ;re,er	250
+谁陪我	shéi;yv,vy péi;ek,ke wǒ;ug,gu	300
+谁批准	shéi;yv,vy pī;ub,bu zhǔn;uv,vu	200
+谁漂亮	shéi;yv,vy piào;up,pu liang;wr,rw	280
+谁破坏	shéi;yv,vy pò;up,pu huài;tb,bt	250
+谁欺负	shéi;yv,vy qī;qq fù;db,bd	270
+谁欠谁	shéi;yv,vy qiàn;dr,rd shéi;yv,vy	300
+谁签字	shéi;yv,vy qiān;vq,qv zì;bz,zb	280
+谁清楚	shéi;yv,vy qīng;uq,qu chǔ;lp,pl,lz,zl	250
+谁请客	shéi;yv,vy qǐng;yq,qy kè;bg,gb	320
+谁去接	shéi;yv,vy qù;ts,st jiē;un,nu	160
+谁去呢	shéi;yv,vy qù;ts,st ne;kn,nk	220
+谁娶谁	shéi;yv,vy qǔ;qn,nq shéi;yv,vy	220
+谁去做	shéi;yv,vy qù;ts,st zuò;rg,gr	280
+谁让你	shéi;yv,vy ràng;yu,uy nǐ;re,er	500
+谁让您	shéi;yv,vy ràng;yu,uy nín;nx,xn	130
+谁让谁	shéi;yv,vy ràng;yu,uy shéi;yv,vy	220
+谁让他	shéi;yv,vy ràng;yu,uy tā;ry,yr	400
+谁让她	shéi;yv,vy ràng;yu,uy tā;ny,yn	330
+谁让我	shéi;yv,vy ràng;yu,uy wǒ;ug,gu	490
+谁人能	shéi;yv,vy rén;pn,np néng;sb,bs	290
+谁认识	shéi;yv,vy rèn;yr,ry shi;yv,vy	400
+谁人识	shéi;yv,vy rén;pn,np shí;yv,vy	260
+谁人知	shéi;yv,vy rén;pn,np zhī;uk,ku	320
+谁扔的	shéi;yv,vy rēng;un,nu de;bu,ub	240
+谁杀谁	shéi;yv,vy shā;ym,my,im,mi shéi;yv,vy	240
+谁上班	shéi;yv,vy shàng;uh,hu bān;ww,wu,uw	140
+谁审核	shéi;yv,vy shěn;bu,ub hé;mh,hm	250
+谁生病	shéi;yv,vy shēng;pw,wp bìng;bb	210
+谁生日	shéi;yv,vy shēng;pw,wp rì;kh,hk	210
+谁是爹	shéi;yv,vy shì;dz,zd diē;fd,df	190
+谁是狗	shéi;yv,vy shì;dz,zd gǒu;qj,jq	280
+谁是谁	shéi;yv,vy shì;dz,zd shéi;yv,vy	470
+谁是我	shéi;yv,vy shì;dz,zd wǒ;ug,gu	270
+谁使用	shéi;yv,vy shǐ;rl,lr yòng;yu,uy	280
+谁是主	shéi;yv,vy shì;dz,zd zhǔ;dw,wd	230
+谁是猪	shéi;yv,vy shì;dz,zd zhū;qv,vq	180
+谁收藏	shéi;yv,vy shōu;jw,wj cáng;ci,ic	130
+谁手机	shéi;yv,vy shǒu;ph,hp jī;mj,jm	170
+谁受益	shéi;yv,vy shòu;vy,yv yì;dm,md	380
+谁输了	shéi;yv,vy shū;iy,yi le;vg,gv	340
+谁谁是	shéi;yv,vy shéi;yv,vy shì;dz,zd	240
+谁谁谁	shéi;yv,vy shéi;yv,vy shéi;yv,vy	520
+谁说到	shéi;yv,vy shuō;yd,dy dào;vd,dv	80
+谁说的	shéi;yv,vy shuō;yd,dy de;bu,ub	500
+谁说过	shéi;yv,vy shuō;yd,dy guò;zc,cz	370
+谁说话	shéi;yv,vy shuō;yd,dy huà;yu,uy	340
+谁说谎	shéi;yv,vy shuō;yd,dy huǎng;yh,hy	140
+谁说来	shéi;yv,vy shuō;yd,dy lái;hm,mh	90
+谁说你	shéi;yv,vy shuō;yd,dy nǐ;re,er	270
+谁说女	shéi;yv,vy shuō;yd,dy nǚ;vp,pv	210
+谁说我	shéi;yv,vy shuō;yd,dy wǒ;ug,gu	380
+谁送的	shéi;yv,vy sòng;zg,gz de;bu,ub	330
+谁送我	shéi;yv,vy sòng;zg,gz wǒ;ug,gu	310
+谁他妈	shéi;yv,vy tā;ry,yr mā;nm,mn	420
+谁掏钱	shéi;yv,vy tāo;uf,fu,uu qián;jg,gj	270
+谁提的	shéi;yv,vy tí;uu de;bu,ub	290
+谁提供	shéi;yv,vy tí;uu gōng;rg,gr	310
+谁听谁	shéi;yv,vy tīng;kj,jk shéi;yv,vy	240
+谁同意	shéi;yv,vy tóng;xk,kx yì;yx,xy	200
+谁统一	shéi;yv,vy tǒng;si,is yī;h	170
+谁投资	shéi;yv,vy tóu;uy,yu zī;cb,bc	290
+谁玩过	shéi;yv,vy wán;wy,yw guò;zc,cz	280
+谁玩谁	shéi;yv,vy wán;wy,yw shéi;yv,vy	280
+谁为你	shéi;yv,vy wéi;ld,dl nǐ;re,er	290
+谁为谁	shéi;yv,vy wéi;ld,dl shéi;yv,vy	280
+谁为我	shéi;yv,vy wèi;ld,dl wǒ;ug,gu	250
+谁维修	shéi;yv,vy wéi;sv,vs xiū;rp,pr	130
+谁为主	shéi;yv,vy wéi;ld,dl zhǔ;dw,wd	230
+谁问的	shéi;yv,vy wèn;mk,km de;bu,ub	230
+谁污染	shéi;yv,vy wū;uk,ku rǎn;um,mu	320
+谁侮辱	shéi;yv,vy wǔ;rm,mr rǔ;ic,ci	160
+谁稀罕	shéi;yv,vy xī;hx,xh hǎn;gg	340
+谁喜欢	shéi;yv,vy xǐ;uk,ku huān;yq,qy	400
+谁洗碗	shéi;yv,vy xǐ;ux,xu wǎn;uw,wu	290
+谁先到	shéi;yv,vy xiān;ne,en dào;vd,dv	280
+谁先来	shéi;yv,vy xiān;ne,en lái;hm,mh	250
+谁先上	shéi;yv,vy xiān;ne,en shàng;uh,hu	250
+谁先说	shéi;yv,vy xiān;ne,en shuō;yd,dy	210
+谁先死	shéi;yv,vy xiān;ne,en sǐ;db,bd	310
+谁先走	shéi;yv,vy xiān;ne,en zǒu;tz,zt	270
+谁相伴	shéi;yv,vy xiāng;mm bàn;rb,br	130
+谁想到	shéi;yv,vy xiǎng;xx dào;vd,dv	440
+谁想的	shéi;yv,vy xiǎng;xx de;bu,ub	260
+谁想干	shéi;yv,vy xiǎng;xx gàn;hu,uh	140
+谁想看	shéi;yv,vy xiǎng;xx kàn;um,mu	240
+谁想买	shéi;yv,vy xiǎng;xx mǎi;vt,tv	210
+谁像你	shéi;yv,vy xiàng;rx,xr nǐ;re,er	210
+谁想去	shéi;yv,vy xiǎng;xx qù;ts,st	260
+谁像谁	shéi;yv,vy xiàng;rx,xr shéi;yv,vy	290
+谁相信	shéi;yv,vy xiāng;mm xìn;ry,yr	290
+谁想要	shéi;yv,vy xiǎng;xx yào;xn,nx	360
+谁晓得	shéi;yv,vy xiǎo;ry,yr de;rc,cr	350
+谁写的	shéi;yv,vy xiě;gy,yg de;bu,ub	430
+谁信啊	shéi;yv,vy xìn;ry,yr a;ka,ak	350
+谁信道	shéi;yv,vy xìn;ry,yr dào;zu,uz	160
+谁信呐	shéi;yv,vy xìn;ry,yr nà;kn,nk	170
+谁信呢	shéi;yv,vy xìn;ry,yr ne;kn,nk	260
+谁信呀	shéi;yv,vy xìn;ry,yr ya;ky,yk	170
+谁需要	shéi;yv,vy xū;ye,ey yào;xn,nx	360
+谁学得	shéi;yv,vy xué;dz,zd dé;rc,cr	50
+谁呀我	shéi;yv,vy ya;ky,yk wǒ;ug,gu	220
+谁演的	shéi;yv,vy yǎn;uy,yu de;bu,ub	330
+谁要的	shéi;yv,vy yào;xn,nx de;bu,ub	260
+谁要和	shéi;yv,vy yào;xn,nx hé;hk,kh	200
+谁要看	shéi;yv,vy yào;xn,nx kàn;um,mu	260
+谁要来	shéi;yv,vy yào;xn,nx lái;hm,mh	250
+谁要买	shéi;yv,vy yào;xn,nx mǎi;vt,tv	220
+谁要是	shéi;yv,vy yào;xn,nx shì;dz,zd	480
+谁也不	shéi;yv,vy yě;vu,uv bù;hx,xh	580
+谁也会	shéi;yv,vy yě;vu,uv huì;ry,yr	160
+谁也没	shéi;yv,vy yě;vu,uv méi;uy,yu	500
+谁也能	shéi;yv,vy yě;vu,uv néng;sb,bs	120
+谁也是	shéi;yv,vy yě;vu,uv shì;dz,zd	200
+谁也想	shéi;yv,vy yě;vu,uv xiǎng;xx	180
+谁也有	shéi;yv,vy yě;vu,uv yǒu;yy	170
+谁一个	shéi;yv,vy yí;h gè;ru,ur	300
+谁一起	shéi;yv,vy yì;h qǐ;zj,jz,zy,yz	280
+谁一天	shéi;yv,vy yì;h tiān;hd,dh	160
+谁赢了	shéi;yv,vy yíng;wf,fw,wb,bw le;vg,gv	390
+谁影响	shéi;yv,vy yǐng;jp,pj xiǎng;kx,xk	220
+谁用过	shéi;yv,vy yòng;yu,uy guò;zc,cz	460
+谁拥有	shéi;yv,vy yōng;uy,yu yǒu;yy	410
+谁有病	shéi;yv,vy yǒu;yy bìng;bb	230
+谁有发	shéi;yv,vy yǒu;yy fā;vp,pv	140
+谁有空	shéi;yv,vy yǒu;yy kòng;xg,gx	350
+谁有理	shéi;yv,vy yǒu;yy lǐ;wl,lw	320
+谁又能	shéi;yv,vy yòu;vn,nv néng;sb,bs	480
+谁有钱	shéi;yv,vy yǒu;yy qián;jg,gj	350
+谁与共	shéi;yv,vy yǔ;hv,vh gòng;cb,bc	280
+谁与谁	shéi;yv,vy yǔ;hv,vh shéi;yv,vy	290
+谁愿意	shéi;yv,vy yuàn;yx,xy yì;yx,xy	530
+谁允许	shéi;yv,vy yǔn;se,es xǔ;yw,wy	310
+谁再敢	shéi;yv,vy zài;hr,rh gǎn;ew,we	260
+谁在家	shéi;yv,vy zài;yt,ty jiā;bu,ub	200
+谁在叫	shéi;yv,vy zài;yt,ty jiào;kj,jk	150
+谁在看	shéi;yv,vy zài;yt,ty kàn;um,mu	230
+谁在买	shéi;yv,vy zài;yt,ty mǎi;vt,tv	330
+谁在卖	shéi;yv,vy zài;yt,ty mài;um,mu	220
+谁在那	shéi;yv,vy zài;yt,ty nà;de,ed	230
+谁在说	shéi;yv,vy zài;yt,ty shuō;yd,dy	280
+谁在玩	shéi;yv,vy zài;yt,ty wán;wy,yw	230
+谁在线	shéi;yv,vy zài;yt,ty xiàn;sg,gs	90
+谁在意	shéi;yv,vy zài;yt,ty yì;yx,xy	290
+谁在用	shéi;yv,vy zài;yt,ty yòng;yu,uy	310
+谁照顾	shéi;yv,vy zhào;vh,hv gù;iy,yi	290
+谁找你	shéi;yv,vy zhǎo;ug,gu nǐ;re,er	180
+谁挣钱	shéi;yv,vy zhèng;uv,vu qián;jg,gj	220
+谁值班	shéi;yv,vy zhí;rv,vr bān;ww,wu,uw	120
+谁知此	shéi;yv,vy zhī;uk,ku cǐ;vb,bv	170
+谁知道	shéi;yv,vy zhī;uk,ku dào;zu,uz	710
+谁值得	shéi;yv,vy zhí;rv,vr de;rc,cr	250
+谁制定	shéi;yv,vy zhì;nd,dn dìng;bz,zb	180
+谁执法	shéi;yv,vy zhí;uw,wu fǎ;uq,qu	280
+谁之过	shéi;yv,vy zhī;dv,vd guò;zc,cz	410
+谁知过	shéi;yv,vy zhī;uk,ku guò;zc,cz	70
+谁治理	shéi;yv,vy zhì;ut,tu lǐ;wl,lw	320
+谁知是	shéi;yv,vy zhī;uk,ku shì;dz,zd	300
+谁知我	shéi;yv,vy zhī;uk,ku wǒ;ug,gu	280
+谁知有	shéi;yv,vy zhī;uk,ku yǒu;yy	160
+谁之责	shéi;yv,vy zhī;dv,vd zé;fb,bf	210
+谁重要	shéi;yv,vy zhòng;ql,lq yào;xn,nx	280
+谁主导	shéi;yv,vy zhǔ;dw,wd dǎo;sc,cs	370
+谁主动	shéi;yv,vy zhǔ;dw,wd dòng;yl,ly	300
+谁主管	shéi;yv,vy zhǔ;dw,wd guǎn;vg,gv	370
+谁主张	shéi;yv,vy zhǔ;dw,wd zhāng;gi,ig	390
+谁追谁	shéi;yv,vy zhuī;zy,yz,zl,lz shéi;yv,vy	300
+谁走了	shéi;yv,vy zǒu;tz,zt le;vg,gv	240
+谁组队	shéi;yv,vy zǔ;sq,qs duì;er,re	170
+谁组织	shéi;yv,vy zǔ;sq,qs zhī;sv,vs	220
+谁最惨	shéi;yv,vy zuì;rq,qr cǎn;xc,cx	170
+谁最丑	shéi;yv,vy zuì;rq,qr chǒu;vu,uv	170
+谁最大	shéi;yv,vy zuì;rq,qr dà;hr,rh	230
+谁最高	shéi;yv,vy zuì;rq,qr gāo;wk,kw	260
+谁最好	shéi;yv,vy zuì;rq,qr hǎo;nz,zn	300
+谁最红	shéi;yv,vy zuì;rq,qr hóng;sg,gs	210
+谁最快	shéi;yv,vy zuì;rq,qr kuài;xy,yx	210
+谁最美	shéi;yv,vy zuì;rq,qr měi;dd	330
+谁最能	shéi;yv,vy zuì;rq,qr néng;sb,bs	280
+谁最牛	shéi;yv,vy zuì;rq,qr niú;pg,gp	270
+谁最强	shéi;yv,vy zuì;rq,qr qiáng;gs,sg	360
+谁最帅	shéi;yv,vy zuì;rq,qr shuài;uj,ju	310
+谁做的	shéi;yv,vy zuò;rg,gr de;bu,ub	410
+谁做饭	shéi;yv,vy zuò;rg,gr fàn;uf,fu	280
+谁做主	shéi;yv,vy zuò;rg,gr zhǔ;dw,wd	370
+说的谁	shuō;yd,dy de;bu,ub shéi;yv,vy	240
+说谁的	shuō;yd,dy shéi;yv,vy de;bu,ub	270
+说谁了	shuō;yd,dy shéi;yv,vy le;vg,gv	200
+说谁呢	shuō;yd,dy shéi;yv,vy ne;kn,nk	310
+思念谁	sī;tx,xt niàn;jx,xj shéi;yv,vy	260
+送给谁	sòng;zg,gz gěi;sh,hs shéi;yv,vy	350
+算谁的	suàn;vc,cv shéi;yv,vy de;bu,ub	370
+所以谁	suǒ;hj,jh yǐ;ur,ru shéi;yv,vy	380
+他是谁	tā;ry,yr shì;dz,zd shéi;yv,vy	490
+她是谁	tā;ny,yn shì;dz,zd shéi;yv,vy	450
+淘汰谁	táo;uf,fu,uu tài;ut,tu shéi;yv,vy	240
+讨厌谁	tǎo;yc,cy yàn;iq,qi shéi;yv,vy	340
+听谁的	tīng;kj,jk shéi;yv,vy de;bu,ub	440
+听谁说	tīng;kj,jk shéi;yv,vy shuō;yd,dy	330
+投给谁	tóu;uy,yu gěi;sh,hs shéi;yv,vy	330
+投靠谁	tóu;uy,yu kào;gf,fg shéi;yv,vy	210
+忘记谁	wàng;wx,xw jì;yj,jy,yy shéi;yv,vy	210
+忘了谁	wàng;wx,xw le;vg,gv shéi;yv,vy	280
+为了谁	wèi;ld,dl le;vg,gv shéi;yv,vy	430
+为谁开	wéi;ld,dl shéi;yv,vy kāi;hc,ch	260
+为谁留	wéi;ld,dl shéi;yv,vy liú;mt,tm	160
+为谁落	wéi;ld,dl shéi;yv,vy luò;cl,lc	180
+为谁忙	wéi;ld,dl shéi;yv,vy máng;xw,wx	240
+为谁去	wéi;ld,dl shéi;yv,vy qù;ts,st	90
+问是谁	wèn;mk,km shì;dz,zd shéi;yv,vy	350
+问谁来	wèn;mk,km shéi;yv,vy lái;hm,mh	90
+问谁能	wèn;mk,km shéi;yv,vy néng;sb,bs	220
+问谁是	wèn;mk,km shéi;yv,vy shì;dz,zd	320
+问谁在	wèn;mk,km shéi;yv,vy zài;yt,ty	180
+问有谁	wèn;mk,km yǒu;yy shéi;yv,vy	270
+我爱谁	wǒ;ug,gu ài;vy,yv shéi;yv,vy	200
+我和谁	wǒ;ug,gu hé;hk,kh shéi;yv,vy	300
+我骂谁	wǒ;ug,gu mà;km,mk shéi;yv,vy	160
+我怕谁	wǒ;ug,gu pà;xb,bx shéi;yv,vy	340
+我是谁	wǒ;ug,gu shì;dz,zd shéi;yv,vy	550
+我问谁	wǒ;ug,gu wèn;mk,km shéi;yv,vy	240
+我像谁	wǒ;ug,gu xiàng;rx,xr shéi;yv,vy	120
+无论谁	wú;hy,yh lùn;yl,ly shéi;yv,vy	450
+喜欢谁	xǐ;uk,ku huān;yq,qy shéi;yv,vy	460
+吓唬谁	xià;kx,xk hu;kh,hk shéi;yv,vy	220
+先救谁	xiān;ne,en jiù;qw,wq shéi;yv,vy	380
+想起谁	xiǎng;xx qǐ;zj,jz,zy,yz shéi;yv,vy	340
+像是谁	xiàng;rx,xr shì;dz,zd shéi;yv,vy	190
+想谁的	xiǎng;xx shéi;yv,vy de;bu,ub	100
+想谁呢	xiǎng;xx shéi;yv,vy ne;kn,nk	90
+向谁说	xiàng;xk,kx shéi;yv,vy shuō;yd,dy	230
+向谁诉	xiàng;xk,kx shéi;yv,vy sù;yi,iy	210
+相信谁	xiāng;mm xìn;ry,yr shéi;yv,vy	380
+想要谁	xiǎng;xx yào;xn,nx shéi;yv,vy	190
+想着谁	xiǎng;xx zhe;ym,my shéi;yv,vy	250
+写给谁	xiě;gy,yg gěi;sh,hs shéi;yv,vy	310
+需要谁	xū;ye,ey yào;xn,nx shéi;yv,vy	250
+选择谁	xuǎn;zx,xz zé;uf,fu shéi;yv,vy	440
+也没谁	yě;vu,uv méi;uy,yu shéi;yv,vy	300
+依靠谁	yī;ry,yr kào;gf,fg shéi;yv,vy	320
+依赖谁	yī;ry,yr lài;uf,fu shéi;yv,vy	190
+因为谁	yīn;kd,dk wèi;ld,dl shéi;yv,vy	420
+用谁的	yòng;yu,uy shéi;yv,vy de;bu,ub	310
+又被谁	yòu;vn,nv bèi;yp,py shéi;yv,vy	220
+又是谁	yòu;vn,nv shì;dz,zd shéi;yv,vy	470
+有谁把	yǒu;yy shéi;yv,vy bǎ;ub,bu	180
+有谁家	yǒu;yy shéi;yv,vy jiā;bu,ub	200
+有谁看	yǒu;yy shéi;yv,vy kàn;um,mu	240
+由谁来	yóu;tu,ut shéi;yv,vy lái;hm,mh	470
+有谁来	yǒu;yy shéi;yv,vy lái;hm,mh	310
+有谁怜	yǒu;yy shéi;yv,vy lián;xl,lx	280
+优谁劣	yōu;ry,yr shéi;yv,vy liè;ul,lu	10
+有谁呢	yǒu;yy shéi;yv,vy ne;kn,nk	300
+有谁能	yǒu;yy shéi;yv,vy néng;sb,bs	540
+又谁能	yòu;vn,nv shéi;yv,vy néng;sb,bs	160
+有谁是	yǒu;yy shéi;yv,vy shì;dz,zd	310
+有谁问	yǒu;yy shéi;yv,vy wèn;mk,km	30
+有谁也	yǒu;yy shéi;yv,vy yě;vu,uv	150
+有谁知	yǒu;yy shéi;yv,vy zhī;uk,ku	350
+又谁知	yòu;vn,nv shéi;yv,vy zhī;uk,ku	240
+又有谁	yòu;vn,nv yǒu;yy shéi;yv,vy	460
+遇到谁	yù;zy,yz dào;vd,dv shéi;yv,vy	320
+遇见谁	yù;zy,yz jiàn;xe,ex shéi;yv,vy	350
+与谁共	yǔ;hv,vh shéi;yv,vy gòng;cb,bc	170
+与谁同	yǔ;hv,vh shéi;yv,vy tóng;xk,kx	240
+在等谁	zài;yt,ty děng;vs,sv shéi;yv,vy	280
+在和谁	zài;yt,ty hé;hk,kh shéi;yv,vy	260
+在乎谁	zài;yt,ty hū;pd,dp shéi;yv,vy	290
+在谁家	zài;yt,ty shéi;yv,vy jiā;bu,ub	270
+怎么谁	zěn;vx,xv me;ps,sp shéi;yv,vy	180
+照顾谁	zhào;vh,hv gù;iy,yi shéi;yv,vy	200
+找谁啊	zhǎo;ug,gu shéi;yv,vy a;ka,ak	290
+找谁帮	zhǎo;ug,gu shéi;yv,vy bāng;bj,jb	50
+招谁了	zhāo;uv,vu shéi;yv,vy le;vg,gv	190
+找谁呀	zhǎo;ug,gu shéi;yv,vy ya;ky,yk	190
+找谁做	zhǎo;ug,gu shéi;yv,vy zuò;rg,gr	250
+这是谁	zhè;zw,wz shì;dz,zd shéi;yv,vy	480
+这谁啊	zhè;zw,wz shéi;yv,vy a;ka,ak	300
+这谁呀	zhè;zw,wz shéi;yv,vy ya;ky,yk	210
+针对谁	zhēn;ju,uj duì;yc,cy shéi;yv,vy	440
+支持谁	zhī;uy,yu chí;us,su shéi;yv,vy	390
+知道谁	zhī;uk,ku dào;zu,uz shéi;yv,vy	440
+指望谁	zhǐ;uv,vu wàng;ww shéi;yv,vy	310
+只有谁	zhǐ;kb,bk yǒu;yy shéi;yv,vy	320
+转给谁	zhuǎn;iv,vi gěi;sh,hs shéi;yv,vy	190
+资料谁	zī;cb,bc liào;md,dm shéi;yv,vy	210
+最后谁	zuì;rq,qr hòu;ik,ki shéi;yv,vy	400
+爱谁谁吧	ài;vy,yv shéi;yv,vy shéi;yv,vy ba;kb,bk	29
+暗恋过谁	àn;ry,yr liàn;yx,xy guò;zc,cz shéi;yv,vy	1
+白云谁侣	bái;pr,rp yún;es,se shéi;yv,vy lǚ;rl,lr	1
+被谁抛弃	bèi;yp,py shéi;yv,vy pāo;ul,lu qì;wc,cw	33
+被谁杀了	bèi;yp,py shéi;yv,vy shā;ym,my,im,mi le;vg,gv	14
+被谁调戏	bèi;yp,py shéi;yv,vy tiáo;yv,vy xì;yg,gy	1
+比谁都多	bǐ;bb shéi;yv,vy dōu;ve,ev duō;xx	35
+比谁都快	bǐ;bb shéi;yv,vy dōu;ve,ev kuài;xy,yx	47
+变成了谁	biàn;yy chéng;wv,vw le;vg,gv shéi;yv,vy	23
+不比谁弱	bù;hx,xh bǐ;bb shéi;yv,vy ruò;gu,ug	6
+不嘲笑谁	bù;hx,xh cháo;ki,ik xiào;vy,yv shéi;yv,vy	1
+不怀疑谁	bù;hx,xh huái;xb,bx yí;bp,pb,bz,zb shéi;yv,vy	1
+不知道谁	bù;hx,xh zhī;uk,ku dào;zu,uz shéi;yv,vy	60
+猜我是谁	cāi;qq wǒ;ug,gu shì;dz,zd shéi;yv,vy	31
+曾共谁倚	céng;dr,rd gòng;cb,bc shéi;yv,vy yǐ;rq,qr	1
+唱给谁听	chàng;ki,ik gěi;sh,hs shéi;yv,vy tīng;kj,jk	19
+出自谁手	chū;iu,ui zì;pm,mp shéi;yv,vy shǒu;ph,hp	31
+此恨谁知	cǐ;vb,bv hèn;xg,gx shéi;yv,vy zhī;uk,ku	6
+此情谁会	cǐ;vb,bv qíng;xq,qx shéi;yv,vy huì;ry,yr	1
+此情谁托	cǐ;vb,bv qíng;xq,qx shéi;yv,vy tuō;uq,qu	1
+逮谁咬谁	dǎi;zl,lz shéi;yv,vy yǎo;kj,jk shéi;yv,vy	23
+但谁曾想	dàn;rd,dr shéi;yv,vy céng;dr,rd xiǎng;xx	15
+当年谁种	dāng;xz,zx nián;ru,ur shéi;yv,vy zhǒng;hv,vh	1
+当是谁呢	dàng;xz,zx shì;dz,zd shéi;yv,vy ne;kn,nk	1
+到底投谁	dào;vd,dv dǐ;gu,ug tóu;uy,yu shéi;yv,vy	1
+的你和谁	de;bu,ub nǐ;re,er hé;hk,kh shéi;yv,vy	9
+得罪了谁	dé;rc,cr zuì;sf,fs le;vg,gv shéi;yv,vy	36
+都谁能来	dōu;ve,ev shéi;yv,vy néng;sb,bs lái;hm,mh	1
+都谁在啊	dōu;ve,ev shéi;yv,vy zài;yt,ty a;ka,ak	1
+都有谁了	dōu;ve,ev yǒu;yy shéi;yv,vy le;vg,gv	1
+都有谁去	dōu;ve,ev yǒu;yy shéi;yv,vy qù;ts,st	8
+都有谁在	dōu;ve,ev yǒu;yy shéi;yv,vy zài;yt,ty	1
+都有些谁	dōu;ve,ev yǒu;yy xiē;ce,ec shéi;yv,vy	15
+对不起谁	duì;yc,cy bù;hx,xh qǐ;zj,jz,zy,yz shéi;yv,vy	42
+对谁都好	duì;yc,cy shéi;yv,vy dōu;ve,ev hǎo;nz,zn	40
+蛾眉谁妒	é;iw,wi méi;um,mu shéi;yv,vy dù;nh,hn	1
+发给谁了	fā;vp,pv gěi;sh,hs shéi;yv,vy le;vg,gv	1
+翻谁牌子	fān;fy,yf shéi;yv,vy pái;pb,bp zi;lh,hl	4
+飞傍谁家	fēi;vp,pv bàng;rp,pr shéi;yv,vy jiā;bu,ub	1
+非谁不可	fēi;uh,hu shéi;yv,vy bù;hx,xh kě;dk,kd	26
+飞向谁家	fēi;vp,pv xiàng;xk,kx shéi;yv,vy jiā;bu,ub	11
+分不出谁	fēn;bd,db bù;hx,xh chū;iu,ui shéi;yv,vy	22
+分付他谁	fēn;bd,db fù;rc,cr tā;ry,yr shéi;yv,vy	1
+夫谁畏惧	fū;er,re shéi;yv,vy wèi;ty,yt jù;xj,jx	6
+该归谁管	gāi;yh,hy guī;uz,zu shéi;yv,vy guǎn;vg,gv	17
+该相信谁	gāi;yh,hy xiāng;mm xìn;ry,yr shéi;yv,vy	38
+给别人谁	gěi;sh,hs bié;ld,dl rén;pn,np shéi;yv,vy	4
+给谁看呢	gěi;sh,hs shéi;yv,vy kàn;um,mu ne;kn,nk	41
+给谁买呢	gěi;sh,hs shéi;yv,vy mǎi;vt,tv ne;kn,nk	1
+跟谁赌气	gēn;zg,gz shéi;yv,vy dǔ;bv,vb qì;rv,vr	14
+跟谁俩呢	gēn;zg,gz shéi;yv,vy liǎ;rl,lr ne;kn,nk	22
+跟谁聊呢	gēn;zg,gz shéi;yv,vy liáo;em,me ne;kn,nk	8
+跟谁有仇	gēn;zg,gz shéi;yv,vy yǒu;yy chóu;rj,jr	29
+更为谁羞	gēng;hi,ih wéi;ld,dl shéi;yv,vy xiū;yi,iy	6
+更喜欢谁	gèng;hi,ih xǐ;uk,ku huān;yq,qy shéi;yv,vy	46
+更有谁知	gèng;hi,ih yǒu;yy shéi;yv,vy zhī;uk,ku	1
+共谁同航	gòng;cb,bc shéi;yv,vy tóng;xk,kx háng;vk,kv	28
+关心过谁	guān;dt,td xīn;dg,gd guò;zc,cz shéi;yv,vy	1
+归谁管啊	guī;uz,zu shéi;yv,vy guǎn;vg,gv a;ka,ak	6
+哈谁知道	hā;kh,hk shéi;yv,vy zhī;uk,ku dào;zu,uz	16
+还有那谁	hái;zb,bz yǒu;yy nà;de,ed shéi;yv,vy	21
+还有谁了	hái;zb,bz yǒu;yy shéi;yv,vy le;vg,gv	14
+还有谁去	hái;zb,bz yǒu;yy shéi;yv,vy qù;ts,st	25
+还有谁在	hái;zb,bz yǒu;yy shéi;yv,vy zài;yt,ty	1
+孩子像谁	hái;zh,hz zi;lh,hl xiàng;rx,xr shéi;yv,vy	17
+和谁交往	hé;hk,kh shéi;yv,vy jiāo;wf,fw wǎng;rv,vr	26
+和谁结婚	hé;hk,kh shéi;yv,vy jié;sj,js hūn;nh,hn	42
+和谁聊了	hé;hk,kh shéi;yv,vy liáo;em,me le;vg,gv	24
+和谁聊呢	hé;hk,kh shéi;yv,vy liáo;em,me ne;kn,nk	1
+和谁聊天	hé;hk,kh shéi;yv,vy liáo;em,me tiān;hd,dh	29
+和谁去的	hé;hk,kh shéi;yv,vy qù;ts,st de;bu,ub	20
+和谁去了	hé;hk,kh shéi;yv,vy qù;ts,st le;vg,gv	12
+和谁玩呢	hé;hk,kh shéi;yv,vy wán;wy,yw ne;kn,nk	1
+和谁一起	hé;hk,kh shéi;yv,vy yì;h qǐ;zj,jz,zy,yz	51
+和谁在家	hé;hk,kh shéi;yv,vy zài;yt,ty jiā;bu,ub	1
+和谁在聊	hé;hk,kh shéi;yv,vy zài;yt,ty liáo;em,me	1
+花落谁家	huā;ch,hc luò;cl,lc shéi;yv,vy jiā;bu,ub	58
+会是谁呢	huì;ry,yr shì;dz,zd shéi;yv,vy ne;kn,nk	48
+会选择谁	huì;ry,yr xuǎn;zx,xz zé;uf,fu shéi;yv,vy	38
+寂寞谁同	jì;bu,ub mò;bm,mb shéi;yv,vy tóng;xk,kx	1
+见谁秒谁	jiàn;xe,ex shéi;yv,vy miǎo;hu,uh shéi;yv,vy	23
+解组谁逼	jiě;jn,nj zǔ;sq,qs shéi;yv,vy bī;zt,tz	13
+今倩谁温	jīn;rv,vr qiàn;rq,qr shéi;yv,vy wēn;um,mu	6
+今谁存者	jīn;rv,vr shéi;yv,vy cún;yz,zy zhě;lr,rl	8
+就给谁吃	jiù;jy,yj gěi;sh,hs shéi;yv,vy chī;kq,qk	9
+就卖给谁	jiù;jy,yj mài;um,mu gěi;sh,hs shéi;yv,vy	22
+绝艳谁怜	jué;ss yàn;fs,sf shéi;yv,vy lián;xl,lx	4
+君谁与守	jūn;yk,ky shéi;yv,vy yǔ;hv,vh shǒu;bc,cb	1
+开口谁亲	kāi;hc,ch kǒu;uv,vu shéi;yv,vy qīn;lm,ml	22
+看不出谁	kàn;um,mu bù;hx,xh chū;iu,ui shéi;yv,vy	26
+看不惯谁	kàn;um,mu bù;hx,xh guàn;xg,gx shéi;yv,vy	28
+看不起谁	kàn;um,mu bù;hx,xh qǐ;zj,jz,zy,yz shéi;yv,vy	34
+看不清谁	kàn;um,mu bu;hx,xh qīng;uq,qu shéi;yv,vy	16
+看出来谁	kàn;um,mu chū;iu,ui lái;hm,mh shéi;yv,vy	30
+看得起谁	kàn;um,mu de;rc,cr qǐ;zj,jz,zy,yz shéi;yv,vy	21
+看看谁先	kàn;um,mu kàn;um,mu shéi;yv,vy xiān;ne,en	1
+看看谁硬	kàn;um,mu kàn;um,mu shéi;yv,vy yìng;ug,gu	1
+看谁都像	kàn;um,mu shéi;yv,vy dōu;ve,ev xiàng;rx,xr	34
+看谁先得	kàn;um,mu shéi;yv,vy xiān;ne,en dé;rc,cr	1
+看谁先死	kàn;um,mu shéi;yv,vy xiān;ne,en sǐ;db,bd	1
+可谁想到	kě;dk,kd shéi;yv,vy xiǎng;xx dào;vd,dv	28
+可谁知道	kě;dk,kd shéi;yv,vy zhī;uk,ku dào;zu,uz	42
+离不开谁	lí;wn,nw bù;hx,xh kāi;hc,ch shéi;yv,vy	1
+帘影谁摇	lián;xj,jx yǐng;jp,pj shéi;yv,vy yáo;uf,fu,uu	6
+鹿死谁手	lù;gb,bg sǐ;db,bd shéi;yv,vy shǒu;ph,hp	296
+卖给了谁	mài;um,mu gěi;sh,hs le;vg,gv shéi;yv,vy	30
+卖给谁了	mài;um,mu gěi;sh,hs shéi;yv,vy le;vg,gv	1
+满庭谁扫	mǎn;ul,lu tíng;gt,tg shéi;yv,vy sǎo;uz,zu	1
+没看好谁	méi;uy,yu kàn;um,mu hǎo;nz,zn shéi;yv,vy	1
+明年谁健	míng;ry,yr nián;ru,ur shéi;yv,vy jiàn;rj,jr	6
+名之者谁	míng;xk,kx zhī;dv,vd zhě;lr,rl shéi;yv,vy	14
+莫敢谁何	mò;cd,dc gǎn;ew,we shéi;yv,vy hé;rk,kr	13
+莫之谁何	mò;cd,dc zhī;dv,vd shéi;yv,vy hé;rk,kr	1
+那个谁谁	nà;de,ed gè;ru,ur shéi;yv,vy shéi;yv,vy	39
+那是谁的	nà;de,ed shì;dz,zd shéi;yv,vy de;bu,ub	1
+那是谁了	nà;de,ed shì;dz,zd shéi;yv,vy le;vg,gv	11
+那谁到了	nà;de,ed shéi;yv,vy dào;vd,dv le;vg,gv	1
+那谁谁谁	nà;de,ed shéi;yv,vy shéi;yv,vy shéi;yv,vy	45
+那谁知道	nà;de,ed shéi;yv,vy zhī;uk,ku dào;zu,uz	28
+能代表谁	néng;sb,bs dài;ry,yr biǎo;fy,yf shéi;yv,vy	16
+你猜是谁	nǐ;re,er cāi;qq shì;dz,zd shéi;yv,vy	28
+你跟谁过	nǐ;re,er gēn;zg,gz shéi;yv,vy guò;zc,cz	1
+你跟谁俩	nǐ;re,er gēn;zg,gz shéi;yv,vy liǎ;rl,lr	9
+你管他谁	nǐ;re,er guǎn;vg,gv tā;ry,yr shéi;yv,vy	1
+你和谁过	nǐ;re,er hé;hk,kh shéi;yv,vy guò;zc,cz	1
+你觉得谁	nǐ;re,er jué;dj,jd de;rc,cr shéi;yv,vy	46
+你看好谁	nǐ;re,er kàn;um,mu hǎo;nz,zn shéi;yv,vy	34
+你骂谁的	nǐ;re,er mà;km,mk shéi;yv,vy de;bu,ub	1
+你买的谁	nǐ;re,er mǎi;vt,tv de;bu,ub shéi;yv,vy	1
+你买了谁	nǐ;re,er mǎi;vt,tv le;vg,gv shéi;yv,vy	1
+你们俩谁	nǐ;re,er men;rm,mr liǎ;rl,lr shéi;yv,vy	22
+你能对谁	nǐ;re,er néng;sb,bs duì;yc,cy shéi;yv,vy	1
+你认识谁	nǐ;re,er rèn;yr,ry shi;yv,vy shéi;yv,vy	27
+你是谁啦	nǐ;re,er shì;dz,zd shéi;yv,vy la;kl,lk	4
+你是谁了	nǐ;re,er shì;dz,zd shéi;yv,vy le;vg,gv	28
+你是谁么	nǐ;re,er shì;dz,zd shéi;yv,vy me;ps,sp	4
+你是谁呀	nǐ;re,er shì;dz,zd shéi;yv,vy ya;ky,yk	36
+你谁啊你	nǐ;re,er shéi;yv,vy a;ka,ak nǐ;re,er	28
+你谁都怕	nǐ;re,er shéi;yv,vy dōu;ve,ev pà;xb,bx	1
+你谁一个	nǐ;re,er shéi;yv,vy yí;h gè;ru,ur	1
+你说谁的	nǐ;re,er shuō;yd,dy shéi;yv,vy de;bu,ub	1
+你为了谁	nǐ;re,er wèi;ld,dl le;vg,gv shéi;yv,vy	17
+你稀罕谁	nǐ;re,er xī;hx,xh hǎn;gg shéi;yv,vy	1
+你喜欢谁	nǐ;re,er xǐ;uk,ku huān;yq,qy shéi;yv,vy	42
+你先救谁	nǐ;re,er xiān;ne,en jiù;qw,wq shéi;yv,vy	44
+你想要谁	nǐ;re,er xiǎng;xx yào;xn,nx shéi;yv,vy	17
+你又是谁	nǐ;re,er yòu;vn,nv shì;dz,zd shéi;yv,vy	30
+你遇见谁	nǐ;re,er yù;zy,yz jiàn;xe,ex shéi;yv,vy	43
+你在想谁	nǐ;re,er zài;yt,ty xiǎng;xx shéi;yv,vy	9
+你找谁呀	nǐ;re,er zhǎo;ug,gu shéi;yv,vy ya;ky,yk	13
+你支持谁	nǐ;re,er zhī;uy,yu chí;us,su shéi;yv,vy	35
+你知道谁	nǐ;re,er zhī;uk,ku dào;zu,uz shéi;yv,vy	30
+哦那个谁	ó;kw,wk nà;de,ed gè;ru,ur shéi;yv,vy	11
+凭谁妙笔	píng;rj,jr shéi;yv,vy miào;nu,un bǐ;vm,mv	1
+其谁从焉	qí;gb,bg shéi;yv,vy cóng;rr yān;vh,hv	9
+其谁知之	qí;gb,bg shéi;yv,vy zhī;uk,ku zhī;dv,vd	4
+倩谁摘取	qiàn;rq,qr shéi;yv,vy zhāi;ug,gu qǔ;ey,ye	1
+瞧不起谁	qiáo;mj,jm bù;hx,xh qǐ;zj,jz,zy,yz shéi;yv,vy	35
+清韵谁敲	qīng;uq,qu yùn;yy shéi;yv,vy qiāo;gp,pg,gy,yg	4
+认不出谁	rèn;yr,ry bù;hx,xh chū;iu,ui shéi;yv,vy	8
+人谁无过	rén;pn,np shéi;yv,vy wú;hy,yh guò;zc,cz	33
+人在谁边	rén;pn,np zài;yt,ty shéi;yv,vy biān;zl,lz	12
+舍你其谁	shě;ru,ur nǐ;re,er qí;gb,bg shéi;yv,vy	1
+舍他其谁	shě;ru,ur tā;ry,yr qí;gb,bg shéi;yv,vy	25
+舍我复谁	shě;ru,ur wǒ;ug,gu fù;rw,wr shéi;yv,vy	1
+舍我其谁	shě;ru,ur wǒ;ug,gu qí;gb,bg shéi;yv,vy	54
+生父是谁	shēng;pw,wp fù;bi,ib shì;dz,zd shéi;yv,vy	27
+生母是谁	shēng;pw,wp mǔ;kd,dk shì;dz,zd shéi;yv,vy	24
+师父是谁	shī;uj,ju fu;bi,ib shì;dz,zd shéi;yv,vy	23
+是输给谁	shì;dz,zd shū;iy,yi gěi;sh,hs shéi;yv,vy	1
+是谁的错	shì;dz,zd shéi;yv,vy de;bu,ub cuò;jx,xj	46
+是谁的锅	shì;dz,zd shéi;yv,vy de;bu,ub guō;jn,nj	31
+是谁照的	shì;dz,zd shéi;yv,vy zhào;vh,hv de;bu,ub	13
+书谁看过	shū;vv shéi;yv,vy kàn;um,mu guò;zc,cz	1
+谁伴孤吟	shéi;yv,vy bàn;rb,br gū;zg,gz yín;kj,jk	1
+谁帮帮我	shéi;yv,vy bāng;bj,jb bāng;bj,jb wǒ;ug,gu	41
+谁帮我收	shéi;yv,vy bāng;bj,jb wǒ;ug,gu shōu;jw,wj	1
+谁帮我找	shéi;yv,vy bāng;bj,jb wǒ;ug,gu zhǎo;ug,gu	21
+谁比得上	shéi;yv,vy bǐ;bb dé;rc,cr shàng;uh,hu	26
+谁比较好	shéi;yv,vy bǐ;bb jiào;ij,ji hǎo;nz,zn	29
+谁比谁强	shéi;yv,vy bǐ;bb shéi;yv,vy qiáng;gs,sg	31
+谁比我帅	shéi;yv,vy bǐ;bb wǒ;ug,gu shuài;uj,ju	1
+谁不爱呢	shéi;yv,vy bú;hx,xh ài;vy,yv ne;kn,nk	43
+谁不懂啊	shéi;yv,vy bù;hx,xh dǒng;xd,dx a;ka,ak	21
+谁不会啊	shéi;yv,vy bú;hx,xh huì;ry,yr a;ka,ak	39
+谁不理你	shéi;yv,vy bù;hx,xh lǐ;wl,lw nǐ;re,er	1
+谁不欠谁	shéi;yv,vy bú;hx,xh qiàn;dr,rd shéi;yv,vy	1
+谁不是的	shéi;yv,vy bú;hx,xh shì;dz,zd de;bu,ub	8
+谁不是有	shéi;yv,vy bú;hx,xh shì;dz,zd yǒu;yy	1
+谁不信呢	shéi;yv,vy bú;hx,xh xìn;ry,yr ne;kn,nk	1
+谁不要脸	shéi;yv,vy bú;hx,xh yào;xn,nx liǎn;yq,qy	1
+谁不着觉	shéi;yv,vy bù;hx,xh zhuó;ym,my jué;dj,jd	8
+谁曾想到	shéi;yv,vy céng;dr,rd xiǎng;xx dào;vd,dv	36
+谁曾想过	shéi;yv,vy céng;dr,rd xiǎng;xx guò;zc,cz	22
+谁唱的了	shéi;yv,vy chàng;ki,ik de;bu,ub le;vg,gv	13
+谁吃的饭	shéi;yv,vy chī;kq,qk de;bu,ub fàn;uf,fu	1
+谁处对象	shéi;yv,vy chù;wb,bw duì;yc,cy xiàng;du,ud	11
+谁传道之	shéi;yv,vy chuán;rv,vr dào;zu,uz zhī;dv,vd	19
+谁穿谁美	shéi;yv,vy chuān;xy,yx shéi;yv,vy měi;dd	15
+谁打开的	shéi;yv,vy dǎ;ud,du kāi;hc,ch de;bu,ub	8
+谁搭理你	shéi;yv,vy dā;uh,hu lǐ;wl,lw nǐ;re,er	21
+谁大谁小	shéi;yv,vy dà;hr,rh shéi;yv,vy xiǎo;gp,pg	37
+谁带孩子	shéi;yv,vy dài;sj,js,cj,jc hái;zh,hz zi;lh,hl	26
+谁的爱情	shéi;yv,vy de;bu,ub ài;vy,yv qíng;xq,qx	25
+谁的车身	shéi;yv,vy de;bu,ub chē;hv,vh shēn;zp,pz	1
+谁的初吻	shéi;yv,vy de;bu,ub chū;yd,dy wěn;kw,wk	1
+谁的蛋糕	shéi;yv,vy de;bu,ub dàn;pi,ip,zi,iz gāo;mg,gm	25
+谁的地方	shéi;yv,vy de;bu,ub dì;ty,yt fāng;dw,wd	1
+谁的电话	shéi;yv,vy de;bu,ub diàn;rg,gr huà;yu,uy	34
+谁的电脑	shéi;yv,vy de;bu,ub diàn;rg,gr nǎo;yx,xy	1
+谁的儿子	shéi;yv,vy de;bu,ub ér;pg,gp zi;lh,hl	33
+谁的房子	shéi;yv,vy de;bu,ub fáng;hf,fh zi;lh,hl	21
+谁的粉丝	shéi;yv,vy de;bu,ub fěn;mf,fm sī;sh,hs	38
+谁的父母	shéi;yv,vy de;bu,ub fù;bi,ib mǔ;kd,dk	28
+谁的功劳	shéi;yv,vy de;bu,ub gōng;gl,lg láo;cl,lc	31
+谁的故事	shéi;yv,vy de;bu,ub gù;gw,wg shì;hu,uh	35
+谁的孩子	shéi;yv,vy de;bu,ub hái;zh,hz zi;lh,hl	42
+谁的好啊	shéi;yv,vy de;bu,ub hǎo;nz,zn a;ka,ak	1
+谁的好看	shéi;yv,vy de;bu,ub hǎo;nz,zn kàn;um,mu	13
+谁的历史	shéi;yv,vy de;bu,ub lì;il,li shǐ;ki,ik	37
+谁的妈妈	shéi;yv,vy de;bu,ub mā;nm,mn ma;nm,mn	21
+谁的名片	shéi;yv,vy de;bu,ub míng;xk,kx piàn;pu,up	1
+谁的名字	shéi;yv,vy de;bu,ub míng;xk,kx zì;bz,zb	46
+谁的女儿	shéi;yv,vy de;bu,ub nǚ;vp,pv ér;pg,gp	29
+谁的皮肤	shéi;yv,vy de;bu,ub pí;vp,pv fū;yf,fy	20
+谁的妻子	shéi;yv,vy de;bu,ub qī;un,nu zǐ;lh,hl	21
+谁的青春	shéi;yv,vy de;bu,ub qīng;fy,yf chūn;sr,rs	56
+谁的人生	shéi;yv,vy de;bu,ub rén;pn,np shēng;pw,wp	43
+谁的身体	shéi;yv,vy de;bu,ub shēn;zp,pz tǐ;rb,br	26
+谁的生活	shéi;yv,vy de;bu,ub shēng;pw,wp huó;uu	38
+谁的声音	shéi;yv,vy de;bu,ub shēng;uu yīn;lr,rl	34
+谁的手机	shéi;yv,vy de;bu,ub shǒu;ph,hp jī;mj,jm	35
+谁的手里	shéi;yv,vy de;bu,ub shǒu;ph,hp lǐ;rt,tr	37
+谁的问题	shéi;yv,vy de;bu,ub wèn;mk,km tí;uy,yu	52
+谁的眼睛	shéi;yv,vy de;bu,ub yǎn;mg,gm jīng;mq,qm	26
+谁的眼泪	shéi;yv,vy de;bu,ub yǎn;mg,gm lèi;um,mu	32
+谁的造型	shéi;yv,vy de;bu,ub zào;zg,gz xíng;xt,tx	21
+谁的最好	shéi;yv,vy de;bu,ub zuì;rq,qr hǎo;nz,zn	15
+谁顶得住	shéi;yv,vy dǐng;dy,yd dé;rc,cr zhù;rv,vr	29
+谁懂我心	shéi;yv,vy dǒng;xd,dx wǒ;ug,gu xīn;dg,gd	1
+谁都不服	shéi;yv,vy dōu;ve,ev bù;hx,xh fú;yy	32
+谁都不理	shéi;yv,vy dōu;ve,ev bù;hx,xh lǐ;wl,lw	35
+谁都不傻	shéi;yv,vy dōu;ve,ev bù;hx,xh shǎ;rw,wr	36
+谁都认识	shéi;yv,vy dōu;ve,ev rèn;yr,ry shi;yv,vy	30
+谁多谁少	shéi;yv,vy duō;xx shéi;yv,vy shǎo;xp,px	36
+谁饿肚子	shéi;yv,vy è;uw,wu dǔ;yt,ty zi;lh,hl	1
+谁发明的	shéi;yv,vy fā;vp,pv míng;ry,yr de;bu,ub	1
+谁负得起	shéi;yv,vy fù;db,bd dé;rc,cr qǐ;zj,jz,zy,yz	1
+谁负刚肠	shéi;yv,vy fù;db,bd gāng;gd,dg cháng;yn,ny	1
+谁负了谁	shéi;yv,vy fù;db,bd le;vg,gv shéi;yv,vy	19
+谁负责啊	shéi;yv,vy fù;db,bd zé;fb,bf a;ka,ak	26
+谁该负责	shéi;yv,vy gāi;yh,hy fù;db,bd zé;fb,bf	32
+谁敢不服	shéi;yv,vy gǎn;ew,we bù;hx,xh fú;yy	30
+谁敢挡关	shéi;yv,vy gǎn;ew,we dǎng;ud,du guān;dt,td	4
+谁干得好	shéi;yv,vy gàn;hu,uh dé;rc,cr hǎo;nz,zn	19
+谁敢动我	shéi;yv,vy gǎn;ew,we dòng;yl,ly wǒ;ug,gu	28
+谁搞的鬼	shéi;yv,vy gǎo;ug,gu de;bu,ub guǐ;bs,sb	21
+谁告你的	shéi;yv,vy gào;nk,kn nǐ;re,er de;bu,ub	1
+谁告诉你	shéi;yv,vy gào;nk,kn sù;yi,iy nǐ;re,er	54
+谁告诉我	shéi;yv,vy gào;nk,kn sù;yi,iy wǒ;ug,gu	54
+谁个不晓	shéi;yv,vy gè;ru,ur bù;hx,xh xiǎo;ry,yr	1
+谁给的啊	shéi;yv,vy gěi;sh,hs de;bu,ub a;ka,ak	4
+谁给了你	shéi;yv,vy gěi;sh,hs le;vg,gv nǐ;re,er	24
+谁跟谁呀	shéi;yv,vy gēn;zg,gz shéi;yv,vy ya;ky,yk	13
+谁更出色	shéi;yv,vy gèng;hi,ih chū;iu,ui sè;db,bd	29
+谁更聪明	shéi;yv,vy gèng;hi,ih cōng;ez,ze míng;ry,yr	34
+谁更好看	shéi;yv,vy gèng;hi,ih hǎo;nz,zn kàn;um,mu	34
+谁更合适	shéi;yv,vy gèng;hi,ih hé;rk,kr shì;zu,uz	29
+谁更可爱	shéi;yv,vy gèng;hi,ih kě;dk,kd ài;vy,yv	23
+谁更漂亮	shéi;yv,vy gèng;hi,ih piào;up,pu liang;wr,rw	36
+谁更容易	shéi;yv,vy gèng;hi,ih róng;bg,gb yì;rw,wr	34
+谁更适合	shéi;yv,vy gèng;hi,ih shì;zu,uz hé;rk,kr	47
+谁更帅呢	shéi;yv,vy gèng;hi,ih shuài;uj,ju ne;kn,nk	6
+谁更伟大	shéi;yv,vy gèng;hi,ih wěi;rw,wr dà;hr,rh	41
+谁更无聊	shéi;yv,vy gèng;hi,ih wú;hy,yh liáo;em,me	4
+谁更有钱	shéi;yv,vy gèng;hi,ih yǒu;yy qián;jg,gj	31
+谁更优秀	shéi;yv,vy gèng;hi,ih yōu;ry,yr xiù;hn,nh	38
+谁更重要	shéi;yv,vy gèng;hi,ih zhòng;ql,lq yào;xn,nx	41
+谁攻谁受	shéi;yv,vy gōng;gw,wg shéi;yv,vy shòu;vy,yv	25
+谁管得着	shéi;yv,vy guǎn;vg,gv de;rc,cr zháo;ym,my	20
+谁规定的	shéi;yv,vy guī;fj,jf dìng;bz,zb de;bu,ub	42
+谁还打牌	shéi;yv,vy hái;zb,bz dǎ;ud,du pái;pb,bp	1
+谁还以为	shéi;yv,vy hái;zb,bz yǐ;ur,ru wéi;ld,dl	4
+谁和你在	shéi;yv,vy hé;hk,kh nǐ;re,er zài;yt,ty	1
+谁和我开	shéi;yv,vy hé;hk,kh wǒ;ug,gu kāi;hc,ch	1
+谁和我约	shéi;yv,vy hé;hk,kh wǒ;ug,gu yuē;su,us	1
+谁会搭理	shéi;yv,vy huì;ry,yr dā;uh,hu lǐ;wl,lw	9
+谁毁谁誉	shéi;yv,vy huǐ;jy,yj shéi;yv,vy yù;dy,yd	6
+谁寄相思	shéi;yv,vy jì;bq,qb xiāng;mm sī;tx,xt	1
+谁家璧人	shéi;yv,vy jiā;bu,ub bì;py,yp rén;pn,np	1
+谁家的狗	shéi;yv,vy jiā;bu,ub de;bu,ub gǒu;qj,jq	33
+谁家的了	shéi;yv,vy jiā;bu,ub de;bu,ub le;vg,gv	20
+谁家姝丽	shéi;yv,vy jiā;bu,ub shū;nv,vn lì;hx,xh	1
+谁家小院	shéi;yv,vy jiā;bu,ub xiǎo;gp,pg yuàn;ew,we	4
+谁家种的	shéi;yv,vy jiā;bu,ub zhǒng;hv,vh de;bu,ub	4
+谁讲过我	shéi;yv,vy jiǎng;yj,jy guò;zc,cz wǒ;ug,gu	1
+谁教你的	shéi;yv,vy jiào;xw,wx nǐ;re,er de;bu,ub	1
+谁叫你手	shéi;yv,vy jiào;kj,jk nǐ;re,er shǒu;ph,hp	1
+谁结婚呢	shéi;yv,vy jié;sj,js hūn;nh,hn ne;kn,nk	1
+谁就指挥	shéi;yv,vy jiù;jy,yj zhǐ;uv,vu huī;uj,ju	1
+谁开的房	shéi;yv,vy kāi;hc,ch de;bu,ub fáng;hf,fh	1
+谁扛得住	shéi;yv,vy káng;ug,gu de;rc,cr zhù;rv,vr	20
+谁可知道	shéi;yv,vy kě;dk,kd zhī;uk,ku dào;zu,uz	1
+谁坑你了	shéi;yv,vy kēng;tk,kt nǐ;re,er le;vg,gv	4
+谁来接班	shéi;yv,vy lái;hm,mh jiē;un,nu bān;ww,wu,uw	26
+谁来救我	shéi;yv,vy lái;hm,mh jiù;qw,wq wǒ;ug,gu	26
+谁来主宰	shéi;yv,vy lái;hm,mh zhǔ;dw,wd zǎi;bx,xb	16
+谁来阻止	shéi;yv,vy lái;hm,mh zǔ;eq,qe zhǐ;uh,hu	16
+谁拦得住	shéi;yv,vy lán;ul,lu dé;rc,cr zhù;rv,vr	21
+谁厉害呢	shéi;yv,vy lì;iw,wi hài;bk,kb ne;kn,nk	1
+谁怜夭折	shéi;yv,vy lián;xl,lx yāo;pd,dp zhé;uj,ju	4
+谁临晚眺	shéi;yv,vy lín;uk,ku wǎn;rm,mr tiào;mv,vm	1
+谁领风骚	shéi;yv,vy lǐng;ly,yl fēng;ji,ij sāo;mz,zm	27
+谁骂你了	shéi;yv,vy mà;km,mk nǐ;re,er le;vg,gv	4
+谁没点儿	shéi;yv,vy méi;uy,yu diǎn;vh,hv er;pg,gp	20
+谁没事儿	shéi;yv,vy méi;uy,yu shì;hu,uh er;pg,gp	33
+谁没有爱	shéi;yv,vy méi;uy,yu yǒu;yy ài;vy,yv	6
+谁没有爹	shéi;yv,vy méi;uy,yu yǒu;yy diē;fd,df	1
+谁没有娘	shéi;yv,vy méi;uy,yu yǒu;yy niáng;nl,ln	1
+谁没有情	shéi;yv,vy méi;uy,yu yǒu;yy qíng;xq,qx	1
+谁那么早	shéi;yv,vy nà;de,ed me;ps,sp zǎo;ru,ur	8
+谁哪知道	shéi;yv,vy nǎ;kn,nk zhī;uk,ku dào;zu,uz	1
+谁能不听	shéi;yv,vy néng;sb,bs bù;hx,xh tīng;kj,jk	1
+谁能猜到	shéi;yv,vy néng;sb,bs cāi;qq dào;vd,dv	32
+谁能挡我	shéi;yv,vy néng;sb,bs dǎng;ud,du wǒ;ug,gu	23
+谁能极之	shéi;yv,vy néng;sb,bs jí;mj,jm zhī;dv,vd	13
+谁能解开	shéi;yv,vy néng;sb,bs jiě;jn,nj kāi;hc,ch	20
+谁能晋级	shéi;yv,vy néng;sb,bs jìn;yr,ry jí;sj,js	25
+谁能尽善	shéi;yv,vy néng;sb,bs jìn;id,di shàn;yk,ky	1
+谁能像你	shéi;yv,vy néng;sb,bs xiàng;rx,xr nǐ;re,er	9
+谁念行人	shéi;yv,vy niàn;jx,xj xíng;rd,dr rén;pn,np	1
+谁怕谁了	shéi;yv,vy pà;xb,bx shéi;yv,vy le;vg,gv	8
+谁怕谁呀	shéi;yv,vy pà;xb,bx shéi;yv,vy ya;ky,yk	24
+谁跑得快	shéi;yv,vy pǎo;zb,bz dé;rc,cr kuài;xy,yx	34
+谁陪你打	shéi;yv,vy péi;ek,ke nǐ;re,er dǎ;ud,du	1
+谁批准的	shéi;yv,vy pī;ub,bu zhǔn;uv,vu dì;bu,ub	17
+谁骗你了	shéi;yv,vy piàn;mb,bm nǐ;re,er le;vg,gv	1
+谁品春词	shéi;yv,vy pǐn;kk chūn;sr,rs cí;ys,sy	1
+谁欺负你	shéi;yv,vy qī;qq fù;db,bd nǐ;re,er	30
+谁欺负谁	shéi;yv,vy qī;qq fù;db,bd shéi;yv,vy	24
+谁强谁弱	shéi;yv,vy qiáng;gs,sg shéi;yv,vy ruò;gu,ug	45
+谁轻谁重	shéi;yv,vy qīng;ig,gi shéi;yv,vy zhòng;ql,lq	31
+谁求知道	shéi;yv,vy qiú;hu,uh zhī;uk,ku dào;zu,uz	1
+谁去打球	shéi;yv,vy qù;ts,st dǎ;ud,du qiú;wq,qw	1
+谁娶到你	shéi;yv,vy qǔ;qn,nq dào;vd,dv nǐ;re,er	11
+谁去给我	shéi;yv,vy qù;ts,st gěi;sh,hs wǒ;ug,gu	6
+谁去谁留	shéi;yv,vy qù;ts,st shéi;yv,vy liú;mt,tm	28
+谁让你碰	shéi;yv,vy ràng;yu,uy nǐ;re,er pèng;uy,yu	6
+谁让你丫	shéi;yv,vy ràng;yu,uy nǐ;re,er yā;du,ud	13
+谁惹你了	shéi;yv,vy rě;rx,xr nǐ;re,er le;vg,gv	16
+谁人不晓	shéi;yv,vy rén;pn,np bù;hx,xh xiǎo;ry,yr	28
+谁认识你	shéi;yv,vy rèn;yr,ry shi;yv,vy nǐ;re,er	1
+谁荣谁辱	shéi;yv,vy róng;cm,mc shéi;yv,vy rǔ;ic,ci	1
+谁入地狱	shéi;yv,vy rù;pn,np dì;ty,yt yù;qq	41
+谁杀了谁	shéi;yv,vy shā;ym,my,im,mi le;vg,gv shéi;yv,vy	17
+谁伤了你	shéi;yv,vy shāng;rl,lr le;vg,gv nǐ;re,er	6
+谁上谁下	shéi;yv,vy shàng;uh,hu shéi;yv,vy xià;hb,bh	25
+谁烧毁的	shéi;yv,vy shāo;hy,yh huǐ;jy,yj de;bu,ub	1
+谁少谁多	shéi;yv,vy shǎo;xp,px shéi;yv,vy duō;xx	1
+谁胜谁败	shéi;yv,vy shèng;yu,uy shéi;yv,vy bài;bw,wb	29
+谁胜谁负	shéi;yv,vy shèng;yu,uy shéi;yv,vy fù;db,bd	48
+谁生谁死	shéi;yv,vy shēng;pw,wp shéi;yv,vy sǐ;db,bd	26
+谁胜算大	shéi;yv,vy shèng;yu,uy suàn;vc,cv dà;hr,rh	13
+谁生下来	shéi;yv,vy shēng;pw,wp xià;hb,bh lái;hm,mh	26
+谁是傻冒	shéi;yv,vy shì;dz,zd shǎ;rw,wr mào;xm,mx	1
+谁是傻子	shéi;yv,vy shì;dz,zd shǎ;rw,wr zi;lh,hl	1
+谁使神州	shéi;yv,vy shǐ;rl,lr shén;uu zhōu;dp,pd	1
+谁是首富	shéi;yv,vy shì;dz,zd shǒu;dz,zd,dm,md fù;bt,tb	8
+谁是谁的	shéi;yv,vy shì;dz,zd shéi;yv,vy de;bu,ub	49
+谁是谁非	shéi;yv,vy shì;dz,zd shéi;yv,vy fēi;uh,hu	49
+谁是闲人	shéi;yv,vy shì;dz,zd xián;mm rén;pn,np	1
+谁是知心	shéi;yv,vy shì;dz,zd zhī;uk,ku xīn;dg,gd	1
+谁是知音	shéi;yv,vy shì;dz,zd zhī;uk,ku yīn;lr,rl	1
+谁是主人	shéi;yv,vy shì;dz,zd zhǔ;dw,wd rén;pn,np	25
+谁受得了	shéi;yv,vy shòu;vy,yv dé;rc,cr liǎo;vg,gv	47
+谁谁谁去	shéi;yv,vy shéi;yv,vy shéi;yv,vy qù;ts,st	23
+谁谁谁谁	shéi;yv,vy shéi;yv,vy shéi;yv,vy shéi;yv,vy	25
+谁说的啊	shéi;yv,vy shuō;yd,dy de;bu,ub a;ka,ak	29
+谁说的了	shéi;yv,vy shuō;yd,dy de;bu,ub le;vg,gv	35
+谁说的清	shéi;yv,vy shuō;yd,dy de;bu,ub qīng;uq,qu	1
+谁说的呀	shéi;yv,vy shuō;yd,dy de;bu,ub ya;ky,yk	13
+谁说谎了	shéi;yv,vy shuō;yd,dy huǎng;yh,hy le;vg,gv	4
+谁死鹿手	shéi;yv,vy sǐ;db,bd lù;gb,bg shǒu;ph,hp	1
+谁死谁活	shéi;yv,vy sǐ;db,bd shéi;yv,vy huó;uu	17
+谁送过来	shéi;yv,vy sòng;zg,gz guò;zc,cz lái;hm,mh	1
+谁算计谁	shéi;yv,vy suàn;vc,cv jì;yu,uy shéi;yv,vy	16
+谁所极焉	shéi;yv,vy suǒ;hj,jh jí;mj,jm yān;vh,hv	6
+谁他妈的	shéi;yv,vy tā;ry,yr mā;nm,mn de;bu,ub	32
+谁他妈信	shéi;yv,vy tā;ry,yr mā;nm,mn xìn;ry,yr	6
+谁偷了我	shéi;yv,vy tōu;ry,yr le;vg,gv wǒ;ug,gu	27
+谁玩得过	shéi;yv,vy wán;wy,yw dé;rc,cr guò;zc,cz	13
+谁为情种	shéi;yv,vy wéi;ld,dl qíng;xq,qx zhǒng;hv,vh	21
+谁为为之	shéi;yv,vy wéi;ld,dl wéi;ld,dl zhī;dv,vd	6
+谁问旗亭	shéi;yv,vy wèn;mk,km qí;fq,qf tíng;wd,dw	1
+谁我喜欢	shéi;yv,vy wǒ;ug,gu xǐ;uk,ku huān;yq,qy	4
+谁喜欢谁	shéi;yv,vy xǐ;uk,ku huān;yq,qy shéi;yv,vy	33
+谁下地狱	shéi;yv,vy xià;hb,bh dì;ty,yt yù;qq	32
+谁羡骖鸾	shéi;yv,vy xiàn;dc,cd cān;mc,cm luán;yn,ny	1
+谁先动手	shéi;yv,vy xiān;ne,en dòng;yl,ly shǒu;ph,hp	33
+谁先开口	shéi;yv,vy xiān;ne,en kāi;hc,ch kǒu;uv,vu	29
+谁先谁后	shéi;yv,vy xiān;ne,en shéi;yv,vy hòu;ik,ki	45
+谁先主动	shéi;yv,vy xiān;ne,en zhǔ;dw,wd dòng;yl,ly	24
+谁想得到	shéi;yv,vy xiǎng;xx dé;rc,cr dào;vd,dv	30
+谁像你啊	shéi;yv,vy xiàng;rx,xr nǐ;re,er a;ka,ak	1
+谁像你们	shéi;yv,vy xiàng;rx,xr nǐ;re,er men;rm,mr	1
+谁想听你	shéi;yv,vy xiǎng;xx tīng;kj,jk nǐ;re,er	1
+谁呀谁呀	shéi;yv,vy ya;ky,yk shéi;yv,vy ya;ky,yk	22
+谁言寸草	shéi;yv,vy yán;wk,kw cùn;ud,du cǎo;cz,zc	41
+谁言琼树	shéi;yv,vy yán;wk,kw qióng;wj,jw shù;md,dm	1
+谁言人易	shéi;yv,vy yán;wk,kw rén;pn,np yì;rw,wr	1
+谁也不服	shéi;yv,vy yě;vu,uv bù;hx,xh fú;yy	44
+谁也不理	shéi;yv,vy yě;vu,uv bù;hx,xh lǐ;wl,lw	39
+谁也不弄	shéi;yv,vy yě;vu,uv bú;hx,xh nòng;wc,cw	1
+谁一会儿	shéi;yv,vy yí;h huì;ry,yr er;pg,gp	14
+谁又不是	shéi;yv,vy yòu;vn,nv bú;hx,xh shì;dz,zd	40
+谁又复活	shéi;yv,vy yòu;vn,nv fù;rw,wr huó;uu	1
+谁又是谁	shéi;yv,vy yòu;vn,nv shì;dz,zd shéi;yv,vy	16
+谁优谁劣	shéi;yv,vy yōu;ry,yr shéi;yv,vy liè;ul,lu	41
+谁又在乎	shéi;yv,vy yòu;vn,nv zài;yt,ty hū;pd,dp	29
+谁又知道	shéi;yv,vy yòu;vn,nv zhī;uk,ku dào;zu,uz	1
+谁与共饮	shéi;yv,vy yǔ;hv,vh gòng;cb,bc yǐn;uq,qu	11
+谁与温存	shéi;yv,vy yǔ;hv,vh wēn;um,mu cún;yz,zy	1
+谁与争锋	shéi;yv,vy yǔ;hv,vh zhēng;dz,zd fēng;jf,fj	52
+谁与争功	shéi;yv,vy yǔ;hv,vh zhēng;dz,zd gōng;gl,lg	6
+谁愿为首	shéi;yv,vy yuàn;yx,xy wéi;ld,dl shǒu;dz,zd,dm,md	8
+谁在背后	shéi;yv,vy zài;yt,ty bèi;by,yb hòu;ik,ki	32
+谁在北京	shéi;yv,vy zài;yt,ty běi;jb,bj jīng;wx,xw	21
+谁在唱歌	shéi;yv,vy zài;yt,ty chàng;ki,ik gē;gq,qg	1
+谁在打我	shéi;yv,vy zài;yt,ty dǎ;ud,du wǒ;ug,gu	27
+谁在风中	shéi;yv,vy zài;yt,ty fēng;ji,ij zhōng;ku,uk	16
+谁在杭州	shéi;yv,vy zài;yt,ty háng;mk,km zhōu;dp,pd	6
+谁在呼唤	shéi;yv,vy zài;yt,ty hū;kh,hk huàn;kd,dk	1
+谁在乎呢	shéi;yv,vy zài;yt,ty hū;pd,dp ne;kn,nk	39
+谁在乎你	shéi;yv,vy zài;yt,ty hū;pd,dp nǐ;re,er	33
+谁在济南	shéi;yv,vy zài;yt,ty jǐ;uq,qu nán;ug,gu	1
+谁在家的	shéi;yv,vy zài;yt,ty jiā;bu,ub de;bu,ub	6
+谁在浪费	shéi;yv,vy zài;yt,ty làng;ul,lu fèi;fb,bf	1
+谁在里面	shéi;yv,vy zài;yt,ty lǐ;rt,tr miàn;ik,ki	21
+谁在裸泳	shéi;yv,vy zài;yt,ty luǒ;yg,gy yǒng;uy,yu	45
+谁在那里	shéi;yv,vy zài;yt,ty nà;de,ed lǐ;rt,tr	25
+谁在秋千	shéi;yv,vy zài;yt,ty qiū;hh qiān;pu,up	11
+谁在撒谎	shéi;yv,vy zài;yt,ty sā;us,su huǎng;yh,hy	27
+谁在说话	shéi;yv,vy zài;yt,ty shuō;yd,dy huà;yu,uy	32
+谁在说谎	shéi;yv,vy zài;yt,ty shuō;yd,dy huǎng;yh,hy	35
+谁在踢你	shéi;yv,vy zài;yt,ty tī;zy,yz nǐ;re,er	1
+谁在武汉	shéi;yv,vy zài;yt,ty wǔ;yv,vy hàn;uy,yu	1
+谁在西安	shéi;yv,vy zài;yt,ty xī;ke,ek ān;bn,nb	1
+谁在一起	shéi;yv,vy zài;yt,ty yì;h qǐ;zj,jz,zy,yz	42
+谁在意我	shéi;yv,vy zài;yt,ty yì;yx,xy wǒ;ug,gu	1
+谁在这里	shéi;yv,vy zài;yt,ty zhè;zw,wz lǐ;rt,tr	26
+谁在追你	shéi;yv,vy zài;yt,ty zhuī;zy,yz,zl,lz nǐ;re,er	1
+谁怎么说	shéi;yv,vy zěn;vx,xv me;ps,sp shuō;yd,dy	12
+谁照的呀	shéi;yv,vy zhào;vh,hv de;bu,ub ya;ky,yk	4
+谁照顾你	shéi;yv,vy zhào;vh,hv gù;iy,yi nǐ;re,er	1
+谁招你了	shéi;yv,vy zhāo;uv,vu nǐ;re,er le;vg,gv	4
+谁这么早	shéi;yv,vy zhè;zw,wz me;ps,sp zǎo;ru,ur	1
+谁真谁假	shéi;yv,vy zhēn;uj,ju shéi;yv,vy jiǎ;ry,yr	36
+谁知道啊	shéi;yv,vy zhī;uk,ku dào;zu,uz a;ka,ak	52
+谁知道的	shéi;yv,vy zhī;uk,ku dào;zu,uz de;bu,ub	46
+谁知道来	shéi;yv,vy zhī;uk,ku dào;zu,uz lái;hm,mh	13
+谁知道了	shéi;yv,vy zhī;uk,ku dào;zu,uz le;vg,gv	28
+谁知道里	shéi;yv,vy zhī;uk,ku dào;zu,uz lǐ;rt,tr	13
+谁知道呐	shéi;yv,vy zhī;uk,ku dào;zu,uz nà;kn,nk	15
+谁知到那	shéi;yv,vy zhī;uk,ku dào;vd,dv nà;de,ed	14
+谁知道囊	shéi;yv,vy zhī;uk,ku dào;zu,uz náng;vy,yv	1
+谁知道呢	shéi;yv,vy zhī;uk,ku dào;zu,uz ne;kn,nk	60
+谁知道你	shéi;yv,vy zhī;uk,ku dào;zu,uz nǐ;re,er	47
+谁知道去	shéi;yv,vy zhī;uk,ku dào;zu,uz qù;ts,st	25
+谁知道啥	shéi;yv,vy zhī;uk,ku dào;zu,uz shá;ku,uk	11
+谁知道也	shéi;yv,vy zhī;uk,ku dào;zu,uz yě;vu,uv	13
+谁知娇养	shéi;yv,vy zhī;uk,ku jiāo;nq,qn yǎng;du,ud	6
+谁知其数	shéi;yv,vy zhī;uk,ku qí;gb,bg shù;lw,wl	12
+谁指使你	shéi;yv,vy zhǐ;uv,vu shǐ;rl,lr nǐ;re,er	18
+谁知我心	shéi;yv,vy zhī;uk,ku wǒ;ug,gu xīn;dg,gd	20
+谁知云路	shéi;yv,vy zhī;uk,ku yún;es,se lù;zg,gz	1
+谁知昨天	shéi;yv,vy zhī;uk,ku zuó;rv,vr tiān;hd,dh	20
+谁主沉浮	shéi;yv,vy zhǔ;dw,wd chén;ur,ru fú;uz,zu	48
+谁主浮沉	shéi;yv,vy zhǔ;dw,wd fú;uz,zu chén;ur,ru	26
+谁主君心	shéi;yv,vy zhǔ;dw,wd jūn;yk,ky xīn;dg,gd	1
+谁主天下	shéi;yv,vy zhǔ;dw,wd tiān;hd,dh xià;hb,bh	8
+谁住院了	shéi;yv,vy zhù;rv,vr yuàn;ew,we le;vg,gv	1
+谁主中原	shéi;yv,vy zhǔ;dw,wd zhōng;ku,uk yuán;ix,xi	9
+谁走谁留	shéi;yv,vy zǒu;tz,zt shéi;yv,vy liú;mt,tm	28
+谁组织的	shéi;yv,vy zǔ;sq,qs zhī;sv,vs de;bu,ub	1
+谁最带种	shéi;yv,vy zuì;rq,qr dài;sj,js,cj,jc zhǒng;hv,vh	13
+谁做的饭	shéi;yv,vy zuò;rg,gr de;bu,ub fàn;uf,fu	1
+说给谁听	shuō;yd,dy gěi;sh,hs shéi;yv,vy tīng;kj,jk	37
+说谁呢你	shuō;yd,dy shéi;yv,vy ne;kn,nk nǐ;re,er	1
+她是谁啊	tā;ny,yn shì;dz,zd shéi;yv,vy a;ka,ak	33
+他是谁啊	tā;ry,yr shì;dz,zd shéi;yv,vy a;ka,ak	1
+他是谁呀	tā;ry,yr shì;dz,zd shéi;yv,vy ya;ky,yk	19
+听谁唱的	tīng;kj,jk shéi;yv,vy chàng;ki,ik de;bu,ub	1
+听谁说的	tīng;kj,jk shéi;yv,vy shuō;yd,dy de;bu,ub	40
+听谁说了	tīng;kj,jk shéi;yv,vy shuō;yd,dy le;vg,gv	6
+忘记了谁	wàng;wx,xw jì;yj,jy,yy le;vg,gv shéi;yv,vy	25
+为谁而鸣	wéi;ld,dl shéi;yv,vy ér;hp,ph míng;kn,nk	44
+为谁而战	wéi;ld,dl shéi;yv,vy ér;hp,ph zhàn;vg,gv	33
+为谁而做	wéi;ld,dl shéi;yv,vy ér;hp,ph zuò;rg,gr	23
+为谁凝伫	wéi;ld,dl shéi;yv,vy níng;uy,yu zhù;rv,vr	1
+为谁攀折	wéi;ld,dl shéi;yv,vy pān;mu,um zhé;uj,ju	1
+问花笑谁	wèn;mk,km huā;ch,hc xiào;vy,yv shéi;yv,vy	13
+问你问谁	wèn;mk,km nǐ;re,er wèn;mk,km shéi;yv,vy	6
+我跟谁过	wǒ;ug,gu gēn;zg,gz shéi;yv,vy guò;zc,cz	1
+我是谁的	wǒ;ug,gu shì;dz,zd shéi;yv,vy de;bu,ub	42
+我是谁呀	wǒ;ug,gu shì;dz,zd shéi;yv,vy ya;ky,yk	20
+我问谁去	wǒ;ug,gu wèn;mk,km shéi;yv,vy qù;ts,st	22
+我相信谁	wǒ;ug,gu xiāng;mm xìn;ry,yr shéi;yv,vy	21
+我找谁去	wǒ;ug,gu zhǎo;ug,gu shéi;yv,vy qù;ts,st	1
+我找谁惹	wǒ;ug,gu zhǎo;ug,gu shéi;yv,vy rě;rx,xr	1
+吓不了谁	xià;kx,xk bù;hx,xh liǎo;vg,gv shéi;yv,vy	1
+想掐死谁	xiǎng;xx qiā;uj,ju sǐ;db,bd shéi;yv,vy	1
+向谁倾诉	xiàng;xk,kx shéi;yv,vy qīng;rq,qr sù;yi,iy	31
+心里比谁	xīn;dg,gd lǐ;rt,tr bǐ;bb shéi;yv,vy	31
+心事谁同	xīn;dg,gd shì;hu,uh shéi;yv,vy tóng;xk,kx	1
+心事谁知	xīn;dg,gd shì;hu,uh shéi;yv,vy zhī;uk,ku	6
+姓甚名谁	xìng;nu,un shèn;qv,vq míng;xk,kx shéi;yv,vy	43
+演给谁看	yǎn;uy,yu gěi;sh,hs shéi;yv,vy kàn;um,mu	1
+也没谁了	yě;vu,uv méi;uy,yu shéi;yv,vy le;vg,gv	40
+以为是谁	yǐ;ur,ru wéi;ld,dl shì;dz,zd shéi;yv,vy	1
+以为谁呢	yǐ;ur,ru wéi;ld,dl shéi;yv,vy ne;kn,nk	1
+用的谁的	yòng;yu,uy de;bu,ub shéi;yv,vy de;bu,ub	1
+又会是谁	yòu;vn,nv huì;ry,yr shì;dz,zd shéi;yv,vy	33
+有没有谁	yǒu;yy méi;uy,yu yǒu;yy shéi;yv,vy	47
+又杀了谁	yòu;vn,nv shā;ym,my,im,mi le;vg,gv shéi;yv,vy	21
+由谁承担	yóu;tu,ut shéi;yv,vy chéng;vg,gv dān;ud,du	45
+由谁负责	yóu;tu,ut shéi;yv,vy fù;db,bd zé;fb,bf	43
+有谁会懂	yǒu;yy shéi;yv,vy huì;ry,yr dǒng;xd,dx	13
+又谁咎也	yòu;vn,nv shéi;yv,vy jiù;ik,ki yě;vu,uv	9
+由谁来做	yóu;tu,ut shéi;yv,vy lái;hm,mh zuò;rg,gr	30
+有谁能懂	yǒu;yy shéi;yv,vy néng;sb,bs dǒng;xd,dx	23
+有谁认识	yǒu;yy shéi;yv,vy rèn;yr,ry shi;yv,vy	36
+有谁谁谁	yǒu;yy shéi;yv,vy shéi;yv,vy shéi;yv,vy	21
+有谁真得	yǒu;yy shéi;yv,vy zhēn;uj,ju dé;rc,cr	1
+欲凭谁省	yù;gq,qg píng;rj,jr shéi;yv,vy shěng;um,mu	1
+与谁共眠	yǔ;hv,vh shéi;yv,vy gòng;cb,bc mián;mm	4
+与谁同行	yǔ;hv,vh shéi;yv,vy tóng;xk,kx xíng;rd,dr	45
+与谁同去	yǔ;hv,vh shéi;yv,vy tóng;xk,kx qù;ts,st	1
+与谁同坐	yǔ;hv,vh shéi;yv,vy tóng;xk,kx zuò;tc,ct	24
+与谁相倚	yǔ;hv,vh shéi;yv,vy xiāng;mm yǐ;rq,qr	1
+怨谁始得	yuàn;xx shéi;yv,vy shǐ;nt,tn dé;rc,cr	1
+在想是谁	zài;yt,ty xiǎng;xx shì;dz,zd shéi;yv,vy	8
+在意过谁	zài;yt,ty yì;yx,xy guò;zc,cz shéi;yv,vy	1
+责任在谁	zé;fb,bf rèn;rr zài;yt,ty shéi;yv,vy	41
+长得像谁	zhǎng;ph,hp de;rc,cr xiàng;rx,xr shéi;yv,vy	33
+找不出谁	zhǎo;ug,gu bù;hx,xh chū;iu,ui shéi;yv,vy	11
+招谁惹谁	zhāo;uv,vu shéi;yv,vy rě;rx,xr shéi;yv,vy	52
+这个谁懂	zhè;zw,wz ge;ru,ur shéi;yv,vy dǒng;xd,dx	6
+这是谁的	zhè;zw,wz shì;dz,zd shéi;yv,vy de;bu,ub	51
+这是谁啦	zhè;zw,wz shì;dz,zd shéi;yv,vy la;kl,lk	1
+这是谁了	zhè;zw,wz shì;dz,zd shéi;yv,vy le;vg,gv	9
+这是谁吗	zhè;zw,wz shì;dz,zd shéi;yv,vy ma;km,mk	24
+这是谁呀	zhè;zw,wz shì;dz,zd shéi;yv,vy ya;ky,yk	33
+这谁家娃	zhè;zw,wz shéi;yv,vy jiā;bu,ub wá;ng,gn,nt,tn	1
+这谁说话	zhè;zw,wz shéi;yv,vy shuō;yd,dy huà;yu,uy	1
+这谁做的	zhè;zw,wz shéi;yv,vy zuò;rg,gr de;bu,ub	1
+争道谁家	zhēng;dz,zd dào;zu,uz shéi;yv,vy jiā;bu,ub	8
+指的是谁	zhǐ;uv,vu de;bu,ub shì;dz,zd shéi;yv,vy	1
+终日谁来	zhōng;sd,ds rì;kh,hk shéi;yv,vy lái;hm,mh	11
+周幽谁诛	zhōu;xk,kx yōu;uy,yu shéi;yv,vy zhū;yv,vy	6
+主人是谁	zhǔ;dw,wd rén;pn,np shì;dz,zd shéi;yv,vy	38
+赚谁的钱	zhuàn;bj,jb shéi;yv,vy de;bu,ub qián;jg,gj	39
+装给谁看	zhuāng;vy,yv gěi;sh,hs shéi;yv,vy kàn;um,mu	1
+准不准谁	zhǔn;uv,vu bù;hx,xh zhǔn;uv,vu shéi;yv,vy	1
+略长一些	lüè;tg,gt zhǎng;ph,hp yì;h xiē;ce,ec	372
+为一名	wéi;ld,dl yì;h míng;xk,kx	1956
+为一名	wèi;ld,dl yì;h míng;xk,kx	1926
+两个八	liǎng;xc,cx gè;ru,ur bā;pn,np	736
+两个白	liǎng;xc,cx gè;ru,ur bái;pr,rp	781
+两个百	liǎng;xc,cx gè;ru,ur bǎi;hb,bh	751
+两个貝	liǎng;xc,cx gè;ru,ur bèi;ob	1
+两个比	liǎng;xc,cx gè;ru,ur bǐ;bb	948
+两个匕	liǎng;xc,cx gè;ru,ur bǐ;pg,gp	918
+两个秉	liǎng;xc,cx gè;ru,ur bǐng;qb,bq	574
+两个不	liǎng;xc,cx gè;ru,ur bù;hx,xh	1420
+两个倉	liǎng;xc,cx gè;ru,ur cāng;rk	1
+两个昌	liǎng;xc,cx gè;ru,ur chāng;rr	29
+两个巢	liǎng;xc,cx gè;ru,ur cháo;ig,gi	1
+两个屮	liǎng;xc,cx gè;ru,ur chè;kl	934
+两个車	liǎng;xc,cx gè;ru,ur chē;iu	904
+两个臣	liǎng;xc,cx gè;ru,ur chén;hu,uh	1
+两个齒	liǎng;xc,cx gè;ru,ur chǐ;vr	1
+两个虫	liǎng;xc,cx gè;ru,ur chóng;vd,dv	1
+两个巛	liǎng;xc,cx gè;ru,ur chuān;vv	457
+两个串	liǎng;xc,cx gè;ru,ur chuàn;lu,ul	427
+两个朿	liǎng;xc,cx gè;ru,ur cì;ub	1446
+两个大	liǎng;xc,cx gè;ru,ur dà;hr,rh	1455
+两个歹	liǎng;xc,cx gè;ru,ur dǎi;hx,xh	1
+两个呆	liǎng;xc,cx gè;ru,ur dāi;km,mk	1
+两个東	liǎng;xc,cx gè;ru,ur dōng;ir	686
+两个二	liǎng;xc,cx gè;ru,ur èr;hh	758
+两个而	liǎng;xc,cx gè;ru,ur ér;hp,ph	728
+两个耳	liǎng;xc,cx gè;ru,ur ěr;hu,uh	698
+两个凡	liǎng;xc,cx gè;ru,ur fán;jd,dj	1
+两个飞	liǎng;xc,cx gè;ru,ur fēi;vp,pv	1
+两个風	liǎng;xc,cx gè;ru,ur fēng;ji	740
+两个夫	liǎng;xc,cx gè;ru,ur fū;er,re	1
+两个巿	liǎng;xc,cx gè;ru,ur fú;uj	1
+两个畐	liǎng;xc,cx gè;ru,ur fú;at	1
+两个干	liǎng;xc,cx gè;ru,ur gàn;hu,uh	668
+两个戈	liǎng;xc,cx gè;ru,ur gē;hg,gh	1
+两个弓	liǎng;xc,cx gè;ru,ur gōng;vh,hv	1
+两个古	liǎng;xc,cx gè;ru,ur gǔ;uk,ku	1
+两个瓜	liǎng;xc,cx gè;ru,ur guā;pp	416
+两个果	liǎng;xc,cx gè;ru,ur guǒ;rm,mr	754
+两个𢎘	liǎng;xc,cx gè;ru,ur hàn;av	1
+两个禾	liǎng;xc,cx gè;ru,ur hé;qb,bq	1
+两个户	liǎng;xc,cx gè;ru,ur hù;du,ud	1
+两个虎	liǎng;xc,cx gè;ru,ur hǔ;hj,jh	1
+两个火	liǎng;xc,cx gè;ru,ur huǒ;br,rb	736
+两个彐	liǎng;xc,cx gè;ru,ur jì;ka	601
+两个吉	liǎng;xc,cx gè;ru,ur jí;uk,ku	571
+两个几	liǎng;xc,cx gè;ru,ur jǐ;pv,vp	541
+两个旡	liǎng;xc,cx gè;ru,ur jì;ay	511
+两个見	liǎng;xc,cx gè;ru,ur jiàn;oe	164
+两个卪	liǎng;xc,cx gè;ru,ur jié;ed	898
+两个巾	liǎng;xc,cx gè;ru,ur jīn;xu,ux	781
+两个金	liǎng;xc,cx gè;ru,ur jīn;rd,dr	751
+两个斤	liǎng;xc,cx gè;ru,ur jīn;pp	721
+两个井	liǎng;xc,cx gè;ru,ur jǐng;hh	1
+两个竟	liǎng;xc,cx gè;ru,ur jìng;ye,ey	1
+两个竞	liǎng;xc,cx gè;ru,ur jìng;lx,xl	1
+两个九	liǎng;xc,cx gè;ru,ur jiǔ;pv,vp	1
+两个句	liǎng;xc,cx gè;ru,ur jù;bk,kb	498
+两个口	liǎng;xc,cx gè;ru,ur kǒu;uv,vu	840
+两个来	liǎng;xc,cx gè;ru,ur lái;hm,mh	894
+两个來	liǎng;xc,cx gè;ru,ur lái;ur	864
+两个老	liǎng;xc,cx gè;ru,ur lǎo;lb,bl	1168
+两个力	liǎng;xc,cx gè;ru,ur lì;vp,pv	660
+两个立	liǎng;xc,cx gè;ru,ur lì;wd,dw	630
+两个隶	liǎng;xc,cx gè;ru,ur lì;zu,uz	600
+两个龍	liǎng;xc,cx gè;ru,ur lóng;lv	1
+两个龙	liǎng;xc,cx gè;ru,ur lóng;yp,py	1
+两个马	liǎng;xc,cx gè;ru,ur mǎ;vv	435
+两个馬	liǎng;xc,cx gè;ru,ur mǎ;mh	405
+两个毛	liǎng;xc,cx gè;ru,ur máo;ph,hp	1
+两个米	liǎng;xc,cx gè;ru,ur mǐ;dm,md	560
+两个面	liǎng;xc,cx gè;ru,ur miàn;ik,ki	907
+两个明	liǎng;xc,cx gè;ru,ur míng;ry,yr	1
+两个牟	liǎng;xc,cx gè;ru,ur móu;sn,ns	1
+两个母	liǎng;xc,cx gè;ru,ur mǔ;kd,dk	1
+两个木	liǎng;xc,cx gè;ru,ur mù;ub,bu	1
+两个目	liǎng;xc,cx gè;ru,ur mù;ke,ek	1
+两个男	liǎng;xc,cx gè;ru,ur nán;tl,lt	1334
+两个𡥦	liǎng;xc,cx gè;ru,ur nǐ;zz	691
+两个廿	liǎng;xc,cx gè;ru,ur niàn;ch,hc	1110
+两个卄	liǎng;xc,cx gè;ru,ur niàn;al	1080
+两个鸟	liǎng;xc,cx gè;ru,ur niǎo;wd,dw	1
+两个牛	liǎng;xc,cx gè;ru,ur niú;pg,gp	650
+两个女	liǎng;xc,cx gè;ru,ur nǚ;vp,pv	1542
+两个𠂢	liǎng;xc,cx gè;ru,ur pài;iy	696
+两个片	liǎng;xc,cx gè;ru,ur piàn;pu,up	1
+两个启	liǎng;xc,cx gè;ru,ur qǐ;hk,kh	502
+两个桼	liǎng;xc,cx gè;ru,ur qī;mu	472
+两个奇	liǎng;xc,cx gè;ru,ur qí;dk,kd	442
+两个乞	liǎng;xc,cx gè;ru,ur qǐ;ry,yr	412
+两个欠	liǎng;xc,cx gè;ru,ur qiàn;dr,rd	606
+两个僉	liǎng;xc,cx gè;ru,ur qiān;rr	576
+两个區	liǎng;xc,cx gè;ru,ur qū;kk	979
+两个犬	liǎng;xc,cx gè;ru,ur quǎn;dd	660
+两个夋	liǎng;xc,cx gè;ru,ur qūn;yw	817
+两个人	liǎng;xc,cx gè;ru,ur rén;pn,np	52094
+两个日	liǎng;xc,cx gè;ru,ur rì;kh,hk	817
+两个入	liǎng;xc,cx gè;ru,ur rù;pn,np	1
+两个卅	liǎng;xc,cx gè;ru,ur sà;ih,hi	1
+两个山	liǎng;xc,cx gè;ru,ur shān;uu	655
+两个善	liǎng;xc,cx gè;ru,ur shàn;yk,ky	625
+两个舌	liǎng;xc,cx gè;ru,ur shé;qk,kq	1
+两个申	liǎng;xc,cx gè;ru,ur shēn;tu,ut	583
+两个生	liǎng;xc,cx gè;ru,ur shēng;pw,wp	202
+两个尸	liǎng;xc,cx gè;ru,ur shī;vh,hv	804
+两个石	liǎng;xc,cx gè;ru,ur shí;ik,ki	774
+两个示	liǎng;xc,cx gè;ru,ur shì;ex,xe	744
+两个豕	liǎng;xc,cx gè;ru,ur shǐ;hu,uh	714
+两个手	liǎng;xc,cx gè;ru,ur shǒu;ph,hp	1074
+两个束	liǎng;xc,cx gè;ru,ur shù;mk,km	1200
+两个水	liǎng;xc,cx gè;ru,ur shuǐ;gv,vg	826
+两个厶	liǎng;xc,cx gè;ru,ur sī;vd	718
+两个田	liǎng;xc,cx gè;ru,ur tián;ku,uk	840
+两个天	liǎng;xc,cx gè;ru,ur tiān;hd,dh	810
+两个土	liǎng;xc,cx gè;ru,ur tǔ;uh,hu	844
+两个罒	liǎng;xc,cx gè;ru,ur wǎng;kl	727
+两个王	liǎng;xc,cx gè;ru,ur wáng;ht,th	697
+两个兀	liǎng;xc,cx gè;ru,ur wù;he,eh	812
+两个㐅	liǎng;xc,cx gè;ru,ur wǔ;pd	782
+两个夕	liǎng;xc,cx gè;ru,ur xī;dd	1
+两个习	liǎng;xc,cx gè;ru,ur xí;vu,uv	1
+两个昔	liǎng;xc,cx gè;ru,ur xī;cr,rc	1
+两个喜	liǎng;xc,cx gè;ru,ur xǐ;uk,ku	1
+两个㔾	liǎng;xc,cx gè;ru,ur xiān;vv	682
+两个先	liǎng;xc,cx gè;ru,ur xiān;ne,en	652
+两个香	liǎng;xc,cx gè;ru,ur xiāng;hr,rh	466
+两个享	liǎng;xc,cx gè;ru,ur xiǎng;wz,zw	436
+两个心	liǎng;xc,cx gè;ru,ur xīn;dg,gd	740
+两个辛	liǎng;xc,cx gè;ru,ur xīn;lu,ul	710
+两个兄	liǎng;xc,cx gè;ru,ur xiōng;ke,ek	1
+两个玄	liǎng;xc,cx gè;ru,ur xuán;wy,yw	547
+两个牙	liǎng;xc,cx gè;ru,ur yá;hv,vh	534
+两个言	liǎng;xc,cx gè;ru,ur yán;wk,kw	812
+两个炎	liǎng;xc,cx gè;ru,ur yán;hh	782
+两个羊	liǎng;xc,cx gè;ru,ur yáng;dw,wd	758
+两个幺	liǎng;xc,cx gè;ru,ur yāo;vv	1
+两个堯	liǎng;xc,cx gè;ru,ur yáo;tw	1
+两个一	liǎng;xc,cx gè;ru,ur yī;h	350
+两个乂	liǎng;xc,cx gè;ru,ur yì;pn,np	320
+两个乙	liǎng;xc,cx gè;ru,ur yǐ;v	290
+两个亦	liǎng;xc,cx gè;ru,ur yì;wx,xw	260
+两个易	liǎng;xc,cx gè;ru,ur yì;rw,wr	230
+两个㣇	liǎng;xc,cx gè;ru,ur yì;hj	200
+两个邑	liǎng;xc,cx gè;ru,ur yì;kb,bk	170
+两个音	liǎng;xc,cx gè;ru,ur yīn;lr,rl	902
+两个尹	liǎng;xc,cx gè;ru,ur yǐn;zp,pz	872
+两个永	liǎng;xc,cx gè;ru,ur yǒng;du,ud	1
+两个又	liǎng;xc,cx gè;ru,ur yòu;vn,nv	673
+两个魚	liǎng;xc,cx gè;ru,ur yú;dh	601
+两个余	liǎng;xc,cx gè;ru,ur yú;ru,ur	571
+两个予	liǎng;xc,cx gè;ru,ur yǔ;vd,dv	541
+两个禺	liǎng;xc,cx gè;ru,ur yú;tn,nt	511
+两个曰	liǎng;xc,cx gè;ru,ur yuē;kh,hk	18817
+两个真	liǎng;xc,cx gè;ru,ur zhēn;uj,ju	808
+两个止	liǎng;xc,cx gè;ru,ur zhǐ;uh,hu	709
+两个支	liǎng;xc,cx gè;ru,ur zhī;uy,yu	679
+两个隻	liǎng;xc,cx gè;ru,ur zhī;ry	649
+两个至	liǎng;xc,cx gè;ru,ur zhì;ht,th	619
+两个隹	liǎng;xc,cx gè;ru,ur zhuī;rv,vr	1
+两个子	liǎng;xc,cx gè;ru,ur zi;lh,hl	12734
+两个走	liǎng;xc,cx gè;ru,ur zǒu;tz,zt	632
+两个足	liǎng;xc,cx gè;ru,ur zú;kz,zk	920
+两个左	liǎng;xc,cx gè;ru,ur zuǒ;yg,gy	1
+买了布	mǎi;vt,tv le;vg,gv bù;yj,jy	552
+那是蝉	nà;de,ed shì;dz,zd chán;id,di	1
+跑了兔	pǎo;zb,bz le;vg,gv tù;md,dm	1
+青葡萄	qīng;fy,yf pú;cf,fc táo;cf,fc,cu,uc	462
+认真学	rèn;yr,ry zhēn;uj,ju xué;dz,zd	1684
+如雾里	rú;nk,kn wù;yw,wy lǐ;rt,tr	1
+软舌头	ruǎn;iq,qi shé;qk,kq tou;dd	1
+三个白	sān;he,eh gè;ru,ur bái;pr,rp	592
+三个百	sān;he,eh gè;ru,ur bǎi;hb,bh	562
+三个宝	sān;he,eh gè;ru,ur bǎo;by,yb	718
+三个贝	sān;he,eh gè;ru,ur bèi;xr,rx	1
+三个屮	sān;he,eh gè;ru,ur chè;kl	704
+三个車	sān;he,eh gè;ru,ur chē;iu	674
+三个虫	sān;he,eh gè;ru,ur chóng;vd,dv	1
+三个䖝	sān;he,eh gè;ru,ur chóng;pi	1
+三个朿	sān;he,eh gè;ru,ur cì;ub	453
+三个大	sān;he,eh gè;ru,ur dà;hr,rh	1177
+三个刀	sān;he,eh gè;ru,ur dāo;vp,pv	1
+三个動	sān;he,eh gè;ru,ur dòng;vl	570
+三个斗	sān;he,eh gè;ru,ur dòu;uu	1020
+三个耳	sān;he,eh gè;ru,ur ěr;hu,uh	556
+三个方	sān;he,eh gè;ru,ur fāng;dw,wd	1
+三个飛	sān;he,eh gè;ru,ur fēi;fc	1
+三个風	sān;he,eh gè;ru,ur fēng;ji	1
+三个盖	sān;he,eh gè;ru,ur gài;dm,md	1
+三个个	sān;he,eh gè;ru,ur gè;ru,ur	628
+三个弓	sān;he,eh gè;ru,ur gōng;vh,hv	376
+三个瓜	sān;he,eh gè;ru,ur guā;pp	1
+三个光	sān;he,eh gè;ru,ur guāng;xe,ex	1
+三个果	sān;he,eh gè;ru,ur guǒ;rm,mr	1
+三个寒	sān;he,eh gè;ru,ur hán;bb	1
+三个户	sān;he,eh gè;ru,ur hù;du,ud	416
+三个火	sān;he,eh gè;ru,ur huǒ;br,rb	1
+三个吉	sān;he,eh gè;ru,ur jí;uk,ku	1
+三个甲	sān;he,eh gè;ru,ur jiǎ;tu,ut	624
+三个加	sān;he,eh gè;ru,ur jiā;lk,kl	594
+三个介	sān;he,eh gè;ru,ur jiè;ru,ur	1
+三个金	sān;he,eh gè;ru,ur jīn;rd,dr	646
+三个九	sān;he,eh gè;ru,ur jiǔ;pv,vp	1
+三个可	sān;he,eh gè;ru,ur kě;dk,kd	912
+三个客	sān;he,eh gè;ru,ur kè;bg,gb	882
+三个空	sān;he,eh gè;ru,ur kōng;xg,gx	650
+三个口	sān;he,eh gè;ru,ur kǒu;uv,vu	664
+三个老	sān;he,eh gè;ru,ur lǎo;lb,bl	835
+三个了	sān;he,eh gè;ru,ur le;vg,gv	786
+三个雷	sān;he,eh gè;ru,ur léi;yt,ty	0
+三个立	sān;he,eh gè;ru,ur lì;wd,dw	0
+三个林	sān;he,eh gè;ru,ur lín;mm	1
+三个龍	sān;he,eh gè;ru,ur lóng;lv	1
+三个鹿	sān;he,eh gè;ru,ur lù;gb,bg	588
+三个圥	sān;he,eh gè;ru,ur lù;te	558
+三个马	sān;he,eh gè;ru,ur mǎ;vv	538
+三个亇	sān;he,eh gè;ru,ur ma;dl	508
+三个毛	sān;he,eh gè;ru,ur máo;ph,hp	1
+三个門	sān;he,eh gè;ru,ur mén;ll	673
+三个米	sān;he,eh gè;ru,ur mǐ;dm,md	1
+三个面	sān;he,eh gè;ru,ur miàn;ik,ki	704
+三个木	sān;he,eh gè;ru,ur mù;ub,bu	1
+三个目	sān;he,eh gè;ru,ur mù;ke,ek	1
+三个男	sān;he,eh gè;ru,ur nán;tl,lt	1051
+三个鳥	sān;he,eh gè;ru,ur niǎo;nh	1
+三个鸟	sān;he,eh gè;ru,ur niǎo;wd,dw	1
+三个㖖	sān;he,eh gè;ru,ur niè;xk	1
+三个牛	sān;he,eh gè;ru,ur niú;pg,gp	1
+三个女	sān;he,eh gè;ru,ur nǚ;vp,pv	1244
+三个丿	sān;he,eh gè;ru,ur piě;pp	1
+三个七	sān;he,eh gè;ru,ur qī;hg,gh	1
+三个企	sān;he,eh gè;ru,ur qǐ;rv,vr	1
+三个欠	sān;he,eh gè;ru,ur qiàn;dr,rd	1
+三个千	sān;he,eh gè;ru,ur qiān;pu,up	1
+三个羗	sān;he,eh gè;ru,ur qiāng;ys	1
+三个秦	sān;he,eh gè;ru,ur qín;sh,hs	1
+三个去	sān;he,eh gè;ru,ur qù;ts,st	902
+三个泉	sān;he,eh gè;ru,ur quán;bu,ub	458
+三个犬	sān;he,eh gè;ru,ur quǎn;dd	428
+三个全	sān;he,eh gè;ru,ur quán;rw,wr	398
+三个𡿨	sān;he,eh gè;ru,ur quǎn;vv	368
+三个人	sān;he,eh gè;ru,ur rén;pn,np	13095
+三个日	sān;he,eh gè;ru,ur rì;kh,hk	601
+三个若	sān;he,eh gè;ru,ur ruò;cy,yc	1
+三个山	sān;he,eh gè;ru,ur shān;uu	466
+三个少	sān;he,eh gè;ru,ur shǎo;xp,px	1
+三个舌	sān;he,eh gè;ru,ur shé;qk,kq	1
+三个舍	sān;he,eh gè;ru,ur shě;ru,ur	1
+三个申	sān;he,eh gè;ru,ur shēn;tu,ut	1
+三个生	sān;he,eh gè;ru,ur shēng;pw,wp	76
+三个市	sān;he,eh gè;ru,ur shì;wj,jw	568
+三个十	sān;he,eh gè;ru,ur shí;hu,uh	538
+三个士	sān;he,eh gè;ru,ur shì;uh,hu	508
+三个石	sān;he,eh gè;ru,ur shí;ik,ki	478
+三个手	sān;he,eh gè;ru,ur shǒu;ph,hp	1
+三个束	sān;he,eh gè;ru,ur shù;mk,km	948
+三个水	sān;he,eh gè;ru,ur shuǐ;gv,vg	1
+三个朔	sān;he,eh gè;ru,ur shuò;dy,yd	1
+三个厶	sān;he,eh gè;ru,ur sī;vd	606
+三个太	sān;he,eh gè;ru,ur tài;dd	1
+三个田	sān;he,eh gè;ru,ur tián;ku,uk	290
+三个天	sān;he,eh gè;ru,ur tiān;hd,dh	260
+三个𠧪	sān;he,eh gè;ru,ur tiáo;br	1
+三个土	sān;he,eh gè;ru,ur tǔ;uh,hu	1
+三个兔	sān;he,eh gè;ru,ur tù;md,dm	1
+三个妥	sān;he,eh gè;ru,ur tuǒ;vn,nv	1
+三个罒	sān;he,eh gè;ru,ur wǎng;kl	601
+三个文	sān;he,eh gè;ru,ur wén;wi,iw	1
+三个夏	sān;he,eh gè;ru,ur xià;bw,wb	1
+三个㔾	sān;he,eh gè;ru,ur xiān;vv	1
+三个県	sān;he,eh gè;ru,ur xiàn;ox	1
+三个香	sān;he,eh gè;ru,ur xiāng;hr,rh	380
+三个心	sān;he,eh gè;ru,ur xīn;dg,gd	799
+三个興	sān;he,eh gè;ru,ur xìng;jb	1
+三个言	sān;he,eh gè;ru,ur yán;wk,kw	457
+三个羊	sān;he,eh gè;ru,ur yáng;dw,wd	1
+三个頁	sān;he,eh gè;ru,ur yè;ab	1
+三个也	sān;he,eh gè;ru,ur yě;vu,uv	1
+三个宜	sān;he,eh gè;ru,ur yí;bq,qb	48
+三个因	sān;he,eh gè;ru,ur yīn;kd,dk	1
+三个用	sān;he,eh gè;ru,ur yòng;yu,uy	1
+三个又	sān;he,eh gè;ru,ur yòu;vn,nv	1
+三个魚	sān;he,eh gè;ru,ur yú;dh	1
+三个玉	sān;he,eh gè;ru,ur yù;wd,dw	1
+三个原	sān;he,eh gè;ru,ur yuán;ix,xi	606
+三个厡	sān;he,eh gè;ru,ur yuán;iu	576
+三个雲	sān;he,eh gè;ru,ur yún;yy	1
+三个爪	sān;he,eh gè;ru,ur zhǎo;pp	1
+三个止	sān;he,eh gè;ru,ur zhǐ;uh,hu	664
+三个直	sān;he,eh gè;ru,ur zhí;uq,qu	634
+三个𠙽	sān;he,eh gè;ru,ur zhì;kt	604
+三个𦉼	sān;he,eh gè;ru,ur zhì;	574
+四个曰	sì;ke,ek gè;ru,ur yuē;kh,hk	4614
+四个日	sì;ke,ek gè;ru,ur rì;kh,hk	1
+三个𣥚	sān;he,eh gè;ru,ur zhì;	544
+三个至	sān;he,eh gè;ru,ur zhì;ht,th	514
+三个丶	sān;he,eh gè;ru,ur zhǔ;dd	1105
+三个竹	sān;he,eh gè;ru,ur zhú;rg,gr	1075
+三个隹	sān;he,eh gè;ru,ur zhuī;rv,vr	1
+三个子	sān;he,eh gè;ru,ur zi;lh,hl	5659
+三个足	sān;he,eh gè;ru,ur zú;kz,zk	799
+十和四	shí;hu,uh hé;hk,kh sì;ke,ek	1
+十是十	shí;hu,uh shì;dz,zd shí;hu,uh	569
+史肖石	shǐ;ki,ik xiào;xy,yx shí;ik,ki	406
+石小四	shí;ik,ki xiǎo;gp,pg sì;ke,ek	1
+手指头	shǒu;ph,hp zhǐ;uv,vu tou;dd	2309
+四个匕	sì;ke,ek gè;ru,ur bǐ;pg,gp	1
+四个屮	sì;ke,ek gè;ru,ur chè;kl	715
+四个車	sì;ke,ek gè;ru,ur chē;iu	745
+四个春	sì;ke,ek gè;ru,ur chūn;sr,rs	1
+四个朿	sì;ke,ek gè;ru,ur cì;ub	637
+四个風	sì;ke,ek gè;ru,ur fēng;ji	1
+四个工	sì;ke,ek gè;ru,ur gōng;hu,uh	1
+四个果	sì;ke,ek gè;ru,ur guǒ;rm,mr	1
+四个火	sì;ke,ek gè;ru,ur huǒ;br,rb	1
+四个甲	sì;ke,ek gè;ru,ur jiǎ;tu,ut	1
+四个金	sì;ke,ek gè;ru,ur jīn;rd,dr	1
+四个口	sì;ke,ek gè;ru,ur kǒu;uv,vu	583
+四个困	sì;ke,ek gè;ru,ur kùn;km,mk	1
+四个老	sì;ke,ek gè;ru,ur lǎo;lb,bl	1
+四个雷	sì;ke,ek gè;ru,ur léi;yt,ty	0
+四个林	sì;ke,ek gè;ru,ur lín;mm	1
+四个龍	sì;ke,ek gè;ru,ur lóng;lv	1
+四个門	sì;ke,ek gè;ru,ur mén;ll	588
+四个牛	sì;ke,ek gè;ru,ur niú;pg,gp	1
+四个且	sì;ke,ek gè;ru,ur qiě;xs,sx	1
+四个囚	sì;ke,ek gè;ru,ur qiú;kr,rk	610
+四个泉	sì;ke,ek gè;ru,ur quán;bu,ub	1082
+四个日	sì;ke,ek gè;ru,ur rì;kh,hk	1
+四个石	sì;ke,ek gè;ru,ur shí;ik,ki	520
+四个水	sì;ke,ek gè;ru,ur shuǐ;gv,vg	1
+四个厶	sì;ke,ek gè;ru,ur sī;vd	552
+四个天	sì;ke,ek gè;ru,ur tiān;hd,dh	1
+四个田	sì;ke,ek gè;ru,ur tián;ku,uk	1
+四个土	sì;ke,ek gè;ru,ur tǔ;uh,hu	1
+四个先	sì;ke,ek gè;ru,ur xiān;ne,en	1
+四个小	sì;ke,ek gè;ru,ur xiǎo;gp,pg	1280
+四个興	sì;ke,ek gè;ru,ur xìng;jb	1
+四个言	sì;ke,ek gè;ru,ur yán;wk,kw	1
+四个乂	sì;ke,ek gè;ru,ur yì;pn,np	73
+四个又	sì;ke,ek gè;ru,ur yòu;vn,nv	628
+四个魚	sì;ke,ek gè;ru,ur yú;dh	1
+四个月	sì;ke,ek gè;ru,ur yuè;pv,vp	4584
+四个雲	sì;ke,ek gè;ru,ur yún;yy	1
+四个竹	sì;ke,ek gè;ru,ur zhú;rg,gr	894

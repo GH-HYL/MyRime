@@ -1,0 +1,40 @@
+# 个人配置
+patch:
+  # 启用万象拼音 PRO
+  schema_list:
+    - schema: wanxiang_pro
+
+  # 方案面板
+  switcher:
+    caption: 「方案选单」
+    hotkeys:
+      - F4
+      - Control+grave
+      - Control+Shift+grave
+    save_options: []      # 不记忆开关状态（每次回到默认）
+    fold_options: true    # 开关折叠进子菜单，主菜单只列方案
+    abbreviate_options: false
+
+  # 逗号/句号翻页
+  key_binder/bindings:
+    # 组字时按 ; 输出 `（跨字辅筛 / 整句定字）；例：vchv;t 等同 vchv`t → 赵辉
+    - { when: composing, accept: semicolon, send_sequence: "`" }
+    - { when: has_menu, accept: comma, send: Page_Up }
+    - { when: has_menu, accept: period, send: Page_Down }
+    # 小键盘映射
+    - { accept: KP_0, send: 0, when: composing }
+    - { accept: KP_1, send: 1, when: composing }
+    - { accept: KP_2, send: 2, when: composing }
+    - { accept: KP_3, send: 3, when: composing }
+    - { accept: KP_4, send: 4, when: composing }
+    - { accept: KP_5, send: 5, when: composing }
+    - { accept: KP_6, send: 6, when: composing }
+    - { accept: KP_7, send: 7, when: composing }
+    - { accept: KP_8, send: 8, when: composing }
+    - { accept: KP_9, send: 9, when: composing }
+    - { accept: KP_Decimal, send: period, when: composing }
+    - { accept: KP_Multiply, send: asterisk, when: composing }
+    - { accept: KP_Add, send: plus, when: composing }
+    - { accept: KP_Subtract, send: minus, when: composing }
+    - { accept: KP_Divide, send: slash, when: composing }
+    - { accept: KP_Enter, send: Return, when: composing }

@@ -1,0 +1,14 @@
+# 构建时自动生成的文件，可随时重建，不入库
+build/
+
+# 本机状态与个人词频，跨机器同步，不入库
+*.userdb/
+user.yaml
+installation.yaml
+
+# 万级的语法模型：单文件超 200MB，超过 Gitee 单文件 100MB 上限，靠单独下载
+*.gram
+
+*.log
+Thumbs.db
+.DS_Store

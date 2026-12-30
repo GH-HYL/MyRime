@@ -1,0 +1,100 @@
+# Rime dictionary
+# encoding: utf-8
+# 万象拼音 PRO 置顶短语库（custom_phrase）
+# 格式：词汇 <Tab> 编码 <Tab> 权重；权重越高越靠前，99 为置顶级别
+#
+# 内容来源：
+#   1) 万象自带示例条目
+#   2) 原 custom_phrase_double.txt（小鹤双拼版）—— 个人置顶，全部保留
+#
+# 说明：原 custom_phrase.txt 是全拼版，已整体弃用、不再移植（其中的英文词也已移除）。
+#      原 custom_phrase.txt 的「有 u 3 / 又 u 2 / 由 u 1 / 一 i 4」是全拼版示例，
+#      小鹤双拼下 u=sh、i=ch，会压住真正的 sh/ch 候选；
+#      正确写法在下方双拼表里：是=u、有=y。
+
+---
+name: custom_phrase
+version: "LTS"
+sort: by_weight
+use_preset_vocabulary: false
+...
+
+# ── 万象自带 ──
+哈\5	hhhhh	5
+静夜思\n\s\3李白\n床前明月光\n疑似地上霜\n举头望明月\n低头思故乡	jys	5
+修改时间\Y-\m-\d	xgsj	5
+
+# ── 单字 ──
+吧	b	99
+把	ba	99
+是	u	99
+不	bu	99
+就	j	99
+有	y	99
+吗	m	99
+我	w	99
+去	q	99
+额	e	99
+他	t	99
+哦	o	99
+啊	a	99
+三	s	99
+的	d	99
+个	g	99
+还	h	99
+看	k	99
+了	l	99
+在	z	99
+这	v	99
+你	n	99
+话	hx	99
+儿	er	99
+
+# ── 双字 ──
+怎么	zm	99
+什么	sm	99
+什么	um	99
+没有	my	99
+可以	ky	99
+知道	vd	99
+觉得	jj	99
+不是	bu	98
+就是	ji	99
+这样	vh	99
+虚机	xj	99
+
+
+
+会话	hvh	99
+虚机	xuj	99
+背景	bwj	99
+一下	yix	99
+文档	wfd	99
+事情	uiq	99
+备份	bwf	99
+涉及	uej	99
+
+
+
+
+你俩	nill	99
+连上	lmuh	99
+连接	lmjp	99
+是吗	uim	99
+因为	yw	99
+# ── 多字 ──
+是不是	ubu	99
+能不能	nbn	99
+为什么	wum	99
+是什么	uium	99
+为什么	wwum	99
+不知道	buvid	99
+
+
+
+授权开工	uqkg	99
+
+# ── 英文 ──
+WorkBuddy	work	99
+SubAgent	sub	99
+codegraph	codeg	99

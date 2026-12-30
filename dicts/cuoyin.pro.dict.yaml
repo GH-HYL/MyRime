@@ -1,0 +1,206 @@
+# Rime dictionary
+# encoding: utf-8
+#https://github.com/amzxyz/rime-wanxiang-data
+#错音错字对照表
+---
+name: cuoyin
+version: "LTS"
+sort: by_weight
+...
+株木琅玛	zhū;mv,vm mù;ub,bu láng;wl,lw mǎ;wm,mw	205	有声
+衾何以堪	qīn;jy,yj hé;rk,kr yǐ;ur,ru kān;tu,ut	43	小说
+墨明棋妙	mò;ht,th míng;ry,yr qí;mq,qm miào;nu,un	13032	乐队
+压力山大	yā;it,ti lì;vp,pv shān;uu dà;hr,rh	5312	网络语
+鸭梨山大	yā;jn,nj lí;lm,ml shān;uu dà;hr,rh	5342	网络语
+麻麻赖赖	má;gl,lg má;gl,lg lài;uf,fu lài;uf,fu	16	网络语
+绝代双椒	jué;ss dài;ry,yr shuāng;yy jiāo;mu,um	858	网络语
+毁人不倦	huǐ;jy,yj rén;pn,np bú;hx,xh juàn;rj,jr	146	歌曲名
+佛教胜地	fó;rf,fr jiào;xw,wx shèng;yu,uy dì;ty,yt	67	佛教(圣)地
+杉杉来吃	shān;mp,pm shān;mp,pm lái;hm,mh chī;kq,qk	1091	书名
+食话食说	shí;rl,lr huà;yu,uy shí;rl,lr shuō;yd,dy	259	节目
+零零总总	ling;yl,ly ling;yl,ly zong;dx,xd zong;dx,xd	6	林林总总
+弃如敝履	qì;wc,cw rú;nk,kn bì;dw,wd lǚ;uf,fu	486	弃如敝屣(xǐ)
+毛坯房	máo;ph,hp pēi;tb,bt fáng;hf,fh	440	毛坯(pī)房
+不着痕迹	bù;hx,xh zháo;ym,my hén;bg,gb jì;zy,yz	100	不着(zhuó)痕迹
+精诚所至	jīn;mq,qm chéng;yi,iy suǒ;hj,jh zhì;ht,th	100	(jīng)非金
+鼻塞	bí;zc,cz sāi;bt,tb	100	鼻塞(sè)
+粳米	gēng;mg,gm mǐ;dm,md	100	粳(jīng)米
+籼米	shān;mu,um mǐ;dm,md	100	籼(xiān)米
+靓妆	liàng;qj,jq zhuāng;jn,nj	100	靓(jìng)妆
+腈纶	qíng;yq,qy lún;sl,ls	100	腈(jīng)纶
+骠勇	biāo;mp,pm yǒng;yl,ly	100	骠(piào)勇
+剽悍	biāo;pd,dp hàn;xh,hx	100	剽(piāo)悍
+哨卡	shào;kx,xk kǎ;ub,bu	100	哨卡(qiǎ)
+句读	jù;bk,kb dú;ym,my	100	句读(dòu)
+藤蔓	téng;cu,uc màn;cm,mc	100	藤蔓(wàn)
+炽热	zhì;hv,vh rè;vh,hv	100	炽(chì)热
+秘鲁	mì;hb,bh lǔ;yr,ry	100	秘(bì)鲁
+贲临	bēn;hb,bh lín;uk,ku	100	贲(bì)临
+屏息	píng;ub,bu xī;zx,xz	100	屏(bǐng)息
+猜度	cāi;qq dù;gy,yg	100	猜度(duó)
+肄业	sì;by,yb,be,eb yè;uu	100	肄(yì)业
+踟蹰	zhī;zv,vz chú;zi,iz	100	踟(chí)蹰
+恫吓	tóng;xt,tx hè;kx,xk	100	恫(dòng)吓
+分袂	fēn;bd,db jué;yy	100	分袂(mèi)
+蛤蜊	há;ih,hi lí;il,li	100	蛤(gé)蜊
+回溯	huí;kk shuò;uy,yu	100	回溯(sù)
+校对	xiào;mj,jm duì;yc,cy	100	校(jiào)对
+龟裂	guī;dg,gd liè;ly,yl	100	龟(jūn)裂
+龋齿	yǔ;iy,yi chǐ;vr,rv,vu,uv	100	龋(qǔ)齿
+吮吸	yǔn;ky,yk xī;kj,jk	100	吮(shǔn)吸
+拓印	tuò;uu yìn;pe,ep	100	拓(tà)印
+豆豉	dòu;hu,uh shì;dv,vd	100	豆豉(chǐ)
+叱咤	chì;kb,bk chà;kv,vk	100	叱咤(zhà)
+喟叹	wèi;kw,wk tàn;ky,yk	100	喟(kuì)叹
+牛虻	niú;pg,gp máng;iw,wi	100	牛虻(méng)
+蓦然	mù;mm rán;xh,hx	100	蓦(mò)然
+殷红	yīn;py,yp hóng;sg,gs	100	殷(yān)红
+箴言	jiān;vx,xv yán;wk,kw	100	箴(zhēn)言
+咋舌	zǎ;kv,vk shé;qk,kq	100	咋(zé)舌
+混淆	hùn;uk,ku yáo;uy,yu	100	混淆(xiáo)
+莘莘学子	xīn;cx,xc xīn;cx,xc xué;dz,zd zǐ;lh,hl	100	莘(shēn)莘学子
+呱呱坠地	guā;kg,gk guā;kg,gk zhuì;dt,td dì;ty,yt	100	呱(gū)呱坠地
+博闻强识	bó;uc,cu wén;me,em qiáng;gs,sg shí;yv,vy	100	博闻强识(zhì)
+一曝十寒	yī;h bào;rb,br shí;hu,uh hán;bb	100	一曝(pù)十寒
+流水淙淙	liú;ui,iu shuǐ;gv,vg zōng;uz,zu zōng;uz,zu	100	流水淙(cóng)淙
+卡扣	kǎ;ub,bu kòu;uk,ku	3690	qiǎ kòu
+咔嚓	kā;kk cā;ki,ik	1482	咔嚓(chā)
+味噌	wèi;kw,wk zēng;kc,ck,kz,zk	1043	cēng
+味噌汤	wèi;kw,wk zēng;kc,ck,kz,zk tāng;un,nu	1008	味噌(cēng)汤
+太差劲	tài;dd chà;yg,gy jìng;yl,ly	89	jìn
+文绉绉	wén;wi,iw zōu;sz,zs zōu;sz,zs	16	zhōu
+大栅栏	dà;hr,rh zhà;mc,cm lán;ml,lm	23	dà shí làn
+粘贴	nián;mv,vm tiē;bv,vb	884	粘(zhān)贴
+曝光	pù;rb,br guāng;xe,ex	682	曝(bào)光
+东庠岛	dong;yx,xy yang;gy,yg dao;nu,un	4	东庠(xiáng)岛
+视频	shì;uj,ju píng;by,yb	682	视频(pín)
+剖腹产	pāo;ld,dl fù;yf,fy chǎn;wi,iw	170	剖(pōu)腹产
+阻塞	zu;eq,qe sai;bt,tb	20	阻塞(sè)
+魔爪	mó;mg,gm zhuǎ;pp	20	zhǎo
+着想	zháo;ym,my xiǎng;xx	862	着(zhuó)想
+崩溃	bēn;up,pu kuì;ug,gu	480	崩(bēng)溃
+句芒	jù;bk,kb máng;cw,wc	428	句(gōu)芒
+烘焙	hōng;hg,gh péi;hk,kh	966	hōng bèi
+谄媚	xiàn;yj,jy mèi;nm,mn	410	chǎn mèi
+着落	zháo;ym,my luò;cl,lc	470	zhuó luò
+胁差	lei;yb,by cha;yg,gy	73	xié chā
+刚劲	gāng;gd,dg jìn;yl,ly	901	gāng jìng
+井陉	jing;hh jing;eg,ge	110	jǐng xíng
+猇亭	hu;qh,hq ting;wd,dw	46	xiāo tíng
+猇亭区	hu;qh,hq ting;wd,dw qu;yy,yi,iy	88	猇(xiāo)亭区
+屎溺	shǐ;um,mu nì;ur,ru	546	shǐ niào
+东庠	dong;yx,xy yang;gy,yg	226	dōng xiáng
+莒县	lǚ;cl,lc xian;qs,sq	237	jǔ xiàn
+浚县	jun;uw,wu xian;qs,sq	448	xùn xiàn
+郯城	ye;ye,ey cheng;ti,it	297	tán chéng
+丽水	lì;hx,xh shuǐ;gv,vg	580	lí shuǐ
+珲春	huī;wj,jw chūn;sr,rs	667	hún chūn
+甪直	yòng;py,yp zhí;uq,qu	288	lù zhí
+五厍	wǔ;hw,wh kù;ii	218	wú shè
+台州	tái;sk,ks zhōu;dp,pd	720	tāi zhōu
+膻中	shan;yd,dy zhong;ku,uk	450	膻(dàn)中
+渑池	yíng;um,mu,ud,du chí;uy,yu	324	miǎn chí
+渑池	shéng;um,mu,ud,du chí;uy,yu	292	miǎn chí
+铅山	qiān;jk,kj shān;uu	234	yán shān
+铅山县	qiān;jk,kj shān;uu xiàn;qs,sq	180	铅(yán)山县
+按耐	àn;ua,au nài;ec,ce	30	按捺(nà)
+甭介	béng;by,yb jie;ru,ur	794	甭价(jie)
+别介	bié;ld,dl jie;ru,ur	769	别价(jie)
+槟榔	bīn;mb,bm láng;ml,lm	630	bīng láng
+草薙	cao;cz,zc zhi;cv	948	cǎo tì
+掺和	chān;uc,cu he;hk,kh	538	chān huo
+称职	cheng;he,eh zhi;ev,ve	1119	chèn zhí
+龇牙	cī;ic,ci yá;hv,vh	11	zī yá
+龇着牙	cī;ic,ci zhe;ym,my yá;hv,vh	10	zī zhe yá
+龇牙咧嘴	cī;ic,ci yá;hv,vh liě;kl,lk zuǐ;kj,jk	17	zī yá liě zuǐ
+凑活	còu;uz,zu huo;uu	984	凑合(he)
+道行	dào;zu,uz hang;rd,dr	10928	dào héng
+给予	gěi;sh,hs yǔ;vd,dv	350	jǐ yǔ
+厚朴	hòu;iz,zi pǔ;mb,bm	588	hòu pò
+馄饨	hun;uk,ku dun;ut,tu	8209	hún tun
+角色	jiǎo;dy,yd sè;db,bd	686	jué sè
+结扎	jié;sj,js zhā;ug,gu	130	jié zā
+钜惠	jù;jj huì;ux,xu	1033	(巨)惠
+主角	zhǔ;dw,wd jiǎo;dy,yd	1195	zhǔ jué
+女主角	nǚ;vp,pv zhǔ;dw,wd jiǎo;dy,yd	200	女主角(jué)
+埋怨	mái;tl,lt yuàn;xx	439	mán yuàn
+模板	mó;mm bǎn;mf,fm	1172	mú bǎn
+模具	mó;mm jù;qb,bq	218	mú jù
+模样	mó;mm yàng;my,ym	519	mú yàng
+人模狗样	rén;pn,np mó;mm gǒu;qj,jq yàng;my,ym	15	rén mú góu yàng
+一模一样	yì;h mó;mm yí;h yàng;my,ym	902	yì mú yí yàng
+有模有样	yǒu;yy mó;mm yǒu;yy yàng;my,ym	28	yǒu mú yǒu yàng
+装模作样	zhuāng;vy,yv mó;mm zuò;rv,vr yàng;my,ym	49	zhuāng mú zuò yàng
+木讷	mù;ub,bu nà;yn,ny	470	mù nè
+弄堂	nòng;wc,cw táng;xt,tx	855	lòng táng
+暖和	nuǎn;ry,yr he;hk,kh	590	nuǎn huo
+偌大	nuò;rr dà;hr,rh	680	偌(ruò)大
+强劲	qiáng;gs,sg jìn;yl,ly	568	qiáng jìng
+说服	shuì;yd,dy fú;yy	1033	shuō fú
+似的	sì;ry,yr de;bu,ub	821	似(shì)的
+藤蔓	téng;cu,uc màn;cm,mc	320	téng wàn
+调换	tiáo;yv,vy huàn;ud,du	620	diào huàn
+胴体	tóng;yt,ty tǐ;rb,br	837	dòng tǐ
+荨麻	xún;cx,xc má;gl,lg	124	qián má
+荨麻疹	qián;cx,xc má;gl,lg zhěn;bp,pb	200	xún má zhěn
+亳州	háo;wq,qw zhōu;dp,pd	500	bó zhōu
+天秤座	tiān;hd,dh píng;hp,ph zuò;gz,zg	100	秤(chèng)
+戛然而止	ga;bg,gb ran;xh,hx er;hp,ph zhi;uh,hu	590	戛(jiá)然而止
+自怨自艾	zì;pm,mp yuàn;xx zì;pm,mp ài;cy,yc,ci,ic	520	自怨自艾(yì)
+洪洞	hóng;ug,gu dòng;ut,tu	2918	hóng tóng
+蔚县	wèi;cw,wc xiàn;qs,sq	1094	yù xiàn
+嵊州	chéng;ui,iu zhōu;dp,pd	762	shèng zhōu
+吱声	zhī;kv,vk shēng;uu	1468	zī shēng
+脖颈	bó;yz,zy jǐng;yy	480	bó gěng
+脖颈儿	bó;yz,zy jǐng;yy er;pg,gp	10	脖颈(gěng)儿
+草薙剑	cao;cz,zc zhi;cv jian;qd,dq	318	草薙(tì)剑
+草薙京	cao;cz,zc zhi;cv jing;wx,xw	254	草薙(tì)京
+大宛马	dà;hr,rh wǎn;bj,jb,bs,sb mǎ;vv	10	大宛(yuān)马
+独乐乐	dú;qi,iq lè;pv,vp lè;pv,vp	10	dú yuè lè
+众乐乐	zhòng;rc,cr lè;pv,vp lè;pv,vp	20	zhòng yuè lè
+海参崴	hǎi;um,mu shēn;sp,ps wēi;uw,wu	385	海参崴(wǎi)
+贾平凹	jiǎ;xb,bx píng;gd,dg āo;uv,vu	250	贾平凹(wā)
+卡脖子	kǎ;ub,bu bó;yz,zy zi;lh,hl	310	卡(qiǎ)脖子
+六安	liù;wb,bw ān;bn,nb	628	lù ān
+六安市	liù;wb,bw ān;bn,nb shì;wj,jw	88	lù ān shì
+六安县	liù;wb,bw ān;bn,nb xiàn;qs,sq	10	lù ān xiàn
+六合区	liù;wb,bw hé;rk,kr qū;yy,yi,iy	115	lù hé qū
+安徽六安	an;bn,nb hui;rw,wr liu;wb,bw an;bn,nb	2	ān huī lù ān
+南京六合	nán;ug,gu jīng;wx,xw liù;wb,bw hé;rk,kr	1	nán jīng lù hé
+安徽六安市	ān;bn,nb huī;rw,wr liù;wb,bw ān;bn,nb shì;wj,jw	1	ān huī lù ān shì
+南京六合区	nán;ug,gu jīng;wx,xw liù;wb,bw hé;rk,kr qū;yy,yi,iy	1	nán jīng lù hé qū
+安徽省六安市	ān;bn,nb huī;rw,wr shěng;um,mu liù;wb,bw ān;bn,nb shì;wj,jw	1	ān huī shěng lù ān shì
+南京市六合区	nán;ug,gu jīng;wx,xw shì;wj,jw liù;wb,bw hé;rk,kr qū;yy,yi,iy	1	nán jīng shì lù hé qū
+螺蛳粉	luó;il,li shī;iu,ui fěn;mf,fm	150	螺蛳(sī)粉
+温庭筠	wēn;um,mu tíng;gt,tg jūn;vj,jv	210	温庭筠(yún)
+关卡	guān;dt,td kǎ;ub,bu	14734	guān qiǎ
+牛皮癣	niú;pg,gp pí;vp,pv xiǎn;bx,xb	289	(癣)xuǎn
+三昧真火	sān;he,eh wèi;rw,wr zhēn;uj,ju huǒ;br,rb	440	三昧(mèi)真火
+优惠券	yōu;ry,yr huì;ux,xu juàn;dd	420	优惠券(quàn)
+没食子	méi;uy,yu shí;rl,lr zǐ;lh,hl	304	没(mò)食子
+魔蝎座	mó;mg,gm xiē;ir,ri zuò;gz,zg	403	摩羯(jié)座
+鄱阳湖	pan;fe,ef yang;er,re hu;uh,hu	250	pó yáng hú
+契科夫	qī;fd,df kē;hd,dh fū;er,re	524	契诃(hē)夫
+太行山	tài;dd xíng;rd,dr shān;uu	390	太行(háng)山
+头皮屑	tóu;dd pí;vp,pv xuè;ux,xu	530	头皮屑(xiè)
+万柏林	wàn;hv,vh bó;mb,bm lín;mm	10	万柏(bǎi)林
+雪佛兰	xuě;yz,zy fó;rf,fr lán;ds,sd	370	雪佛(fú)兰
+鸭绿江	yā;jn,nj lǜ;sl,ls jiāng;ug,gu	150	yā lù jiāng
+张柏芝	zhāng;gi,ig bǎi;mb,bm zhī;cv,vc	1056	张柏(bó)芝
+阿弥陀佛	ā;ek,ke mí;ge,eg tuó;et,te fó;rf,fr	37	ē mí tuó fó
+南无阿弥陀佛	nā;ug,gu mó;hy,yh ā;ek,ke mí;ge,eg tuó;et,te fó;rf,fr	4	nā mó ē mí tuó fó
+南无阿弥陀佛	nán;ug,gu wú;hy,yh ā;ek,ke mí;ge,eg tuó;et,te fó;rf,fr	4	nā mó ē mí tuó fó
+南无阿弥陀佛	nán;ug,gu wú;hy,yh ē;ek,ke mí;ge,eg tuó;et,te fó;rf,fr	4	nā mó ē mí tuó fó
+按耐不住	àn;ua,au nài;ec,ce bú;hx,xh zhù;rv,vr	948	按捺(nà)不住
+大腹便便	dà;hr,rh fù;yf,fy biàn;rg,gr biàn;rg,gr	15	dà fù pián pián
+歇斯底里	jiē;rq,qr sī;qj,jq dǐ;gu,ug lǐ;rt,tr	88	xiē sī dǐ lǐ
+力能扛鼎	lì;vp,pv néng;sb,bs káng;ug,gu dǐng;mv,vm	3	lì néng gāng dǐng
+模棱两可	mó;mm líng;mw,wm liǎng;xc,cx kě;dk,kd	85	mó léng liǎng kě
+心宽体胖	xīn;dg,gd kuān;bj,jb tǐ;rb,br pàng;yb,by	4	心宽体胖(pán)
+虚与委蛇	xu;hy,yh yu;hv,vh wei;hn,nh she;it,ti	9	xū yǔ wēi yí
+血脉偾张	xuè;pm,mp mài;yy fèn;rb,br zhāng;gi,ig	265	血脉贲(bēn)张 | 血脉偾(fèn)张
+血脉喷张	xuè;pm,mp mài;yy pēn;kb,bk zhāng;gi,ig	750	血脉贲(bēn)张 | 血脉偾(fèn)张
+饮鸩解渴	yǐn;uq,qu jiù;yn,ny jiě;jn,nj kě;ur,ru	1	饮鸩(zhèn)解渴
+饮鸩止渴	yǐn;uq,qu jiù;yn,ny zhǐ;uh,hu kě;ur,ru	34	饮鸩(zhèn)止渴
+蓦然回首	mù;mm rán;xh,hx huí;kk shǒu;dz,zd,dm,md	39	蓦(mò)然回首
+拾级而上	shí;uh,hu jí;sj,js ér;hp,ph shàng;uh,hu	64	拾(shè)级而上

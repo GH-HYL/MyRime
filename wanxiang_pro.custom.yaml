@@ -1,0 +1,50 @@
+# 万象拼音 PRO 个人配置
+patch:
+  # 默认英文状态：switches 列表第 0 项就是 ascii_mode（states: 中文/英文）
+  # reset 设为 1 = 初始选中「英文」。没有 reset 时 Rime 会沿用上次的记忆，
+  # 加上这句后每次新窗口 / 切回本方案都回到英文态，按 Shift 或 F4 菜单切中文。
+  "switches/@0/reset": 1
+
+  # 输入方式：小鹤双拼 + 间接辅助码（富贵码），引导符 = ;
+  #   纯拼音：授权 = uzqr （多打少打都不会被当辅码）
+  #   带辅码：授 = uz;uu 、你 = ni;re 、辨 = bm;xx / bm;xd / bm;dx
+  #   跨字辅筛：vchv`txgi （反引号保留原功能，不受影响）
+  # 词库辅码由富贵码仓库 tools/apply_fugui_aux.py 从墨奇码批量换成富贵码（8105 字多码以逗号并列）
+  # 规则实体在 my_algebra.yaml，从万象「间接辅助」复制而来，只把 / 换成 ;
+  speller/algebra:
+    __patch:
+      - wanxiang_algebra:/pro/小鹤双拼
+      - my_algebra:/aux_semicolon
+      - wanxiang_algebra:/26jian
+
+  # 把 / 保留在编码键里（要与万象原版一致，/rtj 这类指令才打得出）
+  # 摘掉 / 的话 / 不参与输入，统计触发码永远触发不到
+  speller/alphabet: "zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA1234567890`;/\\"
+
+  # 注意：不要再 patch punctuator/half_shape
+  # Rime 的 patch 会整体替换这张表，一旦覆盖，所有标点都会错乱
+  # 万象默认映射：/ → /      \ → 、
+
+  # 候选个数：5 个
+  menu/page_size: 5
+
+  # 关掉语法模型整句重排
+  "grammar": null
+
+  # 提示键从逗号改为反斜杠 \
+  # 因为逗号已经被改成翻页键，按不出超级注释了
+  # 用法：候选出来后按 \ 显示当前候选的辅码/拆字/错词提示
+  super_tips/tips_key: "backslash"
+
+  # 公共简码：关（不出简码候选，置顶短语 custom_phrase 不受影响）
+  abbrev_phrase/max_candidates: 0
+
+  # 手动排序快捷键（万象默认：上移 Ctrl+J、下移 Ctrl+K、重置 Ctrl+L、置顶 Ctrl+P）
+  # 上移 Ctrl+K / 下移 Ctrl+J / 重置 Ctrl+L / 置顶 Ctrl+H
+  super_sequence/up: "Control+k"
+  super_sequence/down: "Control+j"
+  super_sequence/reset: "Control+l"
+  super_sequence/pin: "Control+h"
+
+  # 万象内置输入统计沿用默认触发码，无需额外配置：
+  # /rtj 今日  /ztj 七日  /ytj 卅日  /ntj 本年  /tj 生涯  /btj 本设备  /htj 查历史
